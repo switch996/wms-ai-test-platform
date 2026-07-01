@@ -1,0 +1,655 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:14+08:00",
+  "menuPath": [
+    "商品管理",
+    "商品管理",
+    "新增商品"
+  ],
+  "route": "/product/product/create",
+  "title": "新增商品",
+  "url": "http://uat.oms.clowark.com/product/product/create",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "品类",
+        "name": "el-id-5683-60",
+        "type": "input",
+        "placeholder": "请选择",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-60"
+        }
+      },
+      {
+        "label": "商品名称",
+        "name": "el-id-5683-61",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-61"
+        }
+      },
+      {
+        "label": "商品英文名称",
+        "name": "el-id-5683-62",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-62"
+        }
+      },
+      {
+        "label": "SKU",
+        "name": "el-id-5683-63",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-63"
+        }
+      },
+      {
+        "label": "自定义编码",
+        "name": "el-id-5683-64",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-64"
+        }
+      },
+      {
+        "label": "FNSKU",
+        "name": "el-id-5683-65",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-65"
+        }
+      },
+      {
+        "label": "申报价值",
+        "name": "el-id-5683-66",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-66"
+        }
+      },
+      {
+        "label": "中文申报名称",
+        "name": "el-id-5683-67",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-67"
+        }
+      },
+      {
+        "label": "英文申报名称",
+        "name": "el-id-5683-68",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-68"
+        }
+      },
+      {
+        "label": "海关编码",
+        "name": "el-id-5683-69",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-69"
+        }
+      },
+      {
+        "label": "品牌",
+        "name": "el-id-5683-70",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-70"
+        }
+      },
+      {
+        "label": "商品型号",
+        "name": "el-id-5683-71",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-71"
+        }
+      },
+      {
+        "label": "商品链接",
+        "name": "el-id-5683-72",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-72"
+        }
+      },
+      {
+        "label": "原产国(三字码)",
+        "name": "el-id-5683-73",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-73"
+        }
+      },
+      {
+        "label": "商品材质英文",
+        "name": "el-id-5683-74",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-74"
+        }
+      },
+      {
+        "label": "商品用途英文",
+        "name": "el-id-5683-75",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-75"
+        }
+      },
+      {
+        "label": "商品单价",
+        "name": "el-id-5683-76",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-76"
+        }
+      },
+      {
+        "label": "商品零售价",
+        "name": "el-id-5683-77",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-77"
+        }
+      },
+      {
+        "label": "商品单位",
+        "name": "el-id-5683-78",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-78"
+        }
+      },
+      {
+        "label": "商品颜色",
+        "name": "el-id-5683-79",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-79"
+        }
+      },
+      {
+        "label": "商品税率",
+        "name": "el-id-5683-80",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-80"
+        }
+      },
+      {
+        "label": "商品款式",
+        "name": "el-id-5683-81",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-81"
+        }
+      },
+      {
+        "label": "平台",
+        "name": "el-id-5683-82",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-82"
+        }
+      },
+      {
+        "label": "商品描述",
+        "name": "el-id-5683-83",
+        "type": "textarea",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-83"
+        }
+      },
+      {
+        "label": "商品重量",
+        "name": "el-id-5683-84",
+        "type": "input",
+        "placeholder": "0.001-9999.999范围内，最多3位小数",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-84"
+        }
+      },
+      {
+        "label": "商品净重",
+        "name": "el-id-5683-85",
+        "type": "input",
+        "placeholder": "0.001-9999.999范围内，最多3位小数",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-85"
+        }
+      },
+      {
+        "label": "商品长",
+        "name": "el-id-5683-86",
+        "type": "input",
+        "placeholder": "0.01-9999.99范围内，最多2位小数",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-86"
+        }
+      },
+      {
+        "label": "商品宽",
+        "name": "el-id-5683-87",
+        "type": "input",
+        "placeholder": "0.01-9999.99范围内，最多2位小数",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-87"
+        }
+      },
+      {
+        "label": "商品高",
+        "name": "el-id-5683-88",
+        "type": "input",
+        "placeholder": "0.01-9999.99范围内，最多2位小数",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-88"
+        }
+      },
+      {
+        "label": "箱规",
+        "name": "el-id-5683-89",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5683-89"
+        }
+      },
+      {
+        "label": "商品图片",
+        "name": "file",
+        "type": "upload",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[type='file'][name='file']"
+        }
+      },
+      {
+        "label": "货物类型",
+        "name": "货物类型",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "包裹",
+            "value": "包裹"
+          },
+          {
+            "label": "信封",
+            "value": "信封"
+          }
+        ]
+      },
+      {
+        "label": "含电池",
+        "name": "含电池",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "不含电池",
+            "value": "不含电池"
+          },
+          {
+            "label": "含电池",
+            "value": "含电池"
+          }
+        ]
+      },
+      {
+        "label": "是否液体",
+        "name": "是否液体",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "否"
+          },
+          {
+            "label": "是",
+            "value": "是"
+          }
+        ]
+      },
+      {
+        "label": "是否带磁",
+        "name": "是否带磁",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "否"
+          },
+          {
+            "label": "是",
+            "value": "是"
+          }
+        ]
+      },
+      {
+        "label": "是否易碎",
+        "name": "是否易碎",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "否"
+          },
+          {
+            "label": "是",
+            "value": "是"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "包裹",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('包裹')"
+      }
+    },
+    {
+      "text": "信封",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('信封')"
+      }
+    },
+    {
+      "text": "不含电池",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('不含电池')"
+      }
+    },
+    {
+      "text": "含电池",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('含电池')"
+      }
+    },
+    {
+      "text": "否",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('否')"
+      }
+    },
+    {
+      "text": "是",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('是')"
+      }
+    },
+    {
+      "text": "取消",
+      "kind": "default",
+      "danger": true,
+      "selector": {
+        "primary": "button:has-text('取消')"
+      }
+    },
+    {
+      "text": "保存",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('保存')"
+      }
+    }
+  ],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-5683-0",
+      "el-id-5683-7",
+      "el-id-5683-9",
+      "el-id-5683-13",
+      "el-id-5683-20",
+      "el-id-5683-60",
+      "el-id-5683-23",
+      "el-id-5683-61",
+      "el-id-5683-24",
+      "el-id-5683-62",
+      "el-id-5683-25",
+      "el-id-5683-63",
+      "el-id-5683-26",
+      "el-id-5683-64",
+      "el-id-5683-27",
+      "el-id-5683-65",
+      "el-id-5683-28",
+      "el-id-5683-66",
+      "el-id-5683-29",
+      "el-id-5683-67",
+      "el-id-5683-30",
+      "el-id-5683-68",
+      "el-id-5683-31",
+      "el-id-5683-69",
+      "el-id-5683-32",
+      "el-id-5683-70",
+      "el-id-5683-33",
+      "el-id-5683-71",
+      "el-id-5683-34",
+      "el-id-5683-72",
+      "el-id-5683-35",
+      "el-id-5683-73",
+      "el-id-5683-36",
+      "el-id-5683-74",
+      "el-id-5683-37",
+      "el-id-5683-75",
+      "el-id-5683-38",
+      "el-id-5683-76",
+      "el-id-5683-39",
+      "el-id-5683-77",
+      "el-id-5683-40",
+      "el-id-5683-78",
+      "el-id-5683-41",
+      "el-id-5683-79",
+      "el-id-5683-42",
+      "el-id-5683-80",
+      "el-id-5683-43",
+      "el-id-5683-81",
+      "el-id-5683-44",
+      "el-id-5683-82",
+      "el-id-5683-45",
+      "el-id-5683-46",
+      "el-id-5683-83",
+      "el-id-5683-47",
+      "el-id-5683-84",
+      "el-id-5683-48",
+      "el-id-5683-85",
+      "el-id-5683-49",
+      "el-id-5683-86",
+      "el-id-5683-50",
+      "el-id-5683-87",
+      "el-id-5683-51",
+      "el-id-5683-88",
+      "el-id-5683-52",
+      "el-id-5683-89",
+      "el-id-5683-53",
+      "el-id-5683-54",
+      "el-id-5683-55",
+      "el-id-5683-56",
+      "el-popper-container-5683",
+      "el-id-5683-1",
+      "el-id-5683-10",
+      "el-id-5683-14",
+      "el-id-5683-21",
+      "message_1",
+      "message_2"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/product_category/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {},
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    }
+  ]
+}

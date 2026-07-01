@@ -1,0 +1,1840 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:51:39+08:00",
+  "menuPath": [
+    "财务管理",
+    "费用管理",
+    "费用试算"
+  ],
+  "route": "/fee/trial/index",
+  "title": "费用试算",
+  "url": "http://uat.oms.clowark.com/fee/trial/index",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "仓库",
+        "name": "el-id-7473-54",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-54"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-7473-55",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-55"
+        }
+      },
+      {
+        "label": "订单结构",
+        "name": "el-id-7473-56",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-56"
+        }
+      },
+      {
+        "label": "物流产品",
+        "name": "el-id-7473-57",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-57"
+        },
+        "optionsSource": {
+          "type": "network",
+          "urlSuffix": "/wms/front/shipping_method/get_list",
+          "valueKey": "smCode",
+          "mode": "dynamic",
+          "labelTemplate": "[{smCode}]{smNameCn}",
+          "dependsOn": [],
+          "filters": [
+            "warehouseCodeList",
+            "warehouseIdList",
+            "logisticsBusinessType",
+            "orderBusinessType"
+          ]
+        }
+      },
+      {
+        "label": "国家/地区",
+        "name": "el-id-7473-58",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-58"
+        },
+        "options": [
+          {
+            "label": "美国",
+            "value": "US"
+          },
+          {
+            "label": "英国",
+            "value": "GB"
+          },
+          {
+            "label": "加拿大",
+            "value": "CA"
+          },
+          {
+            "label": "法国",
+            "value": "FR"
+          },
+          {
+            "label": "德国",
+            "value": "DE"
+          },
+          {
+            "label": "西班牙",
+            "value": "ES"
+          },
+          {
+            "label": "澳大利亚",
+            "value": "AU"
+          },
+          {
+            "label": "巴西",
+            "value": "BR"
+          },
+          {
+            "label": "意大利",
+            "value": "IT"
+          },
+          {
+            "label": "日本",
+            "value": "JP"
+          },
+          {
+            "label": "阿富汗",
+            "value": "AF"
+          },
+          {
+            "label": "阿尔巴尼亚",
+            "value": "AL"
+          },
+          {
+            "label": "阿尔及利亚",
+            "value": "DZ"
+          },
+          {
+            "label": "美属萨摩亚群岛",
+            "value": "AS"
+          },
+          {
+            "label": "安道尔",
+            "value": "AD"
+          },
+          {
+            "label": "安哥拉",
+            "value": "AO"
+          },
+          {
+            "label": "安圭拉岛",
+            "value": "AI"
+          },
+          {
+            "label": "安提瓜及巴布达",
+            "value": "AG"
+          },
+          {
+            "label": "阿根廷",
+            "value": "AR"
+          },
+          {
+            "label": "亚美尼亚",
+            "value": "AM"
+          },
+          {
+            "label": "阿鲁巴岛",
+            "value": "AW"
+          },
+          {
+            "label": "阿森松",
+            "value": "XD"
+          },
+          {
+            "label": "奥地利",
+            "value": "AT"
+          },
+          {
+            "label": "阿塞拜疆(独联体)",
+            "value": "AZ"
+          },
+          {
+            "label": "亚速尔群岛",
+            "value": "XH"
+          },
+          {
+            "label": "巴哈马",
+            "value": "BS"
+          },
+          {
+            "label": "巴林",
+            "value": "BH"
+          },
+          {
+            "label": "巴利阿里群岛",
+            "value": "XJ"
+          },
+          {
+            "label": "孟加拉国",
+            "value": "BD"
+          },
+          {
+            "label": "巴巴多斯",
+            "value": "BB"
+          },
+          {
+            "label": "白俄罗斯(独联体)",
+            "value": "BY"
+          },
+          {
+            "label": "比利时",
+            "value": "BE"
+          },
+          {
+            "label": "伯利兹",
+            "value": "BZ"
+          },
+          {
+            "label": "贝宁",
+            "value": "BJ"
+          },
+          {
+            "label": "百慕大",
+            "value": "BM"
+          },
+          {
+            "label": "不丹",
+            "value": "BT"
+          },
+          {
+            "label": "波利维亚",
+            "value": "BO"
+          },
+          {
+            "label": "伯奈尔岛",
+            "value": "XB"
+          },
+          {
+            "label": "波斯尼亚-黑塞哥维那共和国",
+            "value": "BA"
+          },
+          {
+            "label": "博茨瓦纳",
+            "value": "BW"
+          },
+          {
+            "label": "布维岛",
+            "value": "BV"
+          },
+          {
+            "label": "英属印度洋地区(查各群岛)",
+            "value": "IO"
+          },
+          {
+            "label": "文莱",
+            "value": "BN"
+          },
+          {
+            "label": "保加利亚",
+            "value": "BG"
+          },
+          {
+            "label": "布基纳法索",
+            "value": "BF"
+          },
+          {
+            "label": "布隆迪",
+            "value": "BI"
+          },
+          {
+            "label": "柬埔寨",
+            "value": "KH"
+          },
+          {
+            "label": "喀麦隆",
+            "value": "CM"
+          },
+          {
+            "label": "加那利群岛",
+            "value": "IC"
+          },
+          {
+            "label": "佛得角群岛",
+            "value": "CV"
+          },
+          {
+            "label": "加罗林群岛",
+            "value": "XK"
+          },
+          {
+            "label": "开曼群岛",
+            "value": "KY"
+          },
+          {
+            "label": "中非共和国",
+            "value": "CF"
+          },
+          {
+            "label": "乍得",
+            "value": "TD"
+          },
+          {
+            "label": "智利",
+            "value": "CL"
+          },
+          {
+            "label": "中国",
+            "value": "CN"
+          },
+          {
+            "label": "圣诞岛",
+            "value": "CX"
+          },
+          {
+            "label": "科科斯群岛",
+            "value": "CC"
+          },
+          {
+            "label": "哥伦比亚",
+            "value": "CO"
+          },
+          {
+            "label": "科摩罗",
+            "value": "KM"
+          },
+          {
+            "label": "刚果",
+            "value": "CG"
+          },
+          {
+            "label": "刚果民主共和国",
+            "value": "CD"
+          },
+          {
+            "label": "库克群岛",
+            "value": "CK"
+          },
+          {
+            "label": "哥斯达黎加",
+            "value": "CR"
+          },
+          {
+            "label": "科特迪瓦(象牙海岸) ",
+            "value": "CI"
+          },
+          {
+            "label": "克罗地亚",
+            "value": "HR"
+          },
+          {
+            "label": "古巴",
+            "value": "CU"
+          },
+          {
+            "label": "库拉索岛(荷兰)",
+            "value": "XC"
+          },
+          {
+            "label": "塞浦路斯",
+            "value": "CY"
+          },
+          {
+            "label": "捷克共和国",
+            "value": "CZ"
+          },
+          {
+            "label": "丹麦",
+            "value": "DK"
+          },
+          {
+            "label": "吉布提",
+            "value": "DJ"
+          },
+          {
+            "label": "多米尼克",
+            "value": "DM"
+          },
+          {
+            "label": "多米尼加共合国",
+            "value": "DO"
+          },
+          {
+            "label": "东帝汶",
+            "value": "TL"
+          },
+          {
+            "label": "厄瓜多尔",
+            "value": "EC"
+          },
+          {
+            "label": "埃及",
+            "value": "EG"
+          },
+          {
+            "label": "萨尔瓦多",
+            "value": "SV"
+          },
+          {
+            "label": "赤道几内亚",
+            "value": "GQ"
+          },
+          {
+            "label": "厄里特立亚",
+            "value": "ER"
+          },
+          {
+            "label": "爱沙尼亚",
+            "value": "EE"
+          },
+          {
+            "label": "埃塞俄比亚",
+            "value": "ET"
+          },
+          {
+            "label": "福克兰群岛",
+            "value": "FK"
+          },
+          {
+            "label": "法鲁群岛",
+            "value": "FO"
+          },
+          {
+            "label": "斐济",
+            "value": "FJ"
+          },
+          {
+            "label": "芬兰",
+            "value": "FI"
+          },
+          {
+            "label": "法属美特罗波利坦",
+            "value": "FX"
+          },
+          {
+            "label": "法属圭亚那",
+            "value": "GF"
+          },
+          {
+            "label": "塔希堤岛(法属波利尼西亚)",
+            "value": "PF"
+          },
+          {
+            "label": "法属南部领土",
+            "value": "TF"
+          },
+          {
+            "label": "加蓬",
+            "value": "GA"
+          },
+          {
+            "label": "冈比亚",
+            "value": "GM"
+          },
+          {
+            "label": "格鲁吉亚",
+            "value": "GE"
+          },
+          {
+            "label": "加纳",
+            "value": "GH"
+          },
+          {
+            "label": "直布罗陀",
+            "value": "GI"
+          },
+          {
+            "label": "希腊",
+            "value": "GR"
+          },
+          {
+            "label": "格陵兰",
+            "value": "GL"
+          },
+          {
+            "label": "格林纳达",
+            "value": "GD"
+          },
+          {
+            "label": "瓜德罗普",
+            "value": "GP"
+          },
+          {
+            "label": "关岛",
+            "value": "GU"
+          },
+          {
+            "label": "危地马拉",
+            "value": "GT"
+          },
+          {
+            "label": "根西岛",
+            "value": "GG"
+          },
+          {
+            "label": "几内亚",
+            "value": "GN"
+          },
+          {
+            "label": "几内亚比绍",
+            "value": "GW"
+          },
+          {
+            "label": "圭亚那",
+            "value": "GY"
+          },
+          {
+            "label": "海地",
+            "value": "HT"
+          },
+          {
+            "label": "赫德岛和麦克唐纳岛",
+            "value": "HM"
+          },
+          {
+            "label": "洪都拉斯",
+            "value": "HN"
+          },
+          {
+            "label": "中国香港",
+            "value": "HK"
+          },
+          {
+            "label": "匈牙利",
+            "value": "HU"
+          },
+          {
+            "label": "冰岛",
+            "value": "IS"
+          },
+          {
+            "label": "印度",
+            "value": "IN"
+          },
+          {
+            "label": "印度尼西亚",
+            "value": "ID"
+          },
+          {
+            "label": "伊朗",
+            "value": "IR"
+          },
+          {
+            "label": "伊拉克",
+            "value": "IQ"
+          },
+          {
+            "label": "爱尔兰",
+            "value": "IE"
+          },
+          {
+            "label": "以色列",
+            "value": "IL"
+          },
+          {
+            "label": "牙买加",
+            "value": "JM"
+          },
+          {
+            "label": "泽西岛(英属)",
+            "value": "JE"
+          },
+          {
+            "label": "约旦",
+            "value": "JO"
+          },
+          {
+            "label": "哈萨克斯坦",
+            "value": "KZ"
+          },
+          {
+            "label": "肯尼亚",
+            "value": "KE"
+          },
+          {
+            "label": "基利巴斯共和国",
+            "value": "KI"
+          },
+          {
+            "label": "科索沃",
+            "value": "KV"
+          },
+          {
+            "label": "科威特",
+            "value": "KW"
+          },
+          {
+            "label": "吉尔吉斯斯坦",
+            "value": "KG"
+          },
+          {
+            "label": "老挝",
+            "value": "LA"
+          },
+          {
+            "label": "拉脱维亚",
+            "value": "LV"
+          },
+          {
+            "label": "黎巴嫩",
+            "value": "LB"
+          },
+          {
+            "label": "莱索托",
+            "value": "LS"
+          },
+          {
+            "label": "利比里亚",
+            "value": "LR"
+          },
+          {
+            "label": "利比亚",
+            "value": "LY"
+          },
+          {
+            "label": "列支敦士登",
+            "value": "LI"
+          },
+          {
+            "label": "立陶宛",
+            "value": "LT"
+          },
+          {
+            "label": "卢森堡",
+            "value": "LU"
+          },
+          {
+            "label": "中国澳门",
+            "value": "MO"
+          },
+          {
+            "label": "马其顿",
+            "value": "MK"
+          },
+          {
+            "label": "马达加斯加",
+            "value": "MG"
+          },
+          {
+            "label": "马德拉岛",
+            "value": "XI"
+          },
+          {
+            "label": "马拉维",
+            "value": "MW"
+          },
+          {
+            "label": "马来西亚",
+            "value": "MY"
+          },
+          {
+            "label": "马尔代夫",
+            "value": "MV"
+          },
+          {
+            "label": "马里",
+            "value": "ML"
+          },
+          {
+            "label": "马尔他",
+            "value": "MT"
+          },
+          {
+            "label": "马绍尔群岛",
+            "value": "MH"
+          },
+          {
+            "label": "马提尼克岛",
+            "value": "MQ"
+          },
+          {
+            "label": "毛里塔尼亚",
+            "value": "MR"
+          },
+          {
+            "label": "毛里求斯",
+            "value": "MU"
+          },
+          {
+            "label": "马约特",
+            "value": "YT"
+          },
+          {
+            "label": "墨西哥",
+            "value": "MX"
+          },
+          {
+            "label": "密克罗尼西亚",
+            "value": "FM"
+          },
+          {
+            "label": "摩尔多瓦",
+            "value": "MD"
+          },
+          {
+            "label": "摩纳哥",
+            "value": "MC"
+          },
+          {
+            "label": "蒙古",
+            "value": "MN"
+          },
+          {
+            "label": "黑山共和国",
+            "value": "ME"
+          },
+          {
+            "label": "蒙特塞拉岛",
+            "value": "MS"
+          },
+          {
+            "label": "摩洛哥",
+            "value": "MA"
+          },
+          {
+            "label": "莫桑比克",
+            "value": "MZ"
+          },
+          {
+            "label": "缅甸",
+            "value": "MM"
+          },
+          {
+            "label": "纳米比亚",
+            "value": "NA"
+          },
+          {
+            "label": "瑙鲁共和国",
+            "value": "NR"
+          },
+          {
+            "label": "尼泊尔",
+            "value": "NP"
+          },
+          {
+            "label": "荷兰",
+            "value": "NL"
+          },
+          {
+            "label": "荷属安的列斯群岛",
+            "value": "AN"
+          },
+          {
+            "label": "尼维斯岛",
+            "value": "XN"
+          },
+          {
+            "label": "新喀里多尼亚",
+            "value": "NC"
+          },
+          {
+            "label": "新西兰",
+            "value": "NZ"
+          },
+          {
+            "label": "尼加拉瓜",
+            "value": "NI"
+          },
+          {
+            "label": "尼日尔",
+            "value": "NE"
+          },
+          {
+            "label": "尼日利亚",
+            "value": "NG"
+          },
+          {
+            "label": "纽埃岛",
+            "value": "NU"
+          },
+          {
+            "label": "诺褔克岛",
+            "value": "NF"
+          },
+          {
+            "label": "朝鲜",
+            "value": "KP"
+          },
+          {
+            "label": "挪威",
+            "value": "NO"
+          },
+          {
+            "label": "阿曼",
+            "value": "OM"
+          },
+          {
+            "label": "巴基斯坦",
+            "value": "PK"
+          },
+          {
+            "label": "帕劳",
+            "value": "PW"
+          },
+          {
+            "label": "巴拿马",
+            "value": "PA"
+          },
+          {
+            "label": "巴布亚新几内亚",
+            "value": "PG"
+          },
+          {
+            "label": "巴拉圭",
+            "value": "PY"
+          },
+          {
+            "label": "秘鲁",
+            "value": "PE"
+          },
+          {
+            "label": "菲律宾",
+            "value": "PH"
+          },
+          {
+            "label": "皮特凯恩群岛",
+            "value": "PN"
+          },
+          {
+            "label": "波兰",
+            "value": "PL"
+          },
+          {
+            "label": "葡萄牙",
+            "value": "PT"
+          },
+          {
+            "label": "波多黎各",
+            "value": "PR"
+          },
+          {
+            "label": "卡塔尔",
+            "value": "QA"
+          },
+          {
+            "label": "留尼汪岛",
+            "value": "RE"
+          },
+          {
+            "label": "罗马尼亚",
+            "value": "RO"
+          },
+          {
+            "label": "俄罗斯",
+            "value": "RU"
+          },
+          {
+            "label": "卢旺达",
+            "value": "RW"
+          },
+          {
+            "label": "圣基茨",
+            "value": "KN"
+          },
+          {
+            "label": "圣皮埃尔和密克隆群岛",
+            "value": "PM"
+          },
+          {
+            "label": "圣文森特和格林纳丁斯岛",
+            "value": "VC"
+          },
+          {
+            "label": "塞班岛",
+            "value": "MP"
+          },
+          {
+            "label": "圣马力诺",
+            "value": "SM"
+          },
+          {
+            "label": "圣多美和普林西比",
+            "value": "ST"
+          },
+          {
+            "label": "沙特阿拉伯",
+            "value": "SA"
+          },
+          {
+            "label": "塞内加尔",
+            "value": "SN"
+          },
+          {
+            "label": "塞尔维亚共和国",
+            "value": "RS"
+          },
+          {
+            "label": "塞舌尔",
+            "value": "SC"
+          },
+          {
+            "label": "塞拉里昂",
+            "value": "SL"
+          },
+          {
+            "label": "新加坡",
+            "value": "SG"
+          },
+          {
+            "label": "斯洛伐克共和国",
+            "value": "SK"
+          },
+          {
+            "label": "斯洛文尼亚",
+            "value": "SI"
+          },
+          {
+            "label": "所罗门群岛",
+            "value": "SB"
+          },
+          {
+            "label": "索马里",
+            "value": "SO"
+          },
+          {
+            "label": "索马里共和国",
+            "value": "XS"
+          },
+          {
+            "label": "南非",
+            "value": "ZA"
+          },
+          {
+            "label": "南乔治亚岛和南桑威奇群岛",
+            "value": "GS"
+          },
+          {
+            "label": "韩国",
+            "value": "KR"
+          },
+          {
+            "label": "南苏丹共和国",
+            "value": "SS"
+          },
+          {
+            "label": "北非西班牙属土",
+            "value": "XG"
+          },
+          {
+            "label": "斯里兰卡",
+            "value": "LK"
+          },
+          {
+            "label": "圣赫勒拿岛",
+            "value": "SH"
+          },
+          {
+            "label": "圣巴特勒米岛",
+            "value": "XY"
+          },
+          {
+            "label": "圣尤斯塔提马斯岛",
+            "value": "XE"
+          },
+          {
+            "label": "圣卢西亚",
+            "value": "LC"
+          },
+          {
+            "label": "圣马腾岛",
+            "value": "XM"
+          },
+          {
+            "label": "苏丹",
+            "value": "SD"
+          },
+          {
+            "label": "苏里南",
+            "value": "SR"
+          },
+          {
+            "label": "斯瓦尔巴岛和扬马延岛",
+            "value": "SJ"
+          },
+          {
+            "label": "斯威士兰",
+            "value": "SZ"
+          },
+          {
+            "label": "瑞典",
+            "value": "SE"
+          },
+          {
+            "label": "瑞士",
+            "value": "CH"
+          },
+          {
+            "label": "叙利亚",
+            "value": "SY"
+          },
+          {
+            "label": "中国台湾",
+            "value": "TW"
+          },
+          {
+            "label": "塔吉克斯坦",
+            "value": "TJ"
+          },
+          {
+            "label": "坦桑尼亚",
+            "value": "TZ"
+          },
+          {
+            "label": "泰国",
+            "value": "TH"
+          },
+          {
+            "label": "多哥",
+            "value": "TG"
+          },
+          {
+            "label": "托克劳",
+            "value": "TK"
+          },
+          {
+            "label": "汤加",
+            "value": "TO"
+          },
+          {
+            "label": "特立尼达和多巴哥",
+            "value": "TT"
+          },
+          {
+            "label": "特里斯坦",
+            "value": "TA"
+          },
+          {
+            "label": "突尼斯",
+            "value": "TN"
+          },
+          {
+            "label": "土耳其",
+            "value": "TR"
+          },
+          {
+            "label": "土库曼斯坦",
+            "value": "TM"
+          },
+          {
+            "label": "特克斯和凯科斯群岛",
+            "value": "TC"
+          },
+          {
+            "label": "图瓦卢",
+            "value": "TV"
+          },
+          {
+            "label": "乌干达",
+            "value": "UG"
+          },
+          {
+            "label": "乌克兰",
+            "value": "UA"
+          },
+          {
+            "label": "阿拉伯联合酋长国",
+            "value": "AE"
+          },
+          {
+            "label": "美国本土外小岛屿",
+            "value": "UM"
+          },
+          {
+            "label": "乌拉圭",
+            "value": "UY"
+          },
+          {
+            "label": "乌兹别克斯坦",
+            "value": "UZ"
+          },
+          {
+            "label": "瓦努阿图",
+            "value": "VU"
+          },
+          {
+            "label": "梵蒂冈",
+            "value": "VA"
+          },
+          {
+            "label": "委内瑞拉",
+            "value": "VE"
+          },
+          {
+            "label": "越南",
+            "value": "VN"
+          },
+          {
+            "label": "英属维尔京群岛",
+            "value": "VG"
+          },
+          {
+            "label": "美属维尔京群岛",
+            "value": "VI"
+          },
+          {
+            "label": "瓦利斯群岛和富图纳群岛",
+            "value": "WF"
+          },
+          {
+            "label": "西撒哈拉",
+            "value": "EH"
+          },
+          {
+            "label": "西萨摩亚",
+            "value": "WS"
+          },
+          {
+            "label": "也门阿拉伯共合国",
+            "value": "YE"
+          },
+          {
+            "label": "南斯拉夫",
+            "value": "JU"
+          },
+          {
+            "label": "扎伊尔",
+            "value": "ZR"
+          },
+          {
+            "label": "赞比亚",
+            "value": "ZM"
+          },
+          {
+            "label": "津巴布韦",
+            "value": "ZW"
+          },
+          {
+            "label": "121",
+            "value": "12"
+          }
+        ],
+        "optionsSource": {
+          "type": "network",
+          "urlSuffix": "/wms/front/country/get_list",
+          "valueKey": "countryCode",
+          "labelKey": "countryName"
+        }
+      },
+      {
+        "label": "邮编",
+        "name": "el-id-7473-59",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-59"
+        }
+      },
+      {
+        "label": "重量",
+        "name": "el-id-7473-60",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-60"
+        }
+      },
+      {
+        "label": "尺寸",
+        "name": "el-id-7473-61",
+        "type": "input",
+        "placeholder": "长",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-61"
+        }
+      },
+      {
+        "label": "尺寸",
+        "name": "el-id-7473-62",
+        "type": "input",
+        "placeholder": "宽",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-62"
+        }
+      },
+      {
+        "label": "尺寸",
+        "name": "el-id-7473-63",
+        "type": "input",
+        "placeholder": "高",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-63"
+        }
+      },
+      {
+        "label": "商品总件数",
+        "name": "el-id-7473-64",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7473-64"
+        }
+      },
+      {
+        "label": "是否住宅",
+        "name": "el-id-7473-65",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-7473-44'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "0"
+          },
+          {
+            "label": "是",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "label": "签名服务",
+        "name": "el-id-7473-66",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-7473-46'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "0"
+          },
+          {
+            "label": "普通签名",
+            "value": "1"
+          },
+          {
+            "label": "成人签名",
+            "value": "2"
+          }
+        ]
+      },
+      {
+        "label": "保险服务",
+        "name": "el-id-7473-67",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-7473-48'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "0"
+          },
+          {
+            "label": "是",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "label": "含电池",
+        "name": "el-id-7473-68",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-7473-50'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "否",
+            "value": "0"
+          },
+          {
+            "label": "是",
+            "value": "1"
+          }
+        ]
+      },
+      {
+        "label": "包装要求",
+        "name": "el-id-7473-69",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-7473-52'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "无",
+            "value": "0"
+          },
+          {
+            "label": "仓选包材",
+            "value": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "价格ID",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "收费分区ID",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "费用类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "计费重量 [kg]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "费用",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "币种",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "费用试算",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('费用试算')"
+      }
+    },
+    {
+      "text": "比价",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('比价')"
+      }
+    },
+    {
+      "text": "试算",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('试算')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-7473-0",
+      "el-id-7473-7",
+      "el-id-7473-9",
+      "el-id-7473-13",
+      "tab-0",
+      "tab-1",
+      "tab-2",
+      "pane-0",
+      "el-id-7473-18",
+      "el-id-7473-54",
+      "el-id-7473-21",
+      "el-id-7473-55",
+      "el-id-7473-27",
+      "el-id-7473-56",
+      "el-id-7473-33",
+      "el-id-7473-57",
+      "el-id-7473-36",
+      "el-id-7473-58",
+      "el-id-7473-39",
+      "el-id-7473-59",
+      "el-id-7473-40",
+      "el-id-7473-60",
+      "el-id-7473-41",
+      "el-id-7473-61",
+      "el-id-7473-62",
+      "el-id-7473-63",
+      "el-id-7473-42",
+      "el-id-7473-64",
+      "el-id-7473-43",
+      "el-id-7473-65",
+      "el-id-7473-45",
+      "el-id-7473-66",
+      "el-id-7473-47",
+      "el-id-7473-67",
+      "el-id-7473-49",
+      "el-id-7473-68",
+      "el-id-7473-51",
+      "el-id-7473-69",
+      "el-popper-container-7473",
+      "el-id-7473-1",
+      "el-id-7473-10",
+      "el-id-7473-14",
+      "el-id-7473-20",
+      "el-id-7473-72",
+      "el-id-7473-19",
+      "el-id-7473-70",
+      "el-id-7473-71",
+      "el-id-7473-23",
+      "el-id-7473-22",
+      "el-id-7473-24",
+      "el-id-7473-25",
+      "el-id-7473-26",
+      "el-id-7473-29",
+      "el-id-7473-28",
+      "el-id-7473-30",
+      "el-id-7473-31",
+      "el-id-7473-32",
+      "el-id-7473-35",
+      "el-id-7473-34",
+      "el-id-7473-38",
+      "el-id-7473-334",
+      "el-id-7473-37",
+      "el-id-7473-73",
+      "el-id-7473-74",
+      "el-id-7473-75",
+      "el-id-7473-76",
+      "el-id-7473-77",
+      "el-id-7473-78",
+      "el-id-7473-79",
+      "el-id-7473-80",
+      "el-id-7473-81",
+      "el-id-7473-82",
+      "el-id-7473-83",
+      "el-id-7473-84",
+      "el-id-7473-85",
+      "el-id-7473-86",
+      "el-id-7473-87",
+      "el-id-7473-88",
+      "el-id-7473-89",
+      "el-id-7473-90",
+      "el-id-7473-91",
+      "el-id-7473-92",
+      "el-id-7473-93",
+      "el-id-7473-94",
+      "el-id-7473-95",
+      "el-id-7473-96",
+      "el-id-7473-97",
+      "el-id-7473-98",
+      "el-id-7473-99",
+      "el-id-7473-100",
+      "el-id-7473-101",
+      "el-id-7473-102",
+      "el-id-7473-103",
+      "el-id-7473-104",
+      "el-id-7473-105",
+      "el-id-7473-106",
+      "el-id-7473-107",
+      "el-id-7473-108",
+      "el-id-7473-109",
+      "el-id-7473-110",
+      "el-id-7473-111",
+      "el-id-7473-112",
+      "el-id-7473-113",
+      "el-id-7473-114",
+      "el-id-7473-115",
+      "el-id-7473-116",
+      "el-id-7473-117",
+      "el-id-7473-118",
+      "el-id-7473-119",
+      "el-id-7473-120",
+      "el-id-7473-121",
+      "el-id-7473-122",
+      "el-id-7473-123",
+      "el-id-7473-124",
+      "el-id-7473-125",
+      "el-id-7473-126",
+      "el-id-7473-127",
+      "el-id-7473-128",
+      "el-id-7473-129",
+      "el-id-7473-130",
+      "el-id-7473-131",
+      "el-id-7473-132",
+      "el-id-7473-133",
+      "el-id-7473-134",
+      "el-id-7473-135",
+      "el-id-7473-136",
+      "el-id-7473-137",
+      "el-id-7473-138",
+      "el-id-7473-139",
+      "el-id-7473-140",
+      "el-id-7473-141",
+      "el-id-7473-142",
+      "el-id-7473-143",
+      "el-id-7473-144",
+      "el-id-7473-145",
+      "el-id-7473-146",
+      "el-id-7473-147",
+      "el-id-7473-148",
+      "el-id-7473-149",
+      "el-id-7473-150",
+      "el-id-7473-151",
+      "el-id-7473-152",
+      "el-id-7473-153",
+      "el-id-7473-154",
+      "el-id-7473-155",
+      "el-id-7473-156",
+      "el-id-7473-157",
+      "el-id-7473-158",
+      "el-id-7473-159",
+      "el-id-7473-160",
+      "el-id-7473-161",
+      "el-id-7473-162",
+      "el-id-7473-163",
+      "el-id-7473-164",
+      "el-id-7473-165",
+      "el-id-7473-166",
+      "el-id-7473-167",
+      "el-id-7473-168",
+      "el-id-7473-169",
+      "el-id-7473-170",
+      "el-id-7473-171",
+      "el-id-7473-172",
+      "el-id-7473-173",
+      "el-id-7473-174",
+      "el-id-7473-175",
+      "el-id-7473-176",
+      "el-id-7473-177",
+      "el-id-7473-178",
+      "el-id-7473-179",
+      "el-id-7473-180",
+      "el-id-7473-181",
+      "el-id-7473-182",
+      "el-id-7473-183",
+      "el-id-7473-184",
+      "el-id-7473-185",
+      "el-id-7473-186",
+      "el-id-7473-187",
+      "el-id-7473-188",
+      "el-id-7473-189",
+      "el-id-7473-190",
+      "el-id-7473-191",
+      "el-id-7473-192",
+      "el-id-7473-193",
+      "el-id-7473-194",
+      "el-id-7473-195",
+      "el-id-7473-196",
+      "el-id-7473-197",
+      "el-id-7473-198",
+      "el-id-7473-199",
+      "el-id-7473-200",
+      "el-id-7473-201",
+      "el-id-7473-202",
+      "el-id-7473-203",
+      "el-id-7473-204",
+      "el-id-7473-205",
+      "el-id-7473-206",
+      "el-id-7473-207",
+      "el-id-7473-208",
+      "el-id-7473-209",
+      "el-id-7473-210",
+      "el-id-7473-211",
+      "el-id-7473-212",
+      "el-id-7473-213",
+      "el-id-7473-214",
+      "el-id-7473-215",
+      "el-id-7473-216",
+      "el-id-7473-217",
+      "el-id-7473-218",
+      "el-id-7473-219",
+      "el-id-7473-220",
+      "el-id-7473-221",
+      "el-id-7473-222",
+      "el-id-7473-223",
+      "el-id-7473-224",
+      "el-id-7473-225",
+      "el-id-7473-226",
+      "el-id-7473-227",
+      "el-id-7473-228",
+      "el-id-7473-229",
+      "el-id-7473-230",
+      "el-id-7473-231",
+      "el-id-7473-232",
+      "el-id-7473-233",
+      "el-id-7473-234",
+      "el-id-7473-235",
+      "el-id-7473-236",
+      "el-id-7473-237",
+      "el-id-7473-238",
+      "el-id-7473-239",
+      "el-id-7473-240",
+      "el-id-7473-241",
+      "el-id-7473-242",
+      "el-id-7473-243",
+      "el-id-7473-244",
+      "el-id-7473-245",
+      "el-id-7473-246",
+      "el-id-7473-247",
+      "el-id-7473-248",
+      "el-id-7473-249",
+      "el-id-7473-250",
+      "el-id-7473-251",
+      "el-id-7473-252",
+      "el-id-7473-253",
+      "el-id-7473-254",
+      "el-id-7473-255",
+      "el-id-7473-256",
+      "el-id-7473-257",
+      "el-id-7473-258",
+      "el-id-7473-259",
+      "el-id-7473-260",
+      "el-id-7473-261",
+      "el-id-7473-262",
+      "el-id-7473-263",
+      "el-id-7473-264",
+      "el-id-7473-265",
+      "el-id-7473-266",
+      "el-id-7473-267",
+      "el-id-7473-268",
+      "el-id-7473-269",
+      "el-id-7473-270",
+      "el-id-7473-271",
+      "el-id-7473-272",
+      "el-id-7473-273",
+      "el-id-7473-274",
+      "el-id-7473-275",
+      "el-id-7473-276",
+      "el-id-7473-277",
+      "el-id-7473-278",
+      "el-id-7473-279",
+      "el-id-7473-280",
+      "el-id-7473-281",
+      "el-id-7473-282",
+      "el-id-7473-283",
+      "el-id-7473-284",
+      "el-id-7473-285",
+      "el-id-7473-286",
+      "el-id-7473-287",
+      "el-id-7473-288",
+      "el-id-7473-289",
+      "el-id-7473-290",
+      "el-id-7473-291",
+      "el-id-7473-292",
+      "el-id-7473-293",
+      "el-id-7473-294",
+      "el-id-7473-295",
+      "el-id-7473-296",
+      "el-id-7473-297",
+      "el-id-7473-298",
+      "el-id-7473-299",
+      "el-id-7473-300",
+      "el-id-7473-301",
+      "el-id-7473-302",
+      "el-id-7473-303",
+      "el-id-7473-304",
+      "el-id-7473-305",
+      "el-id-7473-306",
+      "el-id-7473-307",
+      "el-id-7473-308",
+      "el-id-7473-309",
+      "el-id-7473-310",
+      "el-id-7473-311",
+      "el-id-7473-312",
+      "el-id-7473-313",
+      "el-id-7473-314",
+      "el-id-7473-315",
+      "el-id-7473-316",
+      "el-id-7473-317",
+      "el-id-7473-318",
+      "el-id-7473-319",
+      "el-id-7473-320",
+      "el-id-7473-321",
+      "el-id-7473-322",
+      "el-id-7473-323",
+      "el-id-7473-324",
+      "el-id-7473-325",
+      "el-id-7473-326",
+      "el-id-7473-327",
+      "el-id-7473-328",
+      "el-id-7473-329",
+      "el-id-7473-330",
+      "el-id-7473-331",
+      "el-id-7473-332",
+      "el-id-7473-333"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 2,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/shipping_method/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 2,
+      "dataItemKeys": [
+        "smId",
+        "smCode",
+        "smNameCn",
+        "smName",
+        "warehouseCodeList",
+        "warehouseIdList",
+        "logisticsBusinessType",
+        "orderBusinessType"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/country/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 261,
+      "dataItemKeys": [
+        "countryName",
+        "countryNameEn",
+        "countryCode"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

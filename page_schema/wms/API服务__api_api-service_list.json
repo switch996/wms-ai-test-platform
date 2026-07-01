@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:48:28+08:00",
+  "menuPath": [
+    "API服务"
+  ],
+  "route": "/api/api-service/list",
+  "title": "API服务",
+  "url": "http://uat.wms.clowark.com/api/api-service/list",
+  "searchForm": {
+    "fields": []
+  },
+  "toolbar": [],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [],
+    "dataTestIds": []
+  },
+  "warnings": [
+    "页面初始可见结构为空，可能需要额外交互后才能暴露业务控件"
+  ]
+}

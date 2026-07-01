@@ -1,0 +1,451 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:47:56+08:00",
+  "menuPath": [
+    "TOC库存"
+  ],
+  "route": "/warehouse/inventory/stockOverviewListTOC",
+  "title": "TOC库存",
+  "url": "http://uat.wms.clowark.com/warehouse/inventory/stockOverviewListTOC",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "可售",
+        "name": "el-id-5681-89",
+        "type": "number_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5681-89"
+        }
+      },
+      {
+        "label": "仓库",
+        "name": "el-id-5681-85",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5681-85"
+        }
+      },
+      {
+        "label": "商品编码",
+        "name": "el-id-5681-87",
+        "type": "input",
+        "placeholder": "模糊查询",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5681-87"
+        }
+      },
+      {
+        "label": "客户代码",
+        "name": "el-id-5681-88",
+        "type": "input",
+        "placeholder": "客户代码",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5681-88"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "导出",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出')"
+      }
+    },
+    {
+      "text": "导入库存",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导入库存')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "商品编码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "商品名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "客户代码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓库",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "在途()12144()662.73 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "待上架()190()4.35 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "总库存()102865()26427.06 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "待出库()38()0.57 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "监管()0()0 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "监管锁定",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "不良品()20()46.26 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "已出库()49",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "TOC库存",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('TOC库存')"
+      }
+    },
+    {
+      "text": "TOC批次",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('TOC批次')"
+      }
+    },
+    {
+      "text": "TOC批次日志",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('TOC批次日志')"
+      }
+    },
+    {
+      "text": "TOC批次库龄",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('TOC批次库龄')"
+      }
+    },
+    {
+      "text": "TOC批次库龄日志",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('TOC批次库龄日志')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-5681-17",
+      "el-id-5681-23",
+      "el-id-5681-50",
+      "el-id-5681-52",
+      "el-id-5681-56",
+      "tab-0",
+      "tab-1",
+      "tab-2",
+      "tab-3",
+      "tab-4",
+      "pane-0",
+      "el-id-5681-85",
+      "el-id-5681-87",
+      "el-id-5681-88",
+      "el-id-5681-89",
+      "el-id-5681-90",
+      "el-id-5681-91",
+      "el-id-5681-92",
+      "el-id-5681-93",
+      "el-popper-container-5681",
+      "el-id-5681-0",
+      "el-id-5681-1",
+      "el-id-5681-2",
+      "el-id-5681-3",
+      "el-id-5681-4",
+      "el-id-5681-5",
+      "el-id-5681-6",
+      "el-id-5681-7",
+      "el-id-5681-8",
+      "el-id-5681-9",
+      "el-id-5681-10",
+      "el-id-5681-11",
+      "el-id-5681-12",
+      "el-id-5681-13",
+      "el-id-5681-14",
+      "el-id-5681-18",
+      "el-id-5681-24",
+      "el-id-5681-53",
+      "el-id-5681-57",
+      "el-id-5681-66",
+      "el-id-5681-98",
+      "el-id-5681-65",
+      "el-id-5681-95",
+      "el-id-5681-96",
+      "el-id-5681-97",
+      "el-id-5681-67",
+      "el-id-5681-86",
+      "el-id-5681-70",
+      "el-id-5681-69",
+      "el-id-5681-71",
+      "el-id-5681-72",
+      "el-id-5681-73",
+      "el-id-5681-74",
+      "el-id-5681-76",
+      "el-id-5681-75",
+      "el-id-5681-77",
+      "el-id-5681-78",
+      "el-id-5681-79",
+      "el-id-5681-80",
+      "el-id-5681-81",
+      "el-id-5681-82",
+      "el-id-5681-94"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/warehouse/get_user_warehouse_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 3,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode",
+        "timeZone"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/product_inventory/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "qtyType": 0,
+        "startQty": null,
+        "endQty": null,
+        "productBarcodeList": null,
+        "productBarcodeLike": "",
+        "warehouseCode": "",
+        "customerCode": "",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/product_inventory/inventory_statistic",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "qtyType": 0,
+        "startQty": null,
+        "endQty": null,
+        "productBarcodeList": null,
+        "productBarcodeLike": "",
+        "warehouseCode": "",
+        "customerCode": "",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "totalOnway",
+        "totalPending",
+        "totalSellable",
+        "totalReserved",
+        "totalSupervise",
+        "totalHold",
+        "totalUnsellable",
+        "totalShipped",
+        "warehouseVolume",
+        "customerVolume",
+        "productVolume",
+        "totalOnwayVolume",
+        "totalPendingVolume",
+        "totalSellableVolume",
+        "totalReservedVolume",
+        "totalSuperviseVolume",
+        "totalHoldVolume",
+        "totalUnsellableVolume",
+        "totalShippedVolume"
+      ]
+    }
+  ]
+}

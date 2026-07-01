@@ -1,0 +1,225 @@
+{
+  "wms:/warehouse/inventory/stockOverviewListTOC": {
+    "url": "http://uat.wms.clowark.com/warehouse/inventory/stockOverviewListTOC",
+    "fields": [
+      {
+        "label": "仓库",
+        "name": "el-id-5077-85",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-85"
+        }
+      },
+      {
+        "label": "商品编码",
+        "name": "el-id-5077-87",
+        "type": "input",
+        "placeholder": "模糊查询",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-87"
+        }
+      },
+      {
+        "label": "客户代码",
+        "name": "el-id-5077-88",
+        "type": "input",
+        "placeholder": "客户代码",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-88"
+        }
+      },
+      {
+        "label": "可售",
+        "name": "el-id-5077-89",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-89"
+        }
+      },
+      {
+        "label": "",
+        "name": "el-id-5077-90",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-90"
+        }
+      },
+      {
+        "label": "",
+        "name": "el-id-5077-91",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-91"
+        }
+      }
+    ],
+    "empties": [
+      {
+        "label": "",
+        "name": "el-id-5077-90",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-90"
+        }
+      },
+      {
+        "label": "",
+        "name": "el-id-5077-91",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5077-91"
+        }
+      }
+    ]
+  },
+  "wms:/customer/customer/list": {
+    "url": "http://uat.wms.clowark.com/customer/customer/list",
+    "fields": [
+      {
+        "label": "模糊查询",
+        "name": "el-id-5516-94",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-94"
+        }
+      },
+      {
+        "label": "模糊查询",
+        "name": "el-id-5516-95",
+        "type": "input",
+        "placeholder": "客户代码",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-95"
+        }
+      },
+      {
+        "label": "模糊查询",
+        "name": "el-id-5516-96",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-96"
+        }
+      },
+      {
+        "label": "模糊查询",
+        "name": "el-id-5516-97",
+        "type": "input",
+        "placeholder": "邮箱",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-97"
+        }
+      },
+      {
+        "label": "模糊查询",
+        "name": "el-id-5516-98",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-98"
+        }
+      },
+      {
+        "label": "模糊查询",
+        "name": "el-id-5516-99",
+        "type": "input",
+        "placeholder": "公司名称",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-99"
+        }
+      },
+      {
+        "label": "仓库",
+        "name": "el-id-5516-100",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-100"
+        }
+      },
+      {
+        "label": "全部",
+        "name": "el-id-5516-102",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-102"
+        }
+      },
+      {
+        "label": "开始日期",
+        "name": "el-id-5516-103",
+        "type": "date_range",
+        "placeholder": "开始日期",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5516-103"
+        }
+      },
+      {
+        "label": "结束日期",
+        "name": "",
+        "type": "date_range",
+        "placeholder": "结束日期",
+        "required": false,
+        "selector": {
+          "primary": "input[placeholder='结束日期']",
+          "fragile": true
+        }
+      },
+      {
+        "label": "radio-group",
+        "name": "el-id-5516-93",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-5516-65'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "注册完成",
+            "value": "0"
+          },
+          {
+            "label": "未通过审核",
+            "value": "1"
+          },
+          {
+            "label": "通过审核",
+            "value": "2"
+          },
+          {
+            "label": "停用",
+            "value": "3"
+          }
+        ]
+      }
+    ],
+    "empties": []
+  }
+}

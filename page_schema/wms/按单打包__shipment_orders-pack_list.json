@@ -1,0 +1,202 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:46:23+08:00",
+  "menuPath": [
+    "按单打包"
+  ],
+  "route": "/shipment/orders-pack/list",
+  "title": "按单打包",
+  "url": "http://uat.wms.clowark.com/shipment/orders-pack/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "订单号",
+        "name": "el-id-5871-68",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5871-68"
+        }
+      },
+      {
+        "label": "radio-group",
+        "name": "el-id-5871-67",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-5871-65'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "BC",
+            "value": "BC"
+          },
+          {
+            "label": "光速云",
+            "value": "光速云"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "BC - 打印机配置",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('BC - 打印机配置')"
+      }
+    },
+    {
+      "text": "标记问题件",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('标记问题件')"
+      }
+    },
+    {
+      "text": "打印标签",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('打印标签')"
+      }
+    }
+  ],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-5871-17",
+      "el-id-5871-23",
+      "el-id-5871-50",
+      "el-id-5871-52",
+      "el-id-5871-56",
+      "el-id-5871-67",
+      "el-id-5871-66",
+      "el-id-5871-68",
+      "el-popper-container-5871",
+      "el-id-5871-0",
+      "el-id-5871-1",
+      "el-id-5871-2",
+      "el-id-5871-3",
+      "el-id-5871-4",
+      "el-id-5871-5",
+      "el-id-5871-6",
+      "el-id-5871-7",
+      "el-id-5871-8",
+      "el-id-5871-9",
+      "el-id-5871-10",
+      "el-id-5871-11",
+      "el-id-5871-12",
+      "el-id-5871-13",
+      "el-id-5871-14",
+      "el-id-5871-18",
+      "el-id-5871-24",
+      "el-id-5871-53",
+      "el-id-5871-57"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

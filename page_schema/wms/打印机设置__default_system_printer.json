@@ -1,0 +1,606 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:47:36+08:00",
+  "menuPath": [
+    "打印机设置"
+  ],
+  "route": "/default/system/printer",
+  "title": "打印插件：",
+  "url": "http://uat.wms.clowark.com/default/system/printer",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "全部：",
+        "name": "el-id-673-98",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-98"
+        }
+      },
+      {
+        "label": "70x30：",
+        "name": "el-id-673-99",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-99"
+        }
+      },
+      {
+        "label": "70x20：",
+        "name": "el-id-673-100",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-100"
+        }
+      },
+      {
+        "label": "60x30：",
+        "name": "el-id-673-101",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-101"
+        }
+      },
+      {
+        "label": "100x30：",
+        "name": "el-id-673-102",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-102"
+        }
+      },
+      {
+        "label": "A4：",
+        "name": "el-id-673-103",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-103"
+        }
+      },
+      {
+        "label": "Letter：",
+        "name": "el-id-673-104",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-104"
+        }
+      },
+      {
+        "label": "70x48：",
+        "name": "el-id-673-105",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-105"
+        }
+      },
+      {
+        "label": "100x100：",
+        "name": "el-id-673-106",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-106"
+        }
+      },
+      {
+        "label": "100x150：",
+        "name": "el-id-673-107",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-107"
+        }
+      },
+      {
+        "label": "全部：",
+        "name": "el-id-673-108",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-108"
+        }
+      },
+      {
+        "label": "[FDX_G]HZM_FedEx Ground：",
+        "name": "el-id-673-166",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-166"
+        }
+      },
+      {
+        "label": "[USPS_GA]ZDA USPS Ground Advantage：",
+        "name": "el-id-673-167",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-167"
+        }
+      },
+      {
+        "label": "[UPS_MI]UPS Mail Innovations：",
+        "name": "el-id-673-168",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-168"
+        }
+      },
+      {
+        "label": "[FDX_G1]FedEx Ground_1：",
+        "name": "el-id-673-169",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-169"
+        }
+      },
+      {
+        "label": "[UPS_G]UPS Ground：",
+        "name": "el-id-673-170",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-170"
+        }
+      },
+      {
+        "label": "[TEST_CHANNEL]YWE 测试渠道：",
+        "name": "el-id-673-171",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-171"
+        }
+      },
+      {
+        "label": "[USPS_G1]USPS Ground1：",
+        "name": "el-id-673-172",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-172"
+        }
+      },
+      {
+        "label": "[GOFO]GOFO：",
+        "name": "el-id-673-173",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-173"
+        }
+      },
+      {
+        "label": "[YWE]YWE：",
+        "name": "el-id-673-174",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-174"
+        }
+      },
+      {
+        "label": "[USPS-LAX1-G2]USPS-LAX1-G2：",
+        "name": "el-id-673-175",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-175"
+        }
+      },
+      {
+        "label": "[USPS-LAX2-G2]USPS-LAX2-G2：",
+        "name": "el-id-673-176",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-176"
+        }
+      },
+      {
+        "label": "[JY_UPS_MULTI]UPS Ground 多包裹：",
+        "name": "el-id-673-177",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-177"
+        }
+      },
+      {
+        "label": "[PP_YWE]燕文 - 后置打单：",
+        "name": "el-id-673-178",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-178"
+        }
+      },
+      {
+        "label": "[GOFO_PP]GOFO后置打单：",
+        "name": "el-id-673-179",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-179"
+        }
+      },
+      {
+        "label": "[USPS_GA_PP]ZDA USPS GA 后置打单：",
+        "name": "el-id-673-180",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-180"
+        }
+      },
+      {
+        "label": "[PICKUP]自提：",
+        "name": "el-id-673-181",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-181"
+        }
+      },
+      {
+        "label": "[SEMITEMU]TEMU 线上渠道：",
+        "name": "el-id-673-182",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-182"
+        }
+      },
+      {
+        "label": "[SKL_FDX_G]GDE FedEx Ground：",
+        "name": "el-id-673-183",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-183"
+        }
+      },
+      {
+        "label": "[TEST01]TEST01：",
+        "name": "el-id-673-184",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-673-184"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "前往光速云官网下载",
+      "kind": "download",
+      "danger": false,
+      "selector": {
+        "primary": "a:has-text('前往光速云官网下载')"
+      }
+    },
+    {
+      "text": "保存",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('保存')"
+      }
+    }
+  ],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-673-17",
+      "el-id-673-23",
+      "el-id-673-50",
+      "el-id-673-52",
+      "el-id-673-56",
+      "el-id-673-65",
+      "el-id-673-98",
+      "el-id-673-68",
+      "el-id-673-99",
+      "el-id-673-71",
+      "el-id-673-100",
+      "el-id-673-74",
+      "el-id-673-101",
+      "el-id-673-77",
+      "el-id-673-102",
+      "el-id-673-80",
+      "el-id-673-103",
+      "el-id-673-83",
+      "el-id-673-104",
+      "el-id-673-86",
+      "el-id-673-105",
+      "el-id-673-89",
+      "el-id-673-106",
+      "el-id-673-92",
+      "el-id-673-107",
+      "el-id-673-95",
+      "el-id-673-108",
+      "el-id-673-109",
+      "el-id-673-166",
+      "el-id-673-112",
+      "el-id-673-167",
+      "el-id-673-115",
+      "el-id-673-168",
+      "el-id-673-118",
+      "el-id-673-169",
+      "el-id-673-121",
+      "el-id-673-170",
+      "el-id-673-124",
+      "el-id-673-171",
+      "el-id-673-127",
+      "el-id-673-172",
+      "el-id-673-130",
+      "el-id-673-173",
+      "el-id-673-133",
+      "el-id-673-174",
+      "el-id-673-136",
+      "el-id-673-175",
+      "el-id-673-139",
+      "el-id-673-176",
+      "el-id-673-142",
+      "el-id-673-177",
+      "el-id-673-145",
+      "el-id-673-178",
+      "el-id-673-148",
+      "el-id-673-179",
+      "el-id-673-151",
+      "el-id-673-180",
+      "el-id-673-154",
+      "el-id-673-181",
+      "el-id-673-157",
+      "el-id-673-182",
+      "el-id-673-160",
+      "el-id-673-183",
+      "el-id-673-163",
+      "el-id-673-184",
+      "el-popper-container-673",
+      "el-id-673-0",
+      "el-id-673-1",
+      "el-id-673-2",
+      "el-id-673-3",
+      "el-id-673-4",
+      "el-id-673-5",
+      "el-id-673-6",
+      "el-id-673-7",
+      "el-id-673-8",
+      "el-id-673-9",
+      "el-id-673-10",
+      "el-id-673-11",
+      "el-id-673-12",
+      "el-id-673-13",
+      "el-id-673-14",
+      "el-id-673-18",
+      "el-id-673-24",
+      "el-id-673-53",
+      "el-id-673-57",
+      "el-id-673-67",
+      "el-id-673-66",
+      "el-id-673-70",
+      "el-id-673-69",
+      "el-id-673-73",
+      "el-id-673-72",
+      "el-id-673-76",
+      "el-id-673-75",
+      "el-id-673-79",
+      "el-id-673-78",
+      "el-id-673-82",
+      "el-id-673-81",
+      "el-id-673-85",
+      "el-id-673-84",
+      "el-id-673-88",
+      "el-id-673-87",
+      "el-id-673-91",
+      "el-id-673-90",
+      "el-id-673-94",
+      "el-id-673-93",
+      "el-id-673-97",
+      "el-id-673-96",
+      "el-id-673-111",
+      "el-id-673-110",
+      "el-id-673-114",
+      "el-id-673-113",
+      "el-id-673-117",
+      "el-id-673-116",
+      "el-id-673-120",
+      "el-id-673-119",
+      "el-id-673-123",
+      "el-id-673-122",
+      "el-id-673-126",
+      "el-id-673-125",
+      "el-id-673-129",
+      "el-id-673-128",
+      "el-id-673-132",
+      "el-id-673-131",
+      "el-id-673-135",
+      "el-id-673-134",
+      "el-id-673-138",
+      "el-id-673-137",
+      "el-id-673-141",
+      "el-id-673-140",
+      "el-id-673-144",
+      "el-id-673-143",
+      "el-id-673-147",
+      "el-id-673-146",
+      "el-id-673-150",
+      "el-id-673-149",
+      "el-id-673-153",
+      "el-id-673-152",
+      "el-id-673-156",
+      "el-id-673-155",
+      "el-id-673-159",
+      "el-id-673-158",
+      "el-id-673-162",
+      "el-id-673-161",
+      "el-id-673-165",
+      "el-id-673-164",
+      "el-id-673-185",
+      "el-id-673-186"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/service_channel/get_cache_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "scId",
+        "spId",
+        "scCode",
+        "scName",
+        "scNameEn"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

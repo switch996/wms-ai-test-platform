@@ -1,0 +1,228 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:48:12+08:00",
+  "menuPath": [
+    "物流产品组"
+  ],
+  "route": "/channel/sp-product-group/list",
+  "title": "物流产品组",
+  "url": "http://uat.wms.clowark.com/channel/sp-product-group/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "产品组代码：",
+        "name": "el-id-523-75",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-523-75"
+        }
+      },
+      {
+        "label": "中文名称：",
+        "name": "el-id-523-76",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-523-76"
+        }
+      },
+      {
+        "label": "英文名称：",
+        "name": "el-id-523-77",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-523-77"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "产品组代码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "中文名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "英文名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-523-17",
+      "el-id-523-23",
+      "el-id-523-50",
+      "el-id-523-52",
+      "el-id-523-56",
+      "el-id-523-65",
+      "el-id-523-75",
+      "el-id-523-66",
+      "el-id-523-76",
+      "el-id-523-67",
+      "el-id-523-77",
+      "el-id-523-68",
+      "el-id-523-78",
+      "el-id-523-79",
+      "el-popper-container-523",
+      "el-id-523-0",
+      "el-id-523-1",
+      "el-id-523-2",
+      "el-id-523-3",
+      "el-id-523-4",
+      "el-id-523-5",
+      "el-id-523-6",
+      "el-id-523-7",
+      "el-id-523-8",
+      "el-id-523-9",
+      "el-id-523-10",
+      "el-id-523-11",
+      "el-id-523-12",
+      "el-id-523-13",
+      "el-id-523-14",
+      "el-id-523-18",
+      "el-id-523-24",
+      "el-id-523-53",
+      "el-id-523-57",
+      "el-id-523-70",
+      "el-id-523-69",
+      "el-id-523-71",
+      "el-id-523-72",
+      "el-id-523-73",
+      "el-id-523-74"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

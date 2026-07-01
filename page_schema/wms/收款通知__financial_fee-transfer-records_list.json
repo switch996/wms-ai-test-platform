@@ -1,0 +1,332 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:43:52+08:00",
+  "menuPath": [
+    "收款通知"
+  ],
+  "route": "/financial/fee-transfer-records/list",
+  "title": "收款通知",
+  "url": "http://uat.wms.clowark.com/financial/fee-transfer-records/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "交易时间",
+        "name": "el-id-5935-84",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5935-84"
+        }
+      },
+      {
+        "label": "结算对象类型",
+        "name": "el-id-5935-81",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5935-81"
+        }
+      },
+      {
+        "label": "结算对象",
+        "name": "el-id-5935-82",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5935-82"
+        }
+      },
+      {
+        "label": "交易号",
+        "name": "el-id-5935-83",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5935-83"
+        }
+      }
+    ]
+  },
+  "toolbar": [],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "基本信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "交易信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "费用信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "我方账号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "查看",
+        "selector": {
+          "primary": "button:has-text('查看')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "全部",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('全部')"
+      }
+    },
+    {
+      "text": "作废",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('作废')"
+      }
+    },
+    {
+      "text": "草稿",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('草稿')"
+      }
+    },
+    {
+      "text": "已审核",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('已审核')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-5935-17",
+      "el-id-5935-23",
+      "el-id-5935-50",
+      "el-id-5935-52",
+      "el-id-5935-56",
+      "tab-",
+      "tab-0",
+      "tab-1",
+      "tab-2",
+      "pane-",
+      "pane-0",
+      "pane-1",
+      "pane-2",
+      "el-id-5935-81",
+      "el-id-5935-82",
+      "el-id-5935-83",
+      "el-id-5935-84",
+      "el-id-5935-85",
+      "el-id-5935-86",
+      "el-popper-container-5935",
+      "el-id-5935-0",
+      "el-id-5935-1",
+      "el-id-5935-2",
+      "el-id-5935-3",
+      "el-id-5935-4",
+      "el-id-5935-5",
+      "el-id-5935-6",
+      "el-id-5935-7",
+      "el-id-5935-8",
+      "el-id-5935-9",
+      "el-id-5935-10",
+      "el-id-5935-11",
+      "el-id-5935-12",
+      "el-id-5935-13",
+      "el-id-5935-14",
+      "el-id-5935-18",
+      "el-id-5935-24",
+      "el-id-5935-53",
+      "el-id-5935-57",
+      "el-id-5935-66",
+      "el-id-5935-65",
+      "el-id-5935-67",
+      "el-id-5935-68",
+      "el-id-5935-69",
+      "el-id-5935-70",
+      "el-id-5935-74",
+      "el-id-5935-73",
+      "el-id-5935-75",
+      "el-id-5935-76",
+      "el-id-5935-77",
+      "el-id-5935-78",
+      "el-id-5935-79",
+      "el-id-5935-80"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/fee_transfer_records/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "ftrStatus": "",
+        "soCode": null,
+        "pmCode": "",
+        "payerCode": "",
+        "ftrTransactionNo": "",
+        "fromTime": "2026-05-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

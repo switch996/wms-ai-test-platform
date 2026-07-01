@@ -1,0 +1,386 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:45:38+08:00",
+  "menuPath": [
+    "上架管理"
+  ],
+  "route": "/receiving/putaway-detail/list",
+  "title": "上架管理",
+  "url": "http://uat.wms.clowark.com/receiving/putaway-detail/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间",
+        "name": "el-id-1335-97",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1335-97"
+        }
+      },
+      {
+        "label": "入库单号",
+        "name": "el-id-1335-93",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1335-93"
+        }
+      },
+      {
+        "label": "入库单号",
+        "name": "el-id-1335-94",
+        "type": "input",
+        "placeholder": "支持多个单号，每个以空格分割",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1335-94"
+        }
+      },
+      {
+        "label": "仓库",
+        "name": "el-id-1335-95",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1335-95"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-1335-96",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1335-96"
+        }
+      },
+      {
+        "label": "上架状态",
+        "name": "el-id-1335-92",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-1335-65'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "待上架",
+            "value": "0"
+          },
+          {
+            "label": "完成",
+            "value": "1"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "商品编码 / 箱产品",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "业务类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓库",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "库位",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "容器号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "上架员",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "日期",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "上架",
+        "selector": {
+          "primary": "button:has-text('上架')"
+        }
+      },
+      {
+        "text": "未到货",
+        "selector": {
+          "primary": "button:has-text('未到货')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-1335-17",
+      "el-id-1335-23",
+      "el-id-1335-50",
+      "el-id-1335-52",
+      "el-id-1335-56",
+      "el-id-1335-92",
+      "el-id-1335-93",
+      "el-id-1335-94",
+      "el-id-1335-95",
+      "el-id-1335-96",
+      "el-id-1335-97",
+      "el-id-1335-102",
+      "el-id-1335-103",
+      "el-popper-container-1335",
+      "el-id-1335-0",
+      "el-id-1335-1",
+      "el-id-1335-2",
+      "el-id-1335-3",
+      "el-id-1335-4",
+      "el-id-1335-5",
+      "el-id-1335-6",
+      "el-id-1335-7",
+      "el-id-1335-8",
+      "el-id-1335-9",
+      "el-id-1335-10",
+      "el-id-1335-11",
+      "el-id-1335-12",
+      "el-id-1335-13",
+      "el-id-1335-14",
+      "el-id-1335-18",
+      "el-id-1335-24",
+      "el-id-1335-53",
+      "el-id-1335-57",
+      "el-id-1335-67",
+      "el-id-1335-66",
+      "el-id-1335-68",
+      "el-id-1335-69",
+      "el-id-1335-70",
+      "el-id-1335-71",
+      "el-id-1335-72",
+      "el-id-1335-75",
+      "el-id-1335-107",
+      "el-id-1335-74",
+      "el-id-1335-104",
+      "el-id-1335-105",
+      "el-id-1335-106",
+      "el-id-1335-76",
+      "el-id-1335-78",
+      "el-id-1335-77",
+      "el-id-1335-79",
+      "el-id-1335-80",
+      "el-id-1335-81",
+      "el-id-1335-98",
+      "el-id-1335-99",
+      "el-id-1335-100",
+      "el-id-1335-101",
+      "el-id-1335-85",
+      "el-id-1335-84",
+      "el-id-1335-86",
+      "el-id-1335-87",
+      "el-id-1335-88",
+      "el-id-1335-89",
+      "el-id-1335-90",
+      "el-id-1335-91"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/warehouse/get_user_warehouse_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 3,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode",
+        "timeZone"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/putaway/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "status": "",
+        "codeType": 0,
+        "warehouseId": "",
+        "businessType": null,
+        "timeType": 0,
+        "fromTime": "2026-01-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

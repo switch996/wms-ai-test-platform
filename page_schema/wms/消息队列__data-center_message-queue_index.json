@@ -1,0 +1,348 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:42:28+08:00",
+  "menuPath": [
+    "消息队列"
+  ],
+  "route": "/data-center/message-queue/index",
+  "title": "消息队列",
+  "url": "http://uat.wms.clowark.com/data-center/message-queue/index",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "业务单号：",
+        "name": "el-id-3103-88",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-3103-88"
+        }
+      },
+      {
+        "label": "消息类型：",
+        "name": "el-id-3103-89",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-3103-89"
+        }
+      },
+      {
+        "label": "消息状态：",
+        "name": "消息状态：",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "全部",
+            "value": "全部"
+          },
+          {
+            "label": "待处理",
+            "value": "待处理"
+          },
+          {
+            "label": "失败",
+            "value": "失败"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "批量重试",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('批量重试')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "业务单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "消息类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "已同步次数",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "最大同步次数",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "处理间隔",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "消息体",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "消息队列",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('消息队列')"
+      }
+    },
+    {
+      "text": "成功消息队列日志",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('成功消息队列日志')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-3103-17",
+      "el-id-3103-23",
+      "el-id-3103-50",
+      "el-id-3103-52",
+      "el-id-3103-56",
+      "tab-0",
+      "tab-1",
+      "pane-0",
+      "el-id-3103-65",
+      "el-id-3103-66",
+      "el-id-3103-88",
+      "el-id-3103-67",
+      "el-id-3103-89",
+      "el-id-3103-70",
+      "el-id-3103-96",
+      "el-id-3103-90",
+      "el-id-3103-91",
+      "pane-1",
+      "el-id-3103-77",
+      "el-id-3103-92",
+      "el-id-3103-78",
+      "el-id-3103-93",
+      "el-id-3103-81",
+      "el-id-3103-94",
+      "el-id-3103-95",
+      "el-popper-container-3103",
+      "el-id-3103-0",
+      "el-id-3103-1",
+      "el-id-3103-2",
+      "el-id-3103-3",
+      "el-id-3103-4",
+      "el-id-3103-5",
+      "el-id-3103-6",
+      "el-id-3103-7",
+      "el-id-3103-8",
+      "el-id-3103-9",
+      "el-id-3103-10",
+      "el-id-3103-11",
+      "el-id-3103-12",
+      "el-id-3103-13",
+      "el-id-3103-14",
+      "el-id-3103-18",
+      "el-id-3103-24",
+      "el-id-3103-53",
+      "el-id-3103-57",
+      "el-id-3103-69",
+      "el-id-3103-68",
+      "el-id-3103-97",
+      "el-id-3103-98",
+      "el-id-3103-99",
+      "el-id-3103-100",
+      "el-id-3103-101",
+      "el-id-3103-102",
+      "el-id-3103-103",
+      "el-id-3103-104",
+      "el-id-3103-105",
+      "el-id-3103-106",
+      "el-id-3103-107",
+      "el-id-3103-72",
+      "el-id-3103-71",
+      "el-id-3103-73",
+      "el-id-3103-74",
+      "el-id-3103-75",
+      "el-id-3103-76",
+      "el-id-3103-80",
+      "el-id-3103-79",
+      "el-id-3103-108",
+      "el-id-3103-109",
+      "el-id-3103-110",
+      "el-id-3103-111",
+      "el-id-3103-112",
+      "el-id-3103-113",
+      "el-id-3103-114",
+      "el-id-3103-115",
+      "el-id-3103-116",
+      "el-id-3103-117",
+      "el-id-3103-118",
+      "el-id-3103-83",
+      "el-id-3103-82",
+      "el-id-3103-84",
+      "el-id-3103-85",
+      "el-id-3103-86",
+      "el-id-3103-87"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/message_queue/get_type_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {},
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 11,
+      "dataItemKeys": [
+        "value",
+        "label"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

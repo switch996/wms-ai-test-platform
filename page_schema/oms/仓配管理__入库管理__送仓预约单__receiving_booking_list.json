@@ -1,0 +1,372 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:38+08:00",
+  "menuPath": [
+    "仓配管理",
+    "入库管理",
+    "送仓预约单"
+  ],
+  "route": "/receiving/booking/list",
+  "title": "送仓预约单",
+  "url": "http://uat.oms.clowark.com/receiving/booking/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间",
+        "name": "el-id-5291-51",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5291-51"
+        }
+      },
+      {
+        "label": "预约单号",
+        "name": "el-id-5291-46",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5291-46"
+        }
+      },
+      {
+        "label": "预约单号",
+        "name": "el-id-5291-47",
+        "type": "input",
+        "placeholder": "支持多个单号，每个以空格分割",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5291-47"
+        }
+      },
+      {
+        "label": "目的仓库",
+        "name": "el-id-5291-48",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5291-48"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-5291-49",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5291-49"
+        }
+      },
+      {
+        "label": "创建时间",
+        "name": "el-id-5291-50",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5291-50"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "预约单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "入库单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "跟踪号/海柜号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "业务类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "送货信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "货代公司信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "全部",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('全部')"
+      }
+    },
+    {
+      "text": "草稿",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('草稿')"
+      }
+    },
+    {
+      "text": "待预约",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('待预约')"
+      }
+    },
+    {
+      "text": "待送仓",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('待送仓')"
+      }
+    },
+    {
+      "text": "已送仓",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('已送仓')"
+      }
+    },
+    {
+      "text": "已取消",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('已取消')"
+      }
+    },
+    {
+      "text": "已废弃",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('已废弃')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-5291-0",
+      "el-id-5291-7",
+      "el-id-5291-9",
+      "el-id-5291-13",
+      "tab-",
+      "tab-0",
+      "tab-10",
+      "tab-30",
+      "tab-40",
+      "tab-70",
+      "tab-80",
+      "pane-",
+      "pane-0",
+      "pane-10",
+      "pane-30",
+      "pane-40",
+      "pane-70",
+      "pane-80",
+      "el-id-5291-46",
+      "el-id-5291-47",
+      "el-id-5291-48",
+      "el-id-5291-49",
+      "el-id-5291-50",
+      "el-id-5291-51",
+      "el-id-5291-52",
+      "el-id-5291-53",
+      "el-popper-container-5291",
+      "el-id-5291-1",
+      "el-id-5291-10",
+      "el-id-5291-14",
+      "el-id-5291-19",
+      "el-id-5291-18",
+      "el-id-5291-20",
+      "el-id-5291-21",
+      "el-id-5291-22",
+      "el-id-5291-25",
+      "el-id-5291-24",
+      "el-id-5291-27",
+      "el-id-5291-26",
+      "el-id-5291-28",
+      "el-id-5291-29",
+      "el-id-5291-31",
+      "el-id-5291-30",
+      "el-id-5291-32",
+      "el-id-5291-33",
+      "el-id-5291-34",
+      "el-id-5291-35",
+      "el-id-5291-39",
+      "el-id-5291-38",
+      "el-id-5291-40",
+      "el-id-5291-41",
+      "el-id-5291-42",
+      "el-id-5291-43",
+      "el-id-5291-44",
+      "el-id-5291-45",
+      "message_1",
+      "message_2",
+      "message_3"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/receiving_booking/stat_booking_status",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "bookingStatus": "",
+        "codeType": 0,
+        "businessType": null,
+        "warehouseId": "",
+        "timeType": 0,
+        "fromTime": "2026-01-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59"
+      },
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/receiving_booking/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "bookingStatus": "",
+        "codeType": 0,
+        "businessType": null,
+        "warehouseId": "",
+        "timeType": 0,
+        "fromTime": "2026-01-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    }
+  ]
+}

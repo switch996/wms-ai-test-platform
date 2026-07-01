@@ -1,0 +1,318 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:41:50+08:00",
+  "menuPath": [
+    "菜单管理"
+  ],
+  "route": "/system/menu/list",
+  "title": "菜单管理",
+  "url": "http://uat.wms.clowark.com/system/menu/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "菜单标题",
+        "name": "el-id-6663-77",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6663-77"
+        }
+      },
+      {
+        "label": "英文标题",
+        "name": "el-id-6663-78",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6663-78"
+        }
+      },
+      {
+        "label": "系统",
+        "name": "el-id-6663-79",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6663-79"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "菜单标题",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "英文标题",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "系统",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "Url",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "图标",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "样式",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "排序",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "编辑",
+        "selector": {
+          "primary": "button:has-text('编辑')"
+        }
+      },
+      {
+        "text": "删除",
+        "selector": {
+          "primary": "button:has-text('删除')"
+        }
+      },
+      {
+        "text": "添加子菜单",
+        "selector": {
+          "primary": "button:has-text('添加子菜单')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-6663-17",
+      "el-id-6663-23",
+      "el-id-6663-50",
+      "el-id-6663-52",
+      "el-id-6663-56",
+      "el-id-6663-77",
+      "el-id-6663-78",
+      "el-id-6663-79",
+      "el-id-6663-80",
+      "el-id-6663-81",
+      "el-popper-container-6663",
+      "el-id-6663-0",
+      "el-id-6663-1",
+      "el-id-6663-2",
+      "el-id-6663-3",
+      "el-id-6663-4",
+      "el-id-6663-5",
+      "el-id-6663-6",
+      "el-id-6663-7",
+      "el-id-6663-8",
+      "el-id-6663-9",
+      "el-id-6663-10",
+      "el-id-6663-11",
+      "el-id-6663-12",
+      "el-id-6663-13",
+      "el-id-6663-14",
+      "el-id-6663-18",
+      "el-id-6663-24",
+      "el-id-6663-53",
+      "el-id-6663-57",
+      "el-id-6663-66",
+      "el-id-6663-65",
+      "el-id-6663-82",
+      "el-id-6663-83",
+      "el-id-6663-84",
+      "el-id-6663-68",
+      "el-id-6663-67",
+      "el-id-6663-69",
+      "el-id-6663-70",
+      "el-id-6663-71",
+      "el-id-6663-72",
+      "el-id-6663-73",
+      "el-id-6663-74"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_system/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 2,
+      "dataItemKeys": [
+        "usId",
+        "usCode",
+        "usTitle",
+        "usTitleEn"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "usId": "",
+        "umTitle": "",
+        "umTitleEn": "",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

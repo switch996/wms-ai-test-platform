@@ -1,0 +1,24 @@
+[
+  {
+    "index": 0,
+    "tag": "DIV",
+    "className": "el-upload el-upload--picture-card",
+    "name": null,
+    "label": "",
+    "formItemText": "支持JPG、JPEG、PNG、BMP格式，单个文件大小不超过5MB，最多上传10个文件",
+    "parentHtml": "<ul class=\"el-upload-list el-upload-list--picture-card\"><div class=\"el-upload el-upload--picture-card\" tabindex=\"0\" aria-disabled=\"false\" role=\"button\"><i data-v-1183bac8=\"\" class=\"el-icon\" style=\"font-size: 45px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" class=\"iconify iconify--mdi\"><path fill=\"currentColor\" d=\"M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3zm-4.7 6H5c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v8.3c-.6-.2-1.3-.3-2-.3c-1.1 0-2.2.3-3.1.9L14.5 12L11 16.5l-2.5-3L5 18h8.1c-.1.3-.1.7-.1 1c0 .7.1 1.4.3 2\"></path></svg></i><!--v-if--><input class=\"el-upload__input\" name=\"file\" multiple=\"\" accept=\".jpg,.jpeg,.png,.bmp\" type=\"file\"></div></ul>",
+    "uploadHtml": "<div class=\"el-upload el-upload--picture-card\" tabindex=\"0\" aria-disabled=\"false\" role=\"button\"><i data-v-1183bac8=\"\" class=\"el-icon\" style=\"font-size: 45px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" class=\"iconify iconify--mdi\"><path fill=\"currentColor\" d=\"M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3zm-4.7 6H5c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v8.3c-.6-.2-1.3-.3-2-.3c-1.1 0-2.2.3-3.1.9L14.5 12L11 16.5l-2.5-3L5 18h8.1c-.1.3-.1.7-.1 1c0 .7.1 1.4.3 2\"></path></svg></i><!--v-if--><input class=\"el-upload__input\" name=\"file\" multiple=\"\" accept=\".jpg,.jpeg,.png,.bmp\" type=\"file\"></div>",
+    "sectionText": "基本信息品类商品名称0 / 150商品英文名称0 / 150SKU0 / 24自定义编码0 / 50FNSKU0 / 50申报价值USD中文申报名称0 / 200英文申报名称0 / 200海关编码0 / 20额外信息品牌0 / 150商品型号0 / 150商品链接0 / 150原产国(三字码)0 / 3商品材质英文0 / 200商品用途英文0 / 200商品单价商品零售价商品单位0 / 150商品颜色0 / 150商品税率商品款式0 / 150平台0 / 150货物类型包裹信封商品描述0 / 500规格信息商品重量kg商品净重kg商品长cm商品宽cm商品高cm箱规0 / 150含电池不含电池含电池是否液体否是是否带磁否是是否易碎否是商品图片支持JPG、JPEG、PNG、BMP格式，单个文件大小不超过5MB，最多上传10个文件"
+  },
+  {
+    "index": 1,
+    "tag": "INPUT",
+    "className": "el-upload__input",
+    "name": "file",
+    "label": "",
+    "formItemText": "支持JPG、JPEG、PNG、BMP格式，单个文件大小不超过5MB，最多上传10个文件",
+    "parentHtml": "<div class=\"el-upload el-upload--picture-card\" tabindex=\"0\" aria-disabled=\"false\" role=\"button\"><i data-v-1183bac8=\"\" class=\"el-icon\" style=\"font-size: 45px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" class=\"iconify iconify--mdi\"><path fill=\"currentColor\" d=\"M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3zm-4.7 6H5c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v8.3c-.6-.2-1.3-.3-2-.3c-1.1 0-2.2.3-3.1.9L14.5 12L11 16.5l-2.5-3L5 18h8.1c-.1.3-.1.7-.1 1c0 .7.1 1.4.3 2\"></path></svg></i><!--v-if--><input class=\"el-upload__input\" name=\"file\" multiple=\"\" accept=\".jpg,.jpeg,.png,.bmp\" type=\"file\"></div>",
+    "uploadHtml": "<div class=\"el-upload el-upload--picture-card\" tabindex=\"0\" aria-disabled=\"false\" role=\"button\"><i data-v-1183bac8=\"\" class=\"el-icon\" style=\"font-size: 45px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" class=\"iconify iconify--mdi\"><path fill=\"currentColor\" d=\"M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3zm-4.7 6H5c-1.1 0-2-.9-2-2V5c0-1.1.9-2 2-2h14c1.1 0 2 .9 2 2v8.3c-.6-.2-1.3-.3-2-.3c-1.1 0-2.2.3-3.1.9L14.5 12L11 16.5l-2.5-3L5 18h8.1c-.1.3-.1.7-.1 1c0 .7.1 1.4.3 2\"></path></svg></i><!--v-if--><input class=\"el-upload__input\" name=\"file\" multiple=\"\" accept=\".jpg,.jpeg,.png,.bmp\" type=\"file\"></div>",
+    "sectionText": "基本信息品类商品名称0 / 150商品英文名称0 / 150SKU0 / 24自定义编码0 / 50FNSKU0 / 50申报价值USD中文申报名称0 / 200英文申报名称0 / 200海关编码0 / 20额外信息品牌0 / 150商品型号0 / 150商品链接0 / 150原产国(三字码)0 / 3商品材质英文0 / 200商品用途英文0 / 200商品单价商品零售价商品单位0 / 150商品颜色0 / 150商品税率商品款式0 / 150平台0 / 150货物类型包裹信封商品描述0 / 500规格信息商品重量kg商品净重kg商品长cm商品宽cm商品高cm箱规0 / 150含电池不含电池含电池是否液体否是是否带磁否是是否易碎否是商品图片支持JPG、JPEG、PNG、BMP格式，单个文件大小不超过5MB，最多上传10个文件"
+  }
+]

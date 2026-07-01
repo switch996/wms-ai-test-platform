@@ -1,0 +1,173 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:45:34+08:00",
+  "menuPath": [
+    "上架"
+  ],
+  "route": "/receiving/putaway-detail/putaway",
+  "title": "上架",
+  "url": "http://uat.wms.clowark.com/receiving/putaway-detail/putaway",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "入库单号",
+        "name": "el-id-96-73",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-96-73"
+        }
+      },
+      {
+        "label": "入库单号",
+        "name": "el-id-96-74",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-96-74"
+        }
+      }
+    ]
+  },
+  "toolbar": [],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-96-17",
+      "el-id-96-23",
+      "el-id-96-50",
+      "el-id-96-52",
+      "el-id-96-56",
+      "el-id-96-73",
+      "el-id-96-74",
+      "el-popper-container-96",
+      "el-id-96-0",
+      "el-id-96-1",
+      "el-id-96-2",
+      "el-id-96-3",
+      "el-id-96-4",
+      "el-id-96-5",
+      "el-id-96-6",
+      "el-id-96-7",
+      "el-id-96-8",
+      "el-id-96-9",
+      "el-id-96-10",
+      "el-id-96-11",
+      "el-id-96-12",
+      "el-id-96-13",
+      "el-id-96-14",
+      "el-id-96-18",
+      "el-id-96-24",
+      "el-id-96-53",
+      "el-id-96-57",
+      "el-id-96-66",
+      "el-id-96-65",
+      "el-id-96-67",
+      "el-id-96-68",
+      "el-id-96-69",
+      "el-id-96-70",
+      "el-id-96-71",
+      "el-id-96-72"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

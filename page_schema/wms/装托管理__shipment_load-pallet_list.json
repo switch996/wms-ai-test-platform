@@ -1,0 +1,421 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:46:44+08:00",
+  "menuPath": [
+    "装托管理"
+  ],
+  "route": "/shipment/load-pallet/list",
+  "title": "装托管理",
+  "url": "http://uat.wms.clowark.com/shipment/load-pallet/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间",
+        "name": "el-id-8874-112",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-112"
+        }
+      },
+      {
+        "label": "订单号",
+        "name": "el-id-8874-103",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-103"
+        }
+      },
+      {
+        "label": "订单号",
+        "name": "el-id-8874-104",
+        "type": "input",
+        "placeholder": "支持多个单号，每个以空格分割",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-104"
+        }
+      },
+      {
+        "label": "仓库",
+        "name": "el-id-8874-105",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-105"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-8874-106",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-106"
+        }
+      },
+      {
+        "label": "客户代码",
+        "name": "el-id-8874-107",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-107"
+        }
+      },
+      {
+        "label": "SKU",
+        "name": "el-id-8874-108",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-108"
+        }
+      },
+      {
+        "label": "SKU",
+        "name": "el-id-8874-110",
+        "type": "input",
+        "placeholder": "模糊查询",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-110"
+        }
+      },
+      {
+        "label": "创建时间",
+        "name": "el-id-8874-111",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8874-111"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "导入",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导入')"
+      }
+    },
+    {
+      "text": "导出",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出')"
+      }
+    },
+    {
+      "text": "打印",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('打印')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "托号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "订单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "客户代码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓库",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "托型号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "托尺寸(CM)",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "托重量(KG)",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "箱子信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "日期",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-8874-17",
+      "el-id-8874-23",
+      "el-id-8874-50",
+      "el-id-8874-52",
+      "el-id-8874-56",
+      "el-id-8874-103",
+      "el-id-8874-104",
+      "el-id-8874-105",
+      "el-id-8874-106",
+      "el-id-8874-107",
+      "el-id-8874-108",
+      "el-id-8874-110",
+      "el-id-8874-111",
+      "el-id-8874-112",
+      "el-id-8874-113",
+      "el-id-8874-114",
+      "el-popper-container-8874",
+      "el-id-8874-0",
+      "el-id-8874-1",
+      "el-id-8874-2",
+      "el-id-8874-3",
+      "el-id-8874-4",
+      "el-id-8874-5",
+      "el-id-8874-6",
+      "el-id-8874-7",
+      "el-id-8874-8",
+      "el-id-8874-9",
+      "el-id-8874-10",
+      "el-id-8874-11",
+      "el-id-8874-12",
+      "el-id-8874-13",
+      "el-id-8874-14",
+      "el-id-8874-18",
+      "el-id-8874-24",
+      "el-id-8874-53",
+      "el-id-8874-57",
+      "el-id-8874-66",
+      "el-id-8874-65",
+      "el-id-8874-67",
+      "el-id-8874-68",
+      "el-id-8874-69",
+      "el-id-8874-72",
+      "el-id-8874-118",
+      "el-id-8874-71",
+      "el-id-8874-115",
+      "el-id-8874-116",
+      "el-id-8874-117",
+      "el-id-8874-74",
+      "el-id-8874-73",
+      "el-id-8874-75",
+      "el-id-8874-76",
+      "el-id-8874-77",
+      "el-id-8874-79",
+      "el-id-8874-78",
+      "el-id-8874-80",
+      "el-id-8874-81",
+      "el-id-8874-82",
+      "el-id-8874-109",
+      "el-id-8874-85",
+      "el-id-8874-84",
+      "el-id-8874-86",
+      "el-id-8874-87",
+      "el-id-8874-88",
+      "el-id-8874-92",
+      "el-id-8874-91",
+      "el-id-8874-93",
+      "el-id-8874-94",
+      "el-id-8874-95",
+      "el-id-8874-96",
+      "el-id-8874-97",
+      "el-id-8874-98"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/warehouse/get_user_warehouse_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 3,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode",
+        "timeZone"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/load_pallet/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "codeType": 0,
+        "warehouseId": "",
+        "orderBusinessType": "",
+        "customerCode": "",
+        "timeType": 0,
+        "fromTime": "2026-06-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "boxModelLike": "",
+        "boxModelList": null,
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

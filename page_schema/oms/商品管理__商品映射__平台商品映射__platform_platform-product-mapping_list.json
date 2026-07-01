@@ -1,0 +1,215 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:21+08:00",
+  "menuPath": [
+    "商品管理",
+    "商品映射",
+    "平台商品映射"
+  ],
+  "route": "/platform/platform-product-mapping/list",
+  "title": "平台商品映射",
+  "url": "http://uat.oms.clowark.com/platform/platform-product-mapping/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "平台",
+        "name": "el-id-4090-34",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4090-34"
+        }
+      },
+      {
+        "label": "平台SKU",
+        "name": "el-id-4090-35",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4090-35"
+        }
+      },
+      {
+        "label": "系统SKU",
+        "name": "el-id-4090-36",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4090-36"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    },
+    {
+      "text": "批量导入",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('批量导入')"
+      }
+    },
+    {
+      "text": "删除",
+      "kind": "default",
+      "danger": true,
+      "selector": {
+        "primary": "button:has-text('删除')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "平台SKU",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "系统SKU",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "平台名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-4090-0",
+      "el-id-4090-7",
+      "el-id-4090-9",
+      "el-id-4090-13",
+      "el-id-4090-34",
+      "el-id-4090-35",
+      "el-id-4090-36",
+      "el-id-4090-37",
+      "el-id-4090-38",
+      "el-popper-container-4090",
+      "el-id-4090-1",
+      "el-id-4090-10",
+      "el-id-4090-14",
+      "el-id-4090-21",
+      "el-id-4090-20",
+      "el-id-4090-22",
+      "el-id-4090-23",
+      "el-id-4090-24",
+      "el-id-4090-25",
+      "el-id-4090-26",
+      "el-id-4090-27",
+      "message_1",
+      "message_2"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/platform_product_mapping/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "status": "",
+        "platformCode": "",
+        "platformProductSku": "",
+        "productSku": "",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    }
+  ]
+}

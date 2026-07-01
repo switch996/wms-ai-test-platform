@@ -1,0 +1,57 @@
+{
+  "oms": {
+    "/order/order-list/list": {
+      "output": "page_schema\\oms\\出库单管理__出库管理__订单列表__order_order-list_list.json",
+      "fieldCount": 15,
+      "emptyFields": [],
+      "dateRangeFields": [
+        {
+          "label": "创建时间",
+          "name": "el-id-8837-110",
+          "type": "date_range",
+          "placeholder": "",
+          "required": false,
+          "selector": {
+            "primary": "#el-id-8837-110"
+          }
+        }
+      ]
+    },
+    "/receiving/receiving/index": {
+      "output": "page_schema\\oms\\仓配管理__入库管理__入库单列表__receiving_receiving_index.json",
+      "fieldCount": 11,
+      "emptyFields": [],
+      "dateRangeFields": [
+        {
+          "label": "创建时间",
+          "name": "el-id-3813-73",
+          "type": "date_range",
+          "placeholder": "",
+          "required": false,
+          "selector": {
+            "primary": "#el-id-3813-73"
+          }
+        }
+      ]
+    }
+  },
+  "wms": {
+    "/customer/customer/list": {
+      "output": "page_schema\\wms\\客户列表__customer_customer_list.json",
+      "fieldCount": 10,
+      "emptyFields": [],
+      "dateRangeFields": [
+        {
+          "label": "注册时间",
+          "name": "el-id-9659-103",
+          "type": "date_range",
+          "placeholder": "",
+          "required": false,
+          "selector": {
+            "primary": "#el-id-9659-103"
+          }
+        }
+      ]
+    }
+  }
+}

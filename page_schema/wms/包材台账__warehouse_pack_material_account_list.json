@@ -1,0 +1,347 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:42:09+08:00",
+  "menuPath": [
+    "包材台账"
+  ],
+  "route": "/warehouse/pack_material_account/list",
+  "title": "包材台账",
+  "url": "http://uat.wms.clowark.com/warehouse/pack_material_account/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "数量",
+        "name": "el-id-213-82",
+        "type": "number_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-213-82"
+        }
+      },
+      {
+        "label": "更新时间",
+        "name": "el-id-213-84",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-213-84"
+        }
+      },
+      {
+        "label": "包材编码",
+        "name": "el-id-213-80",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-213-80"
+        }
+      },
+      {
+        "label": "仓库",
+        "name": "el-id-213-81",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-213-81"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "包材入库",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('包材入库')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "包材编码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "包材名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "包材类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "重量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "尺寸",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓库",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "可用数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "已用数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "调整",
+        "selector": {
+          "primary": "button:has-text('调整')"
+        }
+      },
+      {
+        "text": "日志",
+        "selector": {
+          "primary": "button:has-text('日志')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-213-17",
+      "el-id-213-23",
+      "el-id-213-50",
+      "el-id-213-52",
+      "el-id-213-56",
+      "el-id-213-80",
+      "el-id-213-81",
+      "el-id-213-82",
+      "el-id-213-83",
+      "el-id-213-84",
+      "el-id-213-85",
+      "el-id-213-86",
+      "el-popper-container-213",
+      "el-id-213-0",
+      "el-id-213-1",
+      "el-id-213-2",
+      "el-id-213-3",
+      "el-id-213-4",
+      "el-id-213-5",
+      "el-id-213-6",
+      "el-id-213-7",
+      "el-id-213-8",
+      "el-id-213-9",
+      "el-id-213-10",
+      "el-id-213-11",
+      "el-id-213-12",
+      "el-id-213-13",
+      "el-id-213-14",
+      "el-id-213-18",
+      "el-id-213-24",
+      "el-id-213-53",
+      "el-id-213-57",
+      "el-id-213-66",
+      "el-id-213-90",
+      "el-id-213-65",
+      "el-id-213-87",
+      "el-id-213-88",
+      "el-id-213-89",
+      "el-id-213-67",
+      "el-id-213-71",
+      "el-id-213-70",
+      "el-id-213-72",
+      "el-id-213-73",
+      "el-id-213-74",
+      "el-id-213-75",
+      "el-id-213-76",
+      "el-id-213-77"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/warehouse/get_user_warehouse_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 3,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode",
+        "timeZone"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/pack_material_account/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "packMaterialCode": "",
+        "warehouseId": "",
+        "startQty": null,
+        "endQty": null,
+        "timeType": 0,
+        "fromTime": null,
+        "toTime": null,
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

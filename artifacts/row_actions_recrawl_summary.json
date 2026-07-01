@@ -1,0 +1,66 @@
+{
+  "/order/order-list/list": {
+    "output": "page_schema\\oms\\出库单管理__出库管理__订单列表__order_order-list_list.json",
+    "rowActions": [
+      {
+        "text": "复制",
+        "selector": {
+          "primary": "button:has-text('复制')"
+        }
+      },
+      {
+        "text": "补传附件",
+        "selector": {
+          "primary": "button:has-text('补传附件')"
+        }
+      },
+      {
+        "text": "编辑",
+        "selector": {
+          "primary": "button:has-text('编辑')"
+        }
+      }
+    ]
+  },
+  "/receiving/receiving/index": {
+    "output": "page_schema\\oms\\仓配管理__入库管理__入库单列表__receiving_receiving_index.json",
+    "rowActions": [
+      {
+        "text": "调整预计到仓时间",
+        "selector": {
+          "primary": "button:has-text('调整预计到仓时间')"
+        }
+      },
+      {
+        "text": "编辑跟踪号",
+        "selector": {
+          "primary": "button:has-text('编辑跟踪号')"
+        }
+      },
+      {
+        "text": "复制",
+        "selector": {
+          "primary": "button:has-text('复制')"
+        }
+      },
+      {
+        "text": "打印",
+        "selector": {
+          "primary": "button:has-text('打印')"
+        }
+      },
+      {
+        "text": "取消",
+        "selector": {
+          "primary": "button:has-text('取消')"
+        }
+      },
+      {
+        "text": "入库预约",
+        "selector": {
+          "primary": "button:has-text('入库预约')"
+        }
+      }
+    ]
+  }
+}

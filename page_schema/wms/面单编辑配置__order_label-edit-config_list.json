@@ -1,0 +1,216 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:47:48+08:00",
+  "menuPath": [
+    "面单编辑配置"
+  ],
+  "route": "/order/label-edit-config/list",
+  "title": "面单编辑配置",
+  "url": "http://uat.wms.clowark.com/order/label-edit-config/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "承运商：",
+        "name": "el-id-9485-74",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9485-74"
+        }
+      },
+      {
+        "label": "关键字：",
+        "name": "el-id-9485-75",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9485-75"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "承运商",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "关键字",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-9485-17",
+      "el-id-9485-23",
+      "el-id-9485-50",
+      "el-id-9485-52",
+      "el-id-9485-56",
+      "el-id-9485-65",
+      "el-id-9485-74",
+      "el-id-9485-66",
+      "el-id-9485-75",
+      "el-id-9485-67",
+      "el-id-9485-76",
+      "el-id-9485-77",
+      "el-popper-container-9485",
+      "el-id-9485-0",
+      "el-id-9485-1",
+      "el-id-9485-2",
+      "el-id-9485-3",
+      "el-id-9485-4",
+      "el-id-9485-5",
+      "el-id-9485-6",
+      "el-id-9485-7",
+      "el-id-9485-8",
+      "el-id-9485-9",
+      "el-id-9485-10",
+      "el-id-9485-11",
+      "el-id-9485-12",
+      "el-id-9485-13",
+      "el-id-9485-14",
+      "el-id-9485-18",
+      "el-id-9485-24",
+      "el-id-9485-53",
+      "el-id-9485-57",
+      "el-id-9485-69",
+      "el-id-9485-68",
+      "el-id-9485-70",
+      "el-id-9485-71",
+      "el-id-9485-72",
+      "el-id-9485-73"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

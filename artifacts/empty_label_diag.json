@@ -1,0 +1,66 @@
+{
+  "oms:/receiving/receiving/create": [
+    {
+      "id": "file",
+      "found": true,
+      "outerHTML": "<input class=\"el-upload__input\" name=\"file\" multiple=\"\" accept=\".rar,.zip,.pdf,.docx,.xlsx,.xls,csv\" type=\"file\">",
+      "lineage": [
+        {
+          "tag": "INPUT",
+          "id": "",
+          "className": "el-upload__input",
+          "text": ""
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "className": "el-upload el-upload--text",
+          "text": "上传文件"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "className": "base_upload",
+          "text": "上传文件"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "className": "",
+          "text": "支持RAR、ZIP、PDF、DOCX、XLSX、XLS、CSV格式，文件大小不能超过20MB 上传文件"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "className": "el-form-item__content",
+          "text": "支持RAR、ZIP、PDF、DOCX、XLSX、XLS、CSV格式，文件大小不能超过20MB 上传文件"
+        },
+        {
+          "tag": "DIV",
+          "id": "",
+          "className": "el-form-item asterisk-left el-form-item--label-top common_form_item_normal2",
+          "text": "支持RAR、ZIP、PDF、DOCX、XLSX、XLS、CSV格式，文件大小不能超过20MB 上传文件"
+        }
+      ],
+      "prevText": "上传文件"
+    }
+  ],
+  "wms:/warehouse/inventory/stockOverviewListTOC": [
+    {
+      "id": "el-id-890-84",
+      "found": false
+    },
+    {
+      "id": "el-id-890-88",
+      "found": false
+    },
+    {
+      "id": "el-id-890-89",
+      "found": false
+    },
+    {
+      "id": "el-id-890-90",
+      "found": false
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:17+08:00",
+  "menuPath": [
+    "商品管理",
+    "商品管理",
+    "导入商品"
+  ],
+  "route": "/product/product/upload",
+  "title": "导入商品",
+  "url": "http://uat.oms.clowark.com/product/product/upload",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "file",
+        "name": "file",
+        "type": "upload",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[type='file'][name='file']"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "《下载模板》",
+      "kind": "download",
+      "danger": false,
+      "selector": {
+        "primary": "a:has-text('《下载模板》')"
+      }
+    }
+  ],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-2497-0",
+      "el-id-2497-7",
+      "el-id-2497-9",
+      "el-id-2497-13",
+      "el-popper-container-2497",
+      "el-id-2497-1",
+      "el-id-2497-10",
+      "el-id-2497-14",
+      "message_1"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    }
+  ]
+}

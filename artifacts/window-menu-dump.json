@@ -1,0 +1,13 @@
+[
+  {
+    "localStorageKeys": [
+      "WMS_COMMON",
+      "WMS_SESSION"
+    ]
+  },
+  {
+    "key": "WMS_SESSION",
+    "type": "localStorage",
+    "sample": "{\"userToken\":\"eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2NvZGUiOiJ3bXMyMDI2IiwidXNlcl9pZCI6MSwidXNlcl9uYW1lIjoi566h55CG5ZGYIiwidXNlcl9zb3VyY2UiOiJXTVMiLCJzeXN0ZW1fcm9sZV90eXBlIjoiMSIsInVzZXJfa2V5IjoiNDQ0OGU4OGEtODMzOS00NDU2LWEzYzgtNDc1ZmI1NjUyYTdkIiwiaWF0IjoxNzgyNzkyNjQ3LCJleHAiOjE3ODI4MzU4NDd9.w8r-S8Xy1GggJcpYCHobL0BAqRBJSeKPS63wWsKnWg56AQRSUWOsguOSKXplB4sW67pxWcyJ-dYkNUBhMRjxSg\",\"userInfo\":{\"userId\":1,\"userCode\":\"wms2026\",\"userName\":\"管理员\",\"userSource\":\"WMS\",\"customerCode\":null,\"isAdmin\":null},\"permissionList\":[\"customer:list:login\",\"warehouse:inventoryBatch:adjustInventory\",\"warehouse:inventory:importInventory\",\"warehouse:inventoryBatchTOB:adjustInventory\",\"warehouse:inventoryBatchTOB:moveLocation\",\"warehouse:inventoryBatchTOB:importInventory\",\"warehouse:inventoryBatchTOB:limitSupervise\"],\"menuList\":[{\"umId\":1,\"usId\":1,\"usCode\":\"WMS\",\"parentId\":0,\"name\":\"账号权限\",\"nameEn\":\"Account Permissions\",\"path\":\"\",\"icon\":\"\",\"children\":[{\"umId\":null,\"usId\":null,\"usCode\":null,\"parentId\":1,\"name\":\"用户中心\",\"nameEn\":\"User Center\",\"path\":\"/system/user/index\",\"icon\":\"\",\"children\":null},{\"umId\":null,\"usId\":null,\"usCode\":null,\"parentId\":1,\"name\":\"菜单管理\",\"nameEn\":\"Menu\",\"path\":\"/system/menu/list\",\"icon\":\"\",\"children\":"
+  }
+]

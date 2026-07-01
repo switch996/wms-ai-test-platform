@@ -1,0 +1,208 @@
+{
+  "loginOk": true,
+  "postLoginUrl": "http://uat.oms.clowark.com/home",
+  "order_list": {
+    "routeName": "order_list",
+    "pageTitle": "WTS 客户中心",
+    "url": "http://uat.oms.clowark.com/order/order-list/list",
+    "tables": [
+      {
+        "headers": [
+          "NO.",
+          "NO.",
+          "单号",
+          "单号",
+          "业务类型",
+          "业务类型",
+          "状态",
+          "状态",
+          "物流状态",
+          "物流状态",
+          "FBA ShipmentID",
+          "FBA ShipmentID",
+          "物流承运商",
+          "物流承运商",
+          "期望发货日期",
+          "期望发货日期",
+          "商品信息",
+          "商品信息",
+          "订单费用",
+          "订单费用",
+          "仓配信息",
+          "仓配信息",
+          "日期",
+          "日期",
+          "操作",
+          "操作"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      },
+      {
+        "headers": [
+          "费用类型",
+          "费用类型",
+          "金额",
+          "金额",
+          "币别",
+          "币别"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      }
+    ]
+  },
+  "receiving_list": {
+    "routeName": "receiving_list",
+    "pageTitle": "WTS 客户中心",
+    "url": "http://uat.oms.clowark.com/receiving/receiving/index",
+    "tables": [
+      {
+        "headers": [
+          "NO.",
+          "NO.",
+          "单号",
+          "单号",
+          "仓库",
+          "仓库",
+          "业务类型",
+          "业务类型",
+          "到仓方式",
+          "到仓方式",
+          "数量",
+          "数量",
+          "状态",
+          "状态",
+          "备注",
+          "备注",
+          "日期",
+          "日期",
+          "操作",
+          "操作"
+        ],
+        "actionIndex": -1,
+        "rowFound": false,
+        "note": "no-action-row"
+      }
+    ]
+  }
+}

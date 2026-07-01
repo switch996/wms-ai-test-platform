@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:51:08+08:00",
+  "menuPath": [
+    "出库单管理",
+    "出库管理",
+    "导入订单"
+  ],
+  "route": "/order/order/import",
+  "title": "导入订单",
+  "url": "http://uat.oms.clowark.com/order/order/import",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "radio-group",
+        "name": "el-id-8452-19",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-8452-18'][type='radio']",
+          "fragile": true
+        }
+      },
+      {
+        "label": "file",
+        "name": "file",
+        "type": "upload",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[type='file'][name='file']"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "下载TOC订单导入模板",
+      "kind": "download",
+      "danger": false,
+      "selector": {
+        "primary": "a:has-text('下载TOC订单导入模板')"
+      }
+    }
+  ],
+  "table": {
+    "selector": "table",
+    "columns": [],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-8452-0",
+      "el-id-8452-7",
+      "el-id-8452-9",
+      "el-id-8452-13",
+      "el-id-8452-19",
+      "el-popper-container-8452",
+      "el-id-8452-1",
+      "el-id-8452-10",
+      "el-id-8452-14"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

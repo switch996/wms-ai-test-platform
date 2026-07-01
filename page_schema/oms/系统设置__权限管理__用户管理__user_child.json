@@ -1,0 +1,243 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:51:43+08:00",
+  "menuPath": [
+    "系统设置",
+    "权限管理",
+    "用户管理"
+  ],
+  "route": "/user/child",
+  "title": "用户管理",
+  "url": "http://uat.oms.clowark.com/user/child",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "用户账号",
+        "name": "el-id-2492-28",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2492-28"
+        }
+      },
+      {
+        "label": "用户姓名",
+        "name": "el-id-2492-29",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2492-29"
+        }
+      },
+      {
+        "label": "英文名",
+        "name": "el-id-2492-30",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2492-30"
+        }
+      },
+      {
+        "label": "用户状态",
+        "name": "用户状态",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "全部",
+            "value": "全部"
+          },
+          {
+            "label": "禁用",
+            "value": "禁用"
+          },
+          {
+            "label": "可用",
+            "value": "可用"
+          },
+          {
+            "label": "未激活",
+            "value": "未激活"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "用户账号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "用户姓名",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "英文名",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "邮箱",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "手机号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "账号类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "最后登录时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-2492-0",
+      "el-id-2492-7",
+      "el-id-2492-9",
+      "el-id-2492-13",
+      "el-id-2492-18",
+      "el-id-2492-19",
+      "el-id-2492-28",
+      "el-id-2492-20",
+      "el-id-2492-29",
+      "el-id-2492-21",
+      "el-id-2492-30",
+      "el-id-2492-31",
+      "el-id-2492-32",
+      "el-popper-container-2492",
+      "el-id-2492-1",
+      "el-id-2492-10",
+      "el-id-2492-14",
+      "el-id-2492-23",
+      "el-id-2492-22",
+      "el-id-2492-24",
+      "el-id-2492-25",
+      "el-id-2492-26",
+      "el-id-2492-27"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

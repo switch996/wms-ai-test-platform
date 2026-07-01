@@ -1,0 +1,613 @@
+{
+  "title": "WTS 客户中心",
+  "url": "http://uat.oms.clowark.com/order/order-list/list",
+  "bodyTextHead": "WTS 客户中心\n商\n商品管理\n仓\n仓配管理\n出\n出库单管理\n出库管理\n订单列表\n新增订单\n新增销毁订单\n导入订单\n平台订单\n平台订单列表\n退\n退货管理\n财\n财务管理\n系\n系统设置\n首页\n订单列表\n测试环境(TEST)\n全部\n废弃\n草稿\n异常\n仓库处理中\n已发货\n单号\nSKU\n业务类型\n目的仓库\n物流产品\n物流承运商\n整托进出\n物流状态\n邮编\n创建时间\n查询\n重置\n导出\n批量上传面单\n提交审核\n废弃\n截单\n\t\nNO.\n\t\n单号\n\t\n业务类型\n\t\n状态\n\t\n物流状态\n\t\nFBA ShipmentID\n\t\n物流承运商\n\t\n期望发货日期\n\t\n商品信息\n\t\n订单费用\n\t\n仓配信息\n\t\n日期\n\t\n操作\n\t\n1\n\t\n订单号:\nOBCTEST-260626-0002\n参考号:TEST-4564634\n\t\nTOC\n\t\n仓库处理中\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n5\nSKU005\n* 1\n\t\n总费用:9 [USD]\n分区:zone1\n详情\n\t\n收件人国家:US\n仓库:WTS91710A\n物流产品:TEST_CHANNEL\n跟踪号:暂无\n\t\n创建时间:2026-06-26 19:06\n审核时间:2026-06-26 19:07\n出货时间:暂无\n\t\n复制\n补传附件\n\n\n\t\n2\n\t\n订单号:\nOBCTEST-260626-0001\n参考号:OB3443563453\n\t\nTOC\n\t\n仓库处理中\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n巴斯光年儿童用汽车安全椅\nBUZ-SAMPLE-45\n* 1\n\t\n总费用:12 [USD]\n分区:zone1\n详情\n\t\n收件人国家:US\n仓库:WTS91710A\n物流产品:TEST_CHANNEL\n跟踪号:暂无\n\t\n创建时间:2026-06-26 19:04\n审核时间:2026-06-26 19:07\n出货时间:暂无\n\t\n复制\n补传附件\n\n\n\t\n3\n\t\n订单号:\nOBCTEST-260625-0003\n参考号:YZ-0625-0003\n\t\nTOC\n\t\n已发货\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n测试1\nTEST0210001\n* 2\n\t\n总费用:11 [USD]\n分区:zone1\n详情\n\t\n收件人国家:US\n仓库:WTS91710A\n物流产品:TEST_CHANNEL\n跟踪号:5645643234\n\t\n创建时间:2026-06-25 09:56\n审核时间:2026-06-25 09:56\n出货时间:2026-06-25 10:13\n\t\n复制\n\n\n\t\n4\n\t\n订单号:\nOBCTEST-260625-0002\n参考号:YZ-0625-0002\n\t\nTOC\n\t\n废弃\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n暂无\n\t\n测试2\nTEST021002\n* 1\n\t\n总费用:暂无\n分区:暂无\n\t\n收件人国家:US\n仓库:WTS91710A\n物流产品:",
+  "snippets": {
+    "????": ""
+  },
+  "controls": [
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 107,
+      "left": 191.5,
+      "width": 150,
+      "height": 36,
+      "textAround": [
+        "单号",
+        "单号",
+        "单号",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 107,
+      "left": 645.5,
+      "width": 150,
+      "height": 36,
+      "textAround": [
+        "SKU",
+        "SKU",
+        "SKU",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--default hf_select_option",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 107,
+      "left": 1049.5,
+      "width": 180,
+      "height": 36,
+      "textAround": [
+        "业务类型",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-86",
+      "className": "el-input__inner",
+      "name": "",
+      "placeholder": "支持多个单号，每个以空格分割",
+      "ariaLabel": "",
+      "top": 111,
+      "left": 381.5,
+      "width": 220,
+      "height": 28,
+      "textAround": [
+        "单号",
+        "单号",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-89",
+      "className": "el-input__inner",
+      "name": "",
+      "placeholder": "模糊查询",
+      "ariaLabel": "",
+      "top": 111,
+      "left": 803.5,
+      "width": 178,
+      "height": 28,
+      "textAround": [
+        "SKU",
+        "SKU",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-85",
+      "className": "el-select__input",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 113,
+      "left": 203.5,
+      "width": 106,
+      "height": 24,
+      "textAround": [
+        "单号",
+        "单号",
+        "单号"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-87",
+      "className": "el-select__input",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 113,
+      "left": 657.5,
+      "width": 106,
+      "height": 24,
+      "textAround": [
+        "SKU",
+        "SKU",
+        "SKU"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-90",
+      "className": "el-select__input is-default",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 113,
+      "left": 1061.5,
+      "width": 136,
+      "height": 24,
+      "textAround": [
+        "业务类型",
+        "业务类型",
+        "业务类型"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--default hf_select_option",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 147,
+      "left": 191.5,
+      "width": 180,
+      "height": 36,
+      "textAround": [
+        "目的仓库",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--default hf_select_option",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 147,
+      "left": 375.5,
+      "width": 180,
+      "height": 36,
+      "textAround": [
+        "物流产品",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--default hf_select_option",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 147,
+      "left": 559.5,
+      "width": 180,
+      "height": 36,
+      "textAround": [
+        "物流承运商",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--default hf_select_option",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 147,
+      "left": 743.5,
+      "width": 180,
+      "height": 36,
+      "textAround": [
+        "整托进出",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--default hf_select_option",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 147,
+      "left": 927.5,
+      "width": 180,
+      "height": 36,
+      "textAround": [
+        "物流状态",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-91",
+      "className": "el-select__input is-default",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 153,
+      "left": 203.5,
+      "width": 136,
+      "height": 24,
+      "textAround": [
+        "目的仓库",
+        "目的仓库",
+        "目的仓库"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-92",
+      "className": "el-select__input is-default",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 153,
+      "left": 387.5,
+      "width": 136,
+      "height": 24,
+      "textAround": [
+        "物流产品",
+        "物流产品",
+        "物流产品"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-93",
+      "className": "el-select__input is-default",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 153,
+      "left": 571.5,
+      "width": 136,
+      "height": 24,
+      "textAround": [
+        "物流承运商",
+        "物流承运商",
+        "物流承运商"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-94",
+      "className": "el-select__input is-default",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 153,
+      "left": 755.5,
+      "width": 136,
+      "height": 24,
+      "textAround": [
+        "整托进出",
+        "整托进出",
+        "整托进出"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-105",
+      "className": "el-select__input is-default",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 153,
+      "left": 939.5,
+      "width": 136,
+      "height": 24,
+      "textAround": [
+        "物流状态",
+        "物流状态",
+        "物流状态"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 187,
+      "left": 191.5,
+      "width": 150,
+      "height": 36,
+      "textAround": [
+        "邮编",
+        "邮编",
+        "邮编",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-107",
+      "className": "el-input__inner",
+      "name": "",
+      "placeholder": "收件人信息",
+      "ariaLabel": "",
+      "top": 191,
+      "left": 349.5,
+      "width": 252,
+      "height": 28,
+      "textAround": [
+        "邮编",
+        "邮编",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-108",
+      "className": "el-input__inner",
+      "name": "",
+      "placeholder": "店铺名",
+      "ariaLabel": "",
+      "top": 191,
+      "left": 653.5,
+      "width": 252,
+      "height": 28,
+      "textAround": [
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-106",
+      "className": "el-select__input",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 193,
+      "left": 203.5,
+      "width": 106,
+      "height": 24,
+      "textAround": [
+        "邮编",
+        "邮编",
+        "邮编"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 227,
+      "left": 191.5,
+      "width": 150,
+      "height": 36,
+      "textAround": [
+        "创建时间",
+        "创建时间",
+        "创建时间",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-date-editor el-date-editor--daterange el-input__wrapper el-range-editor el-tooltip__trigger el-tooltip__trigger",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 227,
+      "left": 341.5,
+      "width": 300,
+      "height": 36,
+      "textAround": [
+        "创建时间",
+        "创建时间",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-110",
+      "className": "el-range-input",
+      "name": "",
+      "placeholder": "开始日期",
+      "ariaLabel": "",
+      "top": 230,
+      "left": 360.3125,
+      "width": 109.1875,
+      "height": 30,
+      "textAround": [
+        "创建时间",
+        "创建时间",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "",
+      "className": "el-range-input",
+      "name": "",
+      "placeholder": "结束日期",
+      "ariaLabel": "",
+      "top": 230,
+      "left": 491.5,
+      "width": 109.1875,
+      "height": 30,
+      "textAround": [
+        "创建时间",
+        "创建时间",
+        "单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-109",
+      "className": "el-select__input",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 233,
+      "left": 203.5,
+      "width": 106,
+      "height": 24,
+      "textAround": [
+        "创建时间",
+        "创建时间",
+        "创建时间"
+      ]
+    },
+    {
+      "tag": "DIV",
+      "id": "",
+      "className": "el-select el-select--small",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 732,
+      "left": 263.203125,
+      "width": 100,
+      "height": 24,
+      "textAround": [
+        "20条/页",
+        "共 182 条 20条/页 1 2 3 4 5 6 10 前往 页",
+        "NO. 单号 业务类型 状态 物流状态 FBA ShipmentID 物流承运商 期望发货日期 商品信息 订单费用 仓配信息 日期 操作 1 订单号: OBCTEST-260626-0002 参考号:TEST-4564634 TOC 仓库处",
+        "全部 废弃 草稿 异常 仓库处理中 已发货 单号 SKU 业务类型 目的仓库 物流产品 物流承运商 整托进出 物流状态 邮编 创建时间 查询 重置 导出 批量上传面单 提交审核 废弃 截单 NO. 单号 业务类型 状态 物流状态 FBA S"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-112",
+      "className": "el-input__inner",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "页",
+      "top": 733,
+      "left": 750.203125,
+      "width": 42,
+      "height": 22,
+      "textAround": [
+        "前往 页",
+        "共 182 条 20条/页 1 2 3 4 5 6 10 前往 页"
+      ]
+    },
+    {
+      "tag": "INPUT",
+      "id": "el-id-1624-111",
+      "className": "el-select__input is-small",
+      "name": "",
+      "placeholder": "",
+      "ariaLabel": "",
+      "top": 734,
+      "left": 271.203125,
+      "width": 66,
+      "height": 20,
+      "textAround": [
+        "20条/页",
+        "20条/页",
+        "20条/页"
+      ]
+    }
+  ],
+  "requests": [
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "method": "POST",
+      "resourceType": "xhr",
+      "postData": null
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/shipping_method/get_list",
+      "method": "POST",
+      "resourceType": "xhr",
+      "postData": null
+    }
+  ],
+  "responses": [
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "status": 200,
+      "json": {
+        "data": [
+          {
+            "warehouseId": 1,
+            "warehouseCode": "WTS91710A",
+            "warehouseType": 0,
+            "warehouseName": "WTS美西1号仓",
+            "countryCode": "US"
+          },
+          {
+            "warehouseId": 2,
+            "warehouseCode": "WTS91761A",
+            "warehouseType": 0,
+            "warehouseName": "WTS美西2号仓",
+            "countryCode": "US"
+          }
+        ],
+        "code": "200",
+        "msg": "操作成功",
+        "success": true
+      }
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/shipping_method/get_list",
+      "status": 200,
+      "json": {
+        "data": [
+          {
+            "smId": 12,
+            "smCode": "TEST_CHANNEL",
+            "smNameCn": "测试渠道",
+            "smName": "TEST CHANNEL",
+            "warehouseCodeList": [
+              "WTS91710A",
+              "WTS91761A"
+            ],
+            "warehouseIdList": [
+              1,
+              2
+            ],
+            "logisticsBusinessType": 0,
+            "orderBusinessType": 0
+          },
+          {
+            "smId": 8,
+            "smCode": "PICKUP",
+            "smNameCn": "快递自提",
+            "smName": "PICKUP",
+            "warehouseCodeList": [
+              "WTS91710A",
+              "WTS91761A"
+            ],
+            "warehouseIdList": [
+              1,
+              2
+            ],
+            "logisticsBusinessType": 1,
+            "orderBusinessType": 0
+          }
+        ],
+        "code": "200",
+        "msg": "操作成功",
+        "success": true
+      }
+    }
+  ]
+}

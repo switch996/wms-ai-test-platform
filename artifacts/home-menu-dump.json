@@ -1,0 +1,1090 @@
+[
+  {
+    "index": 0,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "账账号权限",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>账</i></div><span style=\"display: inline-block; padding-left: 8px;\">账号权限</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 1,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "账账号权限",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>账</i></div><span style=\"display: inline-block; padding-left: 8px;\">账号权限</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 2,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "包包材与耗材",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>包</i></div><span style=\"display: inline-block; padding-left: 8px;\">包材与耗材</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 3,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "包包材与耗材",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>包</i></div><span style=\"display: inline-block; padding-left: 8px;\">包材与耗材</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 4,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "基基础数据",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>基</i></div><span style=\"display: inline-block; padding-left: 8px;\">基础数据</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 5,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "基基础数据",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>基</i></div><span style=\"display: inline-block; padding-left: 8px;\">基础数据</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 6,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "仓仓库配置",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>仓</i></div><span style=\"display: inline-block; padding-left: 8px;\">仓库配置</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 7,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "仓仓库配置",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>仓</i></div><span style=\"display: inline-block; padding-left: 8px;\">仓库配置</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 8,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "财财务结算",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>财</i></div><span style=\"display: inline-block; padding-left: 8px;\">财务结算</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 9,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "财财务结算",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>财</i></div><span style=\"display: inline-block; padding-left: 8px;\">财务结算</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 10,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "报报价配置",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>报</i></div><span style=\"display: inline-block; padding-left: 8px;\">报价配置</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 11,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "报报价配置",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>报</i></div><span style=\"display: inline-block; padding-left: 8px;\">报价配置</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 12,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "商商品",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>商</i></div><span style=\"display: inline-block; padding-left: 8px;\">商品</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 13,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "商商品",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>商</i></div><span style=\"display: inline-block; padding-left: 8px;\">商品</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 14,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "入入库",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>入</i></div><span style=\"display: inline-block; padding-left: 8px;\">入库</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 15,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "入入库",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>入</i></div><span style=\"display: inline-block; padding-left: 8px;\">入库</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 16,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "出出库",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>出</i></div><span style=\"display: inline-block; padding-left: 8px;\">出库</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 17,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "出出库",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>出</i></div><span style=\"display: inline-block; padding-left: 8px;\">出库</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 18,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "问问题件与工单",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>问</i></div><span style=\"display: inline-block; padding-left: 8px;\">问题件与工单</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 19,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "问问题件与工单",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>问</i></div><span style=\"display: inline-block; padding-left: 8px;\">问题件与工单</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 20,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "退退件",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>退</i></div><span style=\"display: inline-block; padding-left: 8px;\">退件</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 21,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "退退件",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>退</i></div><span style=\"display: inline-block; padding-left: 8px;\">退件</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 22,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "订订单",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>订</i></div><span style=\"display: inline-block; padding-left: 8px;\">订单</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 23,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "订订单",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>订</i></div><span style=\"display: inline-block; padding-left: 8px;\">订单</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 24,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "库库存",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>库</i></div><span style=\"display: inline-block; padding-left: 8px;\">库存</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 25,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "库库存",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>库</i></div><span style=\"display: inline-block; padding-left: 8px;\">库存</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 26,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "物物流",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>物</i></div><span style=\"display: inline-block; padding-left: 8px;\">物流</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 27,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "物物流",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>物</i></div><span style=\"display: inline-block; padding-left: 8px;\">物流</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 28,
+    "tag": "LI",
+    "className": "el-sub-menu",
+    "text": "数数据分析",
+    "ariaExpanded": "false",
+    "outer": "<li class=\"el-sub-menu\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"false\"><div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>数</i></div><span style=\"display: inline-block; padding-left: 8px;\">数据分析</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div></li>"
+  },
+  {
+    "index": 29,
+    "tag": "DIV",
+    "className": "el-sub-menu__title el-tooltip__trigger el-tooltip__trigger",
+    "text": "数数据分析",
+    "ariaExpanded": null,
+    "outer": "<div class=\"el-sub-menu__title el-tooltip__trigger el-tooltip__trigger\"><div class=\"menu_icon flex_center\"><!----><i>数</i></div><span style=\"display: inline-block; padding-left: 8px;\">数据分析</span><i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: none;\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M340.864 149.312a30.59 30.59 0 0 0 0 42.752L652.736 512 340.864 831.872a30.59 30.59 0 0 0 0 42.752 29.12 29.12 0 0 0 41.728 0L714.24 534.336a32 32 0 0 0 0-44.672L382.592 149.376a29.12 29.12 0 0 0-41.728 0z\"></path></svg></i></div>"
+  },
+  {
+    "index": 30,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "用户中心",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">用户中心</li>"
+  },
+  {
+    "index": 31,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "菜单管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">菜单管理</li>"
+  },
+  {
+    "index": 32,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "容器管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">容器管理</li>"
+  },
+  {
+    "index": 33,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "容器作业管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">容器作业管理</li>"
+  },
+  {
+    "index": 34,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "包材管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">包材管理</li>"
+  },
+  {
+    "index": 35,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "包材台账",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">包材台账</li>"
+  },
+  {
+    "index": 36,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "托盘型号",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">托盘型号</li>"
+  },
+  {
+    "index": 37,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "客户列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">客户列表</li>"
+  },
+  {
+    "index": 38,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "公告栏管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">公告栏管理</li>"
+  },
+  {
+    "index": 39,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "平台列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">平台列表</li>"
+  },
+  {
+    "index": 40,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "消息队列",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">消息队列</li>"
+  },
+  {
+    "index": 41,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "字典类型",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">字典类型</li>"
+  },
+  {
+    "index": 42,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "字典数据",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">字典数据</li>"
+  },
+  {
+    "index": 43,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "国家管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">国家管理</li>"
+  },
+  {
+    "index": 44,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "货币管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">货币管理</li>"
+  },
+  {
+    "index": 45,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "银行卡管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">银行卡管理</li>"
+  },
+  {
+    "index": 46,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "品类管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">品类管理</li>"
+  },
+  {
+    "index": 47,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "费用类型",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">费用类型</li>"
+  },
+  {
+    "index": 48,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "费用类型映射",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">费用类型映射</li>"
+  },
+  {
+    "index": 49,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "FBA仓库地址",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">FBA仓库地址</li>"
+  },
+  {
+    "index": 50,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "增值服务类型",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">增值服务类型</li>"
+  },
+  {
+    "index": 51,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "仓库设置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">仓库设置</li>"
+  },
+  {
+    "index": 52,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "分区管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">分区管理</li>"
+  },
+  {
+    "index": 53,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "库位管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">库位管理</li>"
+  },
+  {
+    "index": 54,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "库位类型",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">库位类型</li>"
+  },
+  {
+    "index": 55,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "订单费用",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">订单费用</li>"
+  },
+  {
+    "index": 56,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "仓租",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">仓租</li>"
+  },
+  {
+    "index": 57,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "账户流水",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">账户流水</li>"
+  },
+  {
+    "index": 58,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "单据手工收费",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">单据手工收费</li>"
+  },
+  {
+    "index": 59,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "客户入账",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">客户入账</li>"
+  },
+  {
+    "index": 60,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "客户帐单管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">客户帐单管理</li>"
+  },
+  {
+    "index": 61,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "收款通知",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">收款通知</li>"
+  },
+  {
+    "index": 62,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "收款管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">收款管理</li>"
+  },
+  {
+    "index": 63,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "手工应收管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">手工应收管理</li>"
+  },
+  {
+    "index": 64,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "折扣券管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">折扣券管理</li>"
+  },
+  {
+    "index": 65,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "客户套餐",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">客户套餐</li>"
+  },
+  {
+    "index": 66,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "客户价格",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">客户价格</li>"
+  },
+  {
+    "index": 67,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "物流价格",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">物流价格</li>"
+  },
+  {
+    "index": 68,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "物流杂费价格",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">物流杂费价格</li>"
+  },
+  {
+    "index": 69,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "物流特殊费用",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">物流特殊费用</li>"
+  },
+  {
+    "index": 70,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "操作费",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">操作费</li>"
+  },
+  {
+    "index": 71,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "仓库仓租",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">仓库仓租</li>"
+  },
+  {
+    "index": 72,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "客户仓租",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">客户仓租</li>"
+  },
+  {
+    "index": 73,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "增值服务费",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">增值服务费</li>"
+  },
+  {
+    "index": 74,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "燃油费率",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">燃油费率</li>"
+  },
+  {
+    "index": 75,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "重量段模板设置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">重量段模板设置</li>"
+  },
+  {
+    "index": 76,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "价格套餐设置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">价格套餐设置</li>"
+  },
+  {
+    "index": 77,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "费用折扣配置列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">费用折扣配置列表</li>"
+  },
+  {
+    "index": 78,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "尾程计费重规则",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">尾程计费重规则</li>"
+  },
+  {
+    "index": 79,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "服务商运费规则",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">服务商运费规则</li>"
+  },
+  {
+    "index": 80,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "费用试算",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">费用试算</li>"
+  },
+  {
+    "index": 81,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "商品管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">商品管理</li>"
+  },
+  {
+    "index": 82,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "商品测量数据",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">商品测量数据</li>"
+  },
+  {
+    "index": 83,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "箱子测量数据",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">箱子测量数据</li>"
+  },
+  {
+    "index": 84,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "入库单管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">入库单管理</li>"
+  },
+  {
+    "index": 85,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "入库收货",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">入库收货</li>"
+  },
+  {
+    "index": 86,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "上架",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">上架</li>"
+  },
+  {
+    "index": 87,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "上架管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">上架管理</li>"
+  },
+  {
+    "index": 88,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "退件收货",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">退件收货</li>"
+  },
+  {
+    "index": 89,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "质检",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">质检</li>"
+  },
+  {
+    "index": 90,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "质检管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">质检管理</li>"
+  },
+  {
+    "index": 91,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "入库异常单",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">入库异常单</li>"
+  },
+  {
+    "index": 92,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "送仓预约单",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">送仓预约单</li>"
+  },
+  {
+    "index": 93,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "预约容量管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">预约容量管理</li>"
+  },
+  {
+    "index": 94,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "TOC下架",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">TOC下架</li>"
+  },
+  {
+    "index": 95,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "TOB下架",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">TOB下架</li>"
+  },
+  {
+    "index": 96,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "预占失败订单",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">预占失败订单</li>"
+  },
+  {
+    "index": 97,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "拣货单列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">拣货单列表</li>"
+  },
+  {
+    "index": 98,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "按单打包",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">按单打包</li>"
+  },
+  {
+    "index": 99,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "按SKU打包",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">按SKU打包</li>"
+  },
+  {
+    "index": 100,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "二次分拣",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">二次分拣</li>"
+  },
+  {
+    "index": 101,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "FBA二次分拣",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">FBA二次分拣</li>"
+  },
+  {
+    "index": 102,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "装托",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">装托</li>"
+  },
+  {
+    "index": 103,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "装托管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">装托管理</li>"
+  },
+  {
+    "index": 104,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "订单签出",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">订单签出</li>"
+  },
+  {
+    "index": 105,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "出库交运",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">出库交运</li>"
+  },
+  {
+    "index": 106,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "交接班",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">交接班</li>"
+  },
+  {
+    "index": 107,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "问题件列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">问题件列表</li>"
+  },
+  {
+    "index": 108,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "问题件处理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">问题件处理</li>"
+  },
+  {
+    "index": 109,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "工单列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">工单列表</li>"
+  },
+  {
+    "index": 110,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "同步服务商问题件",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">同步服务商问题件</li>"
+  },
+  {
+    "index": 111,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "退件管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">退件管理</li>"
+  },
+  {
+    "index": 112,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "退件认领单",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">退件认领单</li>"
+  },
+  {
+    "index": 113,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "订单查询",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">订单查询</li>"
+  },
+  {
+    "index": 114,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "打印单据",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">打印单据</li>"
+  },
+  {
+    "index": 115,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "打印机设置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">打印机设置</li>"
+  },
+  {
+    "index": 116,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "导出订单",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">导出订单</li>"
+  },
+  {
+    "index": 117,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "物流跟踪",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">物流跟踪</li>"
+  },
+  {
+    "index": 118,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "面单编辑配置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">面单编辑配置</li>"
+  },
+  {
+    "index": 119,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "盘点单列表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">盘点单列表</li>"
+  },
+  {
+    "index": 120,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "TOC库存",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">TOC库存</li>"
+  },
+  {
+    "index": 121,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "TOB库存",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">TOB库存</li>"
+  },
+  {
+    "index": 122,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "服务商管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">服务商管理</li>"
+  },
+  {
+    "index": 123,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "物流产品管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">物流产品管理</li>"
+  },
+  {
+    "index": 124,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "物流产品组",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">物流产品组</li>"
+  },
+  {
+    "index": 125,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "平台物流映射",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">平台物流映射</li>"
+  },
+  {
+    "index": 126,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "特殊规则管理",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">特殊规则管理</li>"
+  },
+  {
+    "index": 127,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "分区方案设置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">分区方案设置</li>"
+  },
+  {
+    "index": 128,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "API服务",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">API服务</li>"
+  },
+  {
+    "index": 129,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "打印标签设置",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">打印标签设置</li>"
+  },
+  {
+    "index": 130,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "偏远规则",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">偏远规则</li>"
+  },
+  {
+    "index": 131,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "发货地址校验",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">发货地址校验</li>"
+  },
+  {
+    "index": 132,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "仓库日报表",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">仓库日报表</li>"
+  },
+  {
+    "index": 133,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "日发货量统计",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">日发货量统计</li>"
+  },
+  {
+    "index": 134,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "日发货费用统计",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">日发货费用统计</li>"
+  },
+  {
+    "index": 135,
+    "tag": "LI",
+    "className": "el-menu-item",
+    "text": "入库明细",
+    "ariaExpanded": null,
+    "outer": "<li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">入库明细</li>"
+  }
+]

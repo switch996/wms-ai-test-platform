@@ -1,0 +1,299 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:44:04+08:00",
+  "menuPath": [
+    "折扣券管理"
+  ],
+  "route": "/financial/coupon/list",
+  "title": "折扣券管理",
+  "url": "http://uat.wms.clowark.com/financial/coupon/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间：",
+        "name": "el-id-2532-80",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2532-80"
+        }
+      },
+      {
+        "label": "折扣券编号：",
+        "name": "el-id-2532-78",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2532-78"
+        }
+      },
+      {
+        "label": "客户代码：",
+        "name": "el-id-2532-79",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2532-79"
+        }
+      },
+      {
+        "label": "状态：",
+        "name": "状态：",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "全部",
+            "value": "全部"
+          },
+          {
+            "label": "作废",
+            "value": "作废"
+          },
+          {
+            "label": "草稿",
+            "value": "草稿"
+          },
+          {
+            "label": "已审核",
+            "value": "已审核"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "折扣券编号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "客户代码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "折扣券金额",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "余额",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "客户币别",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "使用范围",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "过期时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "创建人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-2532-17",
+      "el-id-2532-23",
+      "el-id-2532-50",
+      "el-id-2532-52",
+      "el-id-2532-56",
+      "el-id-2532-65",
+      "el-id-2532-66",
+      "el-id-2532-78",
+      "el-id-2532-67",
+      "el-id-2532-79",
+      "el-id-2532-68",
+      "el-id-2532-80",
+      "el-id-2532-70",
+      "el-id-2532-71",
+      "el-id-2532-85",
+      "el-id-2532-86",
+      "el-popper-container-2532",
+      "el-id-2532-0",
+      "el-id-2532-1",
+      "el-id-2532-2",
+      "el-id-2532-3",
+      "el-id-2532-4",
+      "el-id-2532-5",
+      "el-id-2532-6",
+      "el-id-2532-7",
+      "el-id-2532-8",
+      "el-id-2532-9",
+      "el-id-2532-10",
+      "el-id-2532-11",
+      "el-id-2532-12",
+      "el-id-2532-13",
+      "el-id-2532-14",
+      "el-id-2532-18",
+      "el-id-2532-24",
+      "el-id-2532-53",
+      "el-id-2532-57",
+      "el-id-2532-69",
+      "el-id-2532-81",
+      "el-id-2532-82",
+      "el-id-2532-83",
+      "el-id-2532-84",
+      "el-id-2532-73",
+      "el-id-2532-72",
+      "el-id-2532-74",
+      "el-id-2532-75",
+      "el-id-2532-76",
+      "el-id-2532-77"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

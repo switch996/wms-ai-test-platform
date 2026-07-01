@@ -1,0 +1,254 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:42:44+08:00",
+  "menuPath": [
+    "货币管理"
+  ],
+  "route": "/common/currency/list",
+  "title": "货币管理",
+  "url": "http://uat.wms.clowark.com/common/currency/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "货币代码",
+        "name": "el-id-1099-75",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1099-75"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "货币代码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "英文名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "货币名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "标示符左",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "小数点后位数",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "汇率",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "更新时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "编辑",
+        "selector": {
+          "primary": "button:has-text('编辑')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-1099-17",
+      "el-id-1099-23",
+      "el-id-1099-50",
+      "el-id-1099-52",
+      "el-id-1099-56",
+      "el-id-1099-75",
+      "el-id-1099-76",
+      "el-id-1099-77",
+      "el-popper-container-1099",
+      "el-id-1099-0",
+      "el-id-1099-1",
+      "el-id-1099-2",
+      "el-id-1099-3",
+      "el-id-1099-4",
+      "el-id-1099-5",
+      "el-id-1099-6",
+      "el-id-1099-7",
+      "el-id-1099-8",
+      "el-id-1099-9",
+      "el-id-1099-10",
+      "el-id-1099-11",
+      "el-id-1099-12",
+      "el-id-1099-13",
+      "el-id-1099-14",
+      "el-id-1099-18",
+      "el-id-1099-24",
+      "el-id-1099-53",
+      "el-id-1099-57",
+      "el-id-1099-66",
+      "el-id-1099-65",
+      "el-id-1099-67",
+      "el-id-1099-68",
+      "el-id-1099-69",
+      "el-id-1099-70",
+      "el-id-1099-71",
+      "el-id-1099-72"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/currency/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "currencyCode": "",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

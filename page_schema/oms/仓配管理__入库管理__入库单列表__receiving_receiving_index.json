@@ -1,0 +1,487 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:26+08:00",
+  "menuPath": [
+    "仓配管理",
+    "入库管理",
+    "入库单列表"
+  ],
+  "route": "/receiving/receiving/index",
+  "title": "入库单列表",
+  "url": "http://uat.oms.clowark.com/receiving/receiving/index",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间",
+        "name": "el-id-4992-73",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-73"
+        }
+      },
+      {
+        "label": "目的仓库",
+        "name": "el-id-4992-63",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-63"
+        }
+      },
+      {
+        "label": "单号",
+        "name": "el-id-4992-64",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-64"
+        }
+      },
+      {
+        "label": "单号",
+        "name": "el-id-4992-65",
+        "type": "input",
+        "placeholder": "支持多个单号，每个以空格分割",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-65"
+        }
+      },
+      {
+        "label": "跟踪号",
+        "name": "el-id-4992-66",
+        "type": "input",
+        "placeholder": "模糊查询",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-66"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-4992-67",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-67"
+        }
+      },
+      {
+        "label": "整托进出",
+        "name": "el-id-4992-68",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-68"
+        }
+      },
+      {
+        "label": "SKU",
+        "name": "el-id-4992-69",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-69"
+        }
+      },
+      {
+        "label": "SKU",
+        "name": "el-id-4992-71",
+        "type": "input",
+        "placeholder": "模糊查询",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-71"
+        }
+      },
+      {
+        "label": "创建时间",
+        "name": "el-id-4992-72",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-4992-72"
+        }
+      },
+      {
+        "label": "radio-group",
+        "name": "el-id-4992-62",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-4992-18'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "待上架",
+            "value": "1"
+          },
+          {
+            "label": "上架中",
+            "value": "2"
+          },
+          {
+            "label": "上架完成",
+            "value": "3"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "导出",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出')"
+      }
+    },
+    {
+      "text": "导出明细",
+      "kind": "default",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出明细')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓库",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "业务类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "到仓方式",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "日期",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "全部",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('全部')"
+      }
+    },
+    {
+      "text": "草稿",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('草稿')"
+      }
+    },
+    {
+      "text": "目的仓在途",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('目的仓在途')"
+      }
+    },
+    {
+      "text": "目的仓收货中",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('目的仓收货中')"
+      }
+    },
+    {
+      "text": "目的仓收货完成",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('目的仓收货完成')"
+      }
+    },
+    {
+      "text": "废弃",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('废弃')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-4992-0",
+      "el-id-4992-7",
+      "el-id-4992-9",
+      "el-id-4992-13",
+      "tab-",
+      "tab-10",
+      "tab-70",
+      "tab-80",
+      "tab-90",
+      "tab-0",
+      "pane-",
+      "pane-10",
+      "pane-70",
+      "pane-80",
+      "pane-90",
+      "pane-0",
+      "el-id-4992-62",
+      "el-id-4992-63",
+      "el-id-4992-64",
+      "el-id-4992-65",
+      "el-id-4992-66",
+      "el-id-4992-67",
+      "el-id-4992-68",
+      "el-id-4992-69",
+      "el-id-4992-71",
+      "el-id-4992-72",
+      "el-id-4992-73",
+      "el-id-4992-74",
+      "el-id-4992-75",
+      "el-popper-container-4992",
+      "el-id-4992-1",
+      "el-id-4992-10",
+      "el-id-4992-14",
+      "el-id-4992-20",
+      "el-id-4992-19",
+      "el-id-4992-22",
+      "el-id-4992-21",
+      "el-id-4992-23",
+      "el-id-4992-24",
+      "el-id-4992-25",
+      "el-id-4992-28",
+      "el-id-4992-27",
+      "el-id-4992-29",
+      "el-id-4992-30",
+      "el-id-4992-32",
+      "el-id-4992-31",
+      "el-id-4992-33",
+      "el-id-4992-34",
+      "el-id-4992-36",
+      "el-id-4992-35",
+      "el-id-4992-37",
+      "el-id-4992-38",
+      "el-id-4992-39",
+      "el-id-4992-40",
+      "el-id-4992-41",
+      "el-id-4992-70",
+      "el-id-4992-44",
+      "el-id-4992-43",
+      "el-id-4992-45",
+      "el-id-4992-46",
+      "el-id-4992-47",
+      "el-id-4992-48",
+      "el-id-4992-49",
+      "el-id-4992-51",
+      "el-id-4992-50",
+      "el-id-4992-52",
+      "el-id-4992-53",
+      "el-id-4992-54",
+      "el-id-4992-55",
+      "el-id-4992-56",
+      "el-id-4992-57",
+      "message_1",
+      "message_2",
+      "message_3",
+      "message_4",
+      "message_5"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/receiving/stat_receiving_status",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "warehouseId": "",
+        "timeType": 0,
+        "fromTime": "2026-01-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "receivingStatus": null,
+        "putawayStatus": "",
+        "codeType": "",
+        "trackingNumberLike": "",
+        "isVerifyReject": "",
+        "isWholePallet": null
+      },
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/receiving/stat_putaway_status",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "warehouseId": "",
+        "timeType": 0,
+        "fromTime": "2026-01-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "receivingStatus": null,
+        "putawayStatus": "",
+        "codeType": "",
+        "trackingNumberLike": "",
+        "isVerifyReject": "",
+        "isWholePallet": null
+      },
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/receiving/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "warehouseId": "",
+        "timeType": 0,
+        "fromTime": "2026-01-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "receivingStatus": null,
+        "putawayStatus": "",
+        "codeType": "",
+        "trackingNumberLike": "",
+        "isVerifyReject": "",
+        "isWholePallet": null,
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    }
+  ]
+}

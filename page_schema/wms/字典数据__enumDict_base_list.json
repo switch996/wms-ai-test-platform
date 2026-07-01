@@ -1,0 +1,294 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:42:36+08:00",
+  "menuPath": [
+    "字典数据"
+  ],
+  "route": "/enumDict/base/list",
+  "title": "字典数据",
+  "url": "http://uat.wms.clowark.com/enumDict/base/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "字典类型",
+        "name": "el-id-9271-81",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9271-81"
+        }
+      },
+      {
+        "label": "字典标签名称",
+        "name": "el-id-9271-82",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9271-82"
+        }
+      },
+      {
+        "label": "请选择",
+        "name": "el-id-9271-83",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9271-83"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "字典类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "字典标签",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "字典键值",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "字典排序",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "是否默认",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-9271-17",
+      "el-id-9271-23",
+      "el-id-9271-50",
+      "el-id-9271-52",
+      "el-id-9271-56",
+      "el-id-9271-81",
+      "el-id-9271-82",
+      "el-id-9271-83",
+      "el-id-9271-84",
+      "el-id-9271-85",
+      "el-popper-container-9271",
+      "el-id-9271-0",
+      "el-id-9271-1",
+      "el-id-9271-2",
+      "el-id-9271-3",
+      "el-id-9271-4",
+      "el-id-9271-5",
+      "el-id-9271-6",
+      "el-id-9271-7",
+      "el-id-9271-8",
+      "el-id-9271-9",
+      "el-id-9271-10",
+      "el-id-9271-11",
+      "el-id-9271-12",
+      "el-id-9271-13",
+      "el-id-9271-14",
+      "el-id-9271-18",
+      "el-id-9271-24",
+      "el-id-9271-53",
+      "el-id-9271-57",
+      "el-id-9271-66",
+      "el-id-9271-65",
+      "el-id-9271-68",
+      "el-id-9271-67",
+      "el-id-9271-69",
+      "el-id-9271-70",
+      "el-id-9271-72",
+      "el-id-9271-71",
+      "el-id-9271-73",
+      "el-id-9271-74",
+      "el-id-9271-75",
+      "el-id-9271-76",
+      "el-id-9271-77",
+      "el-id-9271-78"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/dict/type/optionSelect",
+      "method": "GET",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 0
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/dict/data/list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "dictType": "",
+        "dictLabel": "",
+        "status": null,
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

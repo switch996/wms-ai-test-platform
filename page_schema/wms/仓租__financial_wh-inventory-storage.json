@@ -1,0 +1,385 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:43:32+08:00",
+  "menuPath": [
+    "仓租"
+  ],
+  "route": "/financial/wh-inventory-storage/",
+  "title": "仓租",
+  "url": "http://uat.wms.clowark.com/financial/wh-inventory-storage/",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "发生时间",
+        "name": "el-id-6497-89",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6497-89"
+        }
+      },
+      {
+        "label": "单号",
+        "name": "el-id-6497-85",
+        "type": "input",
+        "placeholder": "单号",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6497-85"
+        }
+      },
+      {
+        "label": "仓库",
+        "name": "el-id-6497-86",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6497-86"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-6497-87",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6497-87"
+        }
+      },
+      {
+        "label": "客户代码",
+        "name": "el-id-6497-88",
+        "type": "input",
+        "placeholder": "客户代码",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6497-88"
+        }
+      },
+      {
+        "label": "结算周期",
+        "name": "el-id-6497-84",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-6497-65'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "日结",
+            "value": "0"
+          },
+          {
+            "label": "周结",
+            "value": "1"
+          },
+          {
+            "label": "半月结",
+            "value": "2"
+          },
+          {
+            "label": "月结",
+            "value": "3"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "导出仓租单",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出仓租单')"
+      }
+    },
+    {
+      "text": "导出仓租明细",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出仓租明细')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "业务类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "结算周期",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓库",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "仓租日期",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "金额",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "币种",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "数量 [件]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "体积 [m³]",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-6497-17",
+      "el-id-6497-23",
+      "el-id-6497-50",
+      "el-id-6497-52",
+      "el-id-6497-56",
+      "el-id-6497-84",
+      "el-id-6497-85",
+      "el-id-6497-86",
+      "el-id-6497-87",
+      "el-id-6497-88",
+      "el-id-6497-89",
+      "el-id-6497-94",
+      "el-id-6497-95",
+      "el-popper-container-6497",
+      "el-id-6497-0",
+      "el-id-6497-1",
+      "el-id-6497-2",
+      "el-id-6497-3",
+      "el-id-6497-4",
+      "el-id-6497-5",
+      "el-id-6497-6",
+      "el-id-6497-7",
+      "el-id-6497-8",
+      "el-id-6497-9",
+      "el-id-6497-10",
+      "el-id-6497-11",
+      "el-id-6497-12",
+      "el-id-6497-13",
+      "el-id-6497-14",
+      "el-id-6497-18",
+      "el-id-6497-24",
+      "el-id-6497-53",
+      "el-id-6497-57",
+      "el-id-6497-68",
+      "el-id-6497-99",
+      "el-id-6497-67",
+      "el-id-6497-96",
+      "el-id-6497-97",
+      "el-id-6497-98",
+      "el-id-6497-70",
+      "el-id-6497-69",
+      "el-id-6497-71",
+      "el-id-6497-72",
+      "el-id-6497-73",
+      "el-id-6497-90",
+      "el-id-6497-91",
+      "el-id-6497-92",
+      "el-id-6497-93",
+      "el-id-6497-77",
+      "el-id-6497-76",
+      "el-id-6497-78",
+      "el-id-6497-79",
+      "el-id-6497-80",
+      "el-id-6497-81",
+      "el-id-6497-82",
+      "el-id-6497-83"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/warehouse/get_user_warehouse_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 3,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode",
+        "timeZone"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/inventory_storage/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "wpSettlementCycle": "",
+        "wisCode": "",
+        "warehouseId": "",
+        "customerCode": "",
+        "businessType": "",
+        "fromTime": "2026-05-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

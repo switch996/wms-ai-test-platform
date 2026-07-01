@@ -1,0 +1,373 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:47:44+08:00",
+  "menuPath": [
+    "物流跟踪"
+  ],
+  "route": "/order/tracking/list",
+  "title": "物流跟踪",
+  "url": "http://uat.wms.clowark.com/order/tracking/list",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间",
+        "name": "el-id-5928-84",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5928-84"
+        }
+      },
+      {
+        "label": "订单号",
+        "name": "el-id-5928-82",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5928-82"
+        }
+      },
+      {
+        "label": "订单号",
+        "name": "el-id-5928-83",
+        "type": "input",
+        "placeholder": "支持多个单号，每个以空格分割",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-5928-83"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "更新物流轨迹",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('更新物流轨迹')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "物流状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "运输时效",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "最新信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "提货时间(当地时区)",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "签收时间(当地时区)",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作时间",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [
+    {
+      "text": "全部",
+      "active": true,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('全部')"
+      }
+    },
+    {
+      "text": "正在查询",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('正在查询')"
+      }
+    },
+    {
+      "text": "收到信息",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('收到信息')"
+      }
+    },
+    {
+      "text": "运输途中",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('运输途中')"
+      }
+    },
+    {
+      "text": "派送途中",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('派送途中')"
+      }
+    },
+    {
+      "text": "到达待取",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('到达待取')"
+      }
+    },
+    {
+      "text": "投递失败",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('投递失败')"
+      }
+    },
+    {
+      "text": "成功签收",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('成功签收')"
+      }
+    },
+    {
+      "text": "查询不到",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('查询不到')"
+      }
+    },
+    {
+      "text": "运输过久",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('运输过久')"
+      }
+    },
+    {
+      "text": "可能异常",
+      "active": false,
+      "selector": {
+        "primary": ".el-tabs__item:has-text('可能异常')"
+      }
+    }
+  ],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-5928-17",
+      "el-id-5928-23",
+      "el-id-5928-50",
+      "el-id-5928-52",
+      "el-id-5928-56",
+      "tab-",
+      "tab-Pending",
+      "tab-InfoReceived",
+      "tab-InTransit",
+      "tab-OutForDelivery",
+      "tab-AvailableForPickup",
+      "tab-DeliveryFailure",
+      "tab-Delivered",
+      "tab-NotFound",
+      "tab-Expired",
+      "tab-Exception",
+      "pane-",
+      "pane-Pending",
+      "pane-InfoReceived",
+      "pane-InTransit",
+      "pane-OutForDelivery",
+      "pane-AvailableForPickup",
+      "pane-DeliveryFailure",
+      "pane-Delivered",
+      "pane-NotFound",
+      "pane-Expired",
+      "pane-Exception",
+      "el-id-5928-82",
+      "el-id-5928-83",
+      "el-id-5928-84",
+      "el-id-5928-85",
+      "el-id-5928-86",
+      "el-popper-container-5928",
+      "el-id-5928-0",
+      "el-id-5928-1",
+      "el-id-5928-2",
+      "el-id-5928-3",
+      "el-id-5928-4",
+      "el-id-5928-5",
+      "el-id-5928-6",
+      "el-id-5928-7",
+      "el-id-5928-8",
+      "el-id-5928-9",
+      "el-id-5928-10",
+      "el-id-5928-11",
+      "el-id-5928-12",
+      "el-id-5928-13",
+      "el-id-5928-14",
+      "el-id-5928-18",
+      "el-id-5928-24",
+      "el-id-5928-53",
+      "el-id-5928-57",
+      "el-id-5928-66",
+      "el-id-5928-65",
+      "el-id-5928-67",
+      "el-id-5928-68",
+      "el-id-5928-69",
+      "el-id-5928-71",
+      "el-id-5928-75",
+      "el-id-5928-74",
+      "el-id-5928-76",
+      "el-id-5928-77",
+      "el-id-5928-78",
+      "el-id-5928-79",
+      "el-id-5928-80",
+      "el-id-5928-81"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/order_tracking/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "codeType": 0,
+        "timeType": 0,
+        "startTime": "2026-04-01 00:00:00",
+        "endTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

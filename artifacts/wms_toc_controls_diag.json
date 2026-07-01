@@ -1,0 +1,330 @@
+[
+  {
+    "tag": "DIV",
+    "id": "",
+    "name": "",
+    "className": "el-select el-select--default hf_select_option",
+    "placeholder": "",
+    "top": 99.33333587646484,
+    "left": 68.66667175292969,
+    "lineage": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select el-select--default hf_select_option",
+        "text": "仓库"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "common_form_in_item common_form_item_simple common_form_item common_form_in_item common_form_item_simple",
+        "text": "仓库"
+      },
+      {
+        "tag": "FORM",
+        "id": "",
+        "className": "el-form el-form--default el-form--label-top el-form--inline common_form common_form_simple page_search",
+        "text": "仓库 商品编码 可售 查询 重置"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "page_view",
+        "text": "仓库 商品编码 可售 查询 重置 导出 导入库存 NO. 商品编码 商品名称 客户代码 仓库 在途 (12144) (662.73 [m³]) 待上架 (190) (4.35 [m³]) 总库存 (102865) (26427.06 [m³]) 待出库 (38) (0.57 [m³]) 监管 (0) (0 [m³]) "
+      },
+      {
+        "tag": "DIV",
+        "id": "pane-0",
+        "className": "el-tab-pane",
+        "text": "仓库 商品编码 可售 查询 重置 导出 导入库存 NO. 商品编码 商品名称 客户代码 仓库 在途 (12144) (662.73 [m³]) 待上架 (190) (4.35 [m³]) 总库存 (102865) (26427.06 [m³]) 待出库 (38) (0.57 [m³]) 监管 (0) (0 [m³]) "
+      }
+    ]
+  },
+  {
+    "tag": "DIV",
+    "id": "",
+    "name": "",
+    "className": "el-select hf_number_range_select",
+    "placeholder": "",
+    "top": 99.33333587646484,
+    "left": 760.6666870117188,
+    "lineage": [
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select hf_number_range_select",
+        "text": "可售"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "hf_prepend_label",
+        "text": "可售"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "hf_number_range common_form_input_normal",
+        "text": "可售"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "common_form_in_item common_form_item_simple common_form_item common_form_in_item common_form_item_simple",
+        "text": "可售"
+      },
+      {
+        "tag": "FORM",
+        "id": "",
+        "className": "el-form el-form--default el-form--label-top el-form--inline common_form common_form_simple page_search",
+        "text": "仓库 商品编码 可售 查询 重置"
+      }
+    ]
+  },
+  {
+    "tag": "INPUT",
+    "id": "el-id-7713-87",
+    "name": "",
+    "className": "el-input__inner",
+    "placeholder": "模糊查询",
+    "top": 103.33333587646484,
+    "left": 350.66668701171875,
+    "lineage": [
+      {
+        "tag": "INPUT",
+        "id": "el-id-7713-87",
+        "className": "el-input__inner",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input__wrapper",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input el-input-group el-input--suffix hf_input common_form_input_normal el-input-group--prepend",
+        "text": "商品编码"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "common_form_in_item common_form_item_simple common_form_item common_form_in_item common_form_item_simple",
+        "text": "商品编码"
+      },
+      {
+        "tag": "FORM",
+        "id": "",
+        "className": "el-form el-form--default el-form--label-top el-form--inline common_form common_form_simple page_search",
+        "text": "仓库 商品编码 可售 查询 重置"
+      }
+    ]
+  },
+  {
+    "tag": "INPUT",
+    "id": "el-id-7713-88",
+    "name": "",
+    "className": "el-input__inner",
+    "placeholder": "客户代码",
+    "top": 103.33333587646484,
+    "left": 564.6666870117188,
+    "lineage": [
+      {
+        "tag": "INPUT",
+        "id": "el-id-7713-88",
+        "className": "el-input__inner",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input__wrapper",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input el-input--suffix hf_input common_form_input_small",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "common_form_in_item common_form_item_simple common_form_item common_form_in_item common_form_item_simple",
+        "text": ""
+      },
+      {
+        "tag": "FORM",
+        "id": "",
+        "className": "el-form el-form--default el-form--label-top el-form--inline common_form common_form_simple page_search",
+        "text": "仓库 商品编码 可售 查询 重置"
+      }
+    ]
+  },
+  {
+    "tag": "INPUT",
+    "id": "el-id-7713-90",
+    "name": "",
+    "className": "el-input__inner",
+    "placeholder": "",
+    "top": 103.33333587646484,
+    "left": 875.6666870117188,
+    "lineage": [
+      {
+        "tag": "INPUT",
+        "id": "el-id-7713-90",
+        "className": "el-input__inner",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input__wrapper",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input-number is-without-controls is-center hf_number_range_input hf_number_range_start",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "hf_number_range_main",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "tag": "INPUT",
+    "id": "el-id-7713-91",
+    "name": "",
+    "className": "el-input__inner",
+    "placeholder": "",
+    "top": 103.33333587646484,
+    "left": 984.6666870117188,
+    "lineage": [
+      {
+        "tag": "INPUT",
+        "id": "el-id-7713-91",
+        "className": "el-input__inner",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input__wrapper",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-input-number is-without-controls is-center hf_number_range_input hf_number_range_end",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "hf_number_range_main",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "tag": "INPUT",
+    "id": "el-id-7713-85",
+    "name": "",
+    "className": "el-select__input is-default",
+    "placeholder": "",
+    "top": 105.33333587646484,
+    "left": 80.66667175292969,
+    "lineage": [
+      {
+        "tag": "INPUT",
+        "id": "el-id-7713-85",
+        "className": "el-select__input is-default",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select__selected-item el-select__input-wrapper is-hidden",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select__selection",
+        "text": "仓库"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select__wrapper el-tooltip__trigger el-tooltip__trigger",
+        "text": "仓库"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select el-select--default hf_select_option",
+        "text": "仓库"
+      }
+    ]
+  },
+  {
+    "tag": "INPUT",
+    "id": "el-id-7713-89",
+    "name": "",
+    "className": "el-select__input",
+    "placeholder": "",
+    "top": 105.33333587646484,
+    "left": 772.6666870117188,
+    "lineage": [
+      {
+        "tag": "INPUT",
+        "id": "el-id-7713-89",
+        "className": "el-select__input",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select__selected-item el-select__input-wrapper is-hidden",
+        "text": ""
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select__selection",
+        "text": "可售"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select__wrapper el-tooltip__trigger el-tooltip__trigger",
+        "text": "可售"
+      },
+      {
+        "tag": "DIV",
+        "id": "",
+        "className": "el-select hf_number_range_select",
+        "text": "可售"
+      }
+    ]
+  }
+]

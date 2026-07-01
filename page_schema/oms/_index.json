@@ -1,0 +1,454 @@
+{
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:05+08:00",
+  "baseUrl": "http://uat.oms.clowark.com",
+  "account": "TEST",
+  "totalRoutes": 26,
+  "succeeded": 26,
+  "failed": 0,
+  "interrupted": false,
+  "routes": [
+    {
+      "menuPath": [
+        "商品管理",
+        "商品管理",
+        "商品列表"
+      ],
+      "route": "/product/product/list",
+      "file": "商品管理__商品管理__商品列表__product_product_list.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 12,
+      "buttonCount": 3,
+      "selectorCount": 11,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "27356e8b7bade206807e963a672d11a7854825f9"
+    },
+    {
+      "menuPath": [
+        "商品管理",
+        "商品管理",
+        "新增商品"
+      ],
+      "route": "/product/product/create",
+      "file": "商品管理__商品管理__新增商品__product_product_create.json",
+      "status": "ok",
+      "fieldCount": 36,
+      "columnCount": 0,
+      "buttonCount": 8,
+      "selectorCount": 44,
+      "fragileSelectorCount": 5,
+      "fragileRate": 0.1136,
+      "structuralHash": "90f572f032b9901e23563c31804a2c70c6b5afd5"
+    },
+    {
+      "menuPath": [
+        "商品管理",
+        "商品管理",
+        "导入商品"
+      ],
+      "route": "/product/product/upload",
+      "file": "商品管理__商品管理__导入商品__product_product_upload.json",
+      "status": "ok",
+      "fieldCount": 1,
+      "columnCount": 0,
+      "buttonCount": 1,
+      "selectorCount": 2,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "5f341029ff5f1fc460bdd6456104f0e01089d9f4"
+    },
+    {
+      "menuPath": [
+        "商品管理",
+        "商品映射",
+        "平台商品映射"
+      ],
+      "route": "/platform/platform-product-mapping/list",
+      "file": "商品管理__商品映射__平台商品映射__platform_platform-product-mapping_list.json",
+      "status": "ok",
+      "fieldCount": 3,
+      "columnCount": 6,
+      "buttonCount": 3,
+      "selectorCount": 6,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "b7030b8feced3c8ef8b65a0e93de1f5c800a647d"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "入库管理",
+        "入库单列表"
+      ],
+      "route": "/receiving/receiving/index",
+      "file": "仓配管理__入库管理__入库单列表__receiving_receiving_index.json",
+      "status": "ok",
+      "fieldCount": 11,
+      "columnCount": 10,
+      "buttonCount": 2,
+      "selectorCount": 19,
+      "fragileSelectorCount": 1,
+      "fragileRate": 0.0526,
+      "structuralHash": "e4bfc9fe0e3d7599ecf4c7b92aafbc058a9ce8af"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "入库管理",
+        "新增入库单"
+      ],
+      "route": "/receiving/receiving/create",
+      "file": "仓配管理__入库管理__新增入库单__receiving_receiving_create.json",
+      "status": "ok",
+      "fieldCount": 10,
+      "columnCount": 9,
+      "buttonCount": 3,
+      "selectorCount": 13,
+      "fragileSelectorCount": 1,
+      "fragileRate": 0.0769,
+      "structuralHash": "8afa96a2324db2e0766a57094a7dfff947465550"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "入库管理",
+        "入库异常列表"
+      ],
+      "route": "/receiving/exception/list",
+      "file": "仓配管理__入库管理__入库异常列表__receiving_exception_list.json",
+      "status": "ok",
+      "fieldCount": 6,
+      "columnCount": 8,
+      "buttonCount": 0,
+      "selectorCount": 6,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "e5f66c676a8cab0e1f1f5c26eb8a0c6113e86977"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "入库管理",
+        "送仓预约单"
+      ],
+      "route": "/receiving/booking/list",
+      "file": "仓配管理__入库管理__送仓预约单__receiving_booking_list.json",
+      "status": "ok",
+      "fieldCount": 6,
+      "columnCount": 10,
+      "buttonCount": 1,
+      "selectorCount": 14,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "505ad51cfc60d110c624ae855b9c0746bdf6f8ed"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "库存管理",
+        "TOB库存"
+      ],
+      "route": "/warehouse/inventory/stockOverviewListTOB",
+      "file": "仓配管理__库存管理__TOB库存__warehouse_inventory_stockOverviewListTOB.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 15,
+      "buttonCount": 1,
+      "selectorCount": 9,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "3f6004e5df79090204622498bef4becfc7cbbf88"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "库存管理",
+        "TOC库存"
+      ],
+      "route": "/warehouse/inventory/stockOverviewListTOC",
+      "file": "仓配管理__库存管理__TOC库存__warehouse_inventory_stockOverviewListTOC.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 12,
+      "buttonCount": 1,
+      "selectorCount": 7,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "0227217b96c151dd23809b5f9e5c0116a58a4d14"
+    },
+    {
+      "menuPath": [
+        "仓配管理",
+        "工单管理",
+        "工单列表"
+      ],
+      "route": "/work-order/list",
+      "file": "仓配管理__工单管理__工单列表__work-order_list.json",
+      "status": "ok",
+      "fieldCount": 8,
+      "columnCount": 10,
+      "buttonCount": 1,
+      "selectorCount": 16,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "8bda7475cfe4ede488dbd157a56a195f7833c5eb"
+    },
+    {
+      "menuPath": [
+        "出库单管理",
+        "出库管理",
+        "订单列表"
+      ],
+      "route": "/order/order-list/list",
+      "file": "出库单管理__出库管理__订单列表__order_order-list_list.json",
+      "status": "ok",
+      "fieldCount": 15,
+      "columnCount": 13,
+      "buttonCount": 5,
+      "selectorCount": 29,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "1bbe172398502e2abd7881f638bd1221dd8036de"
+    },
+    {
+      "menuPath": [
+        "出库单管理",
+        "出库管理",
+        "新增订单"
+      ],
+      "route": "/order/order/create",
+      "file": "出库单管理__出库管理__新增订单__order_order_create.json",
+      "status": "ok",
+      "fieldCount": 29,
+      "columnCount": 4,
+      "buttonCount": 2,
+      "selectorCount": 31,
+      "fragileSelectorCount": 5,
+      "fragileRate": 0.1613,
+      "structuralHash": "cf201e8ee09222e339c887e91d55a56a629ab95e"
+    },
+    {
+      "menuPath": [
+        "出库单管理",
+        "出库管理",
+        "新增销毁订单"
+      ],
+      "route": "/order/order/create-destruction-order",
+      "file": "出库单管理__出库管理__新增销毁订单__order_order_create-destruction-order.json",
+      "status": "ok",
+      "fieldCount": 8,
+      "columnCount": 6,
+      "buttonCount": 2,
+      "selectorCount": 10,
+      "fragileSelectorCount": 1,
+      "fragileRate": 0.1,
+      "structuralHash": "69bec7ff6dd82c41eb8abcbce480488d033e57e3"
+    },
+    {
+      "menuPath": [
+        "出库单管理",
+        "出库管理",
+        "导入订单"
+      ],
+      "route": "/order/order/import",
+      "file": "出库单管理__出库管理__导入订单__order_order_import.json",
+      "status": "ok",
+      "fieldCount": 2,
+      "columnCount": 0,
+      "buttonCount": 1,
+      "selectorCount": 3,
+      "fragileSelectorCount": 1,
+      "fragileRate": 0.3333,
+      "structuralHash": "e087f73e85f52c35e646a0e48422985704317cb8"
+    },
+    {
+      "menuPath": [
+        "出库单管理",
+        "平台订单",
+        "平台订单列表"
+      ],
+      "route": "/order/platform-order/list",
+      "file": "出库单管理__平台订单__平台订单列表__order_platform-order_list.json",
+      "status": "ok",
+      "fieldCount": 6,
+      "columnCount": 8,
+      "buttonCount": 5,
+      "selectorCount": 16,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "ee8113ab0a3b7d68918b3aa994681f55e3af858f"
+    },
+    {
+      "menuPath": [
+        "退货管理",
+        "退件",
+        "创建退件"
+      ],
+      "route": "/order/return/create",
+      "file": "退货管理__退件__创建退件__order_return_create.json",
+      "status": "ok",
+      "fieldCount": 7,
+      "columnCount": 5,
+      "buttonCount": 2,
+      "selectorCount": 9,
+      "fragileSelectorCount": 2,
+      "fragileRate": 0.2222,
+      "structuralHash": "7f89df865a03e70f8af75c8c463739847be982ea"
+    },
+    {
+      "menuPath": [
+        "退货管理",
+        "退件",
+        "退件管理"
+      ],
+      "route": "/order/return/list",
+      "file": "退货管理__退件__退件管理__order_return_list.json",
+      "status": "ok",
+      "fieldCount": 9,
+      "columnCount": 10,
+      "buttonCount": 3,
+      "selectorCount": 17,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "108a15400f93f37341447633b159b08cb8022408"
+    },
+    {
+      "menuPath": [
+        "退货管理",
+        "退件",
+        "退件认领"
+      ],
+      "route": "/order/return/cliam/list",
+      "file": "退货管理__退件__退件认领__order_return_cliam_list.json",
+      "status": "ok",
+      "fieldCount": 9,
+      "columnCount": 8,
+      "buttonCount": 1,
+      "selectorCount": 10,
+      "fragileSelectorCount": 4,
+      "fragileRate": 0.4,
+      "structuralHash": "6ebcf1e2efd17d5629f6b84367eef14a8577041e"
+    },
+    {
+      "menuPath": [
+        "财务管理",
+        "费用管理",
+        "费用流水"
+      ],
+      "route": "/customer/balance-log/out",
+      "file": "财务管理__费用管理__费用流水__customer_balance-log_out.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 10,
+      "buttonCount": 1,
+      "selectorCount": 5,
+      "fragileSelectorCount": 1,
+      "fragileRate": 0.2,
+      "structuralHash": "ebdbd092b442a4a129eb7142f1ed9e591f1fdf6b"
+    },
+    {
+      "menuPath": [
+        "财务管理",
+        "费用管理",
+        "订单费用查询"
+      ],
+      "route": "/fee/order-fee/list",
+      "file": "财务管理__费用管理__订单费用查询__fee_order-fee_list.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 8,
+      "buttonCount": 1,
+      "selectorCount": 5,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "c07156ccf6d4df1e72654e09e826f1737c2c41ba"
+    },
+    {
+      "menuPath": [
+        "财务管理",
+        "费用管理",
+        "仓租费用"
+      ],
+      "route": "/fee/wh-inventory-storage/",
+      "file": "财务管理__费用管理__仓租费用__fee_wh-inventory-storage.json",
+      "status": "ok",
+      "fieldCount": 3,
+      "columnCount": 7,
+      "buttonCount": 2,
+      "selectorCount": 5,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "f90ca1c902c8e819704561359b6ce5ffcab21947"
+    },
+    {
+      "menuPath": [
+        "财务管理",
+        "费用管理",
+        "费用试算"
+      ],
+      "route": "/fee/trial/index",
+      "file": "财务管理__费用管理__费用试算__fee_trial_index.json",
+      "status": "ok",
+      "fieldCount": 16,
+      "columnCount": 6,
+      "buttonCount": 0,
+      "selectorCount": 19,
+      "fragileSelectorCount": 5,
+      "fragileRate": 0.2632,
+      "structuralHash": "9d4737bc490383b72dd702413801e7adb83d8364"
+    },
+    {
+      "menuPath": [
+        "系统设置",
+        "权限管理",
+        "用户管理"
+      ],
+      "route": "/user/child",
+      "file": "系统设置__权限管理__用户管理__user_child.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 9,
+      "buttonCount": 1,
+      "selectorCount": 5,
+      "fragileSelectorCount": 1,
+      "fragileRate": 0.2,
+      "structuralHash": "9c4daf426d03f4be16430bd5a2af4b67aee4cb95"
+    },
+    {
+      "menuPath": [
+        "系统设置",
+        "权限管理",
+        "分销商管理"
+      ],
+      "route": "/distributor/list",
+      "file": "系统设置__权限管理__分销商管理__distributor_list.json",
+      "status": "ok",
+      "fieldCount": 2,
+      "columnCount": 8,
+      "buttonCount": 1,
+      "selectorCount": 3,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "beba1b5dadb0a9ac192c2e82e39ce6440c3c4365"
+    },
+    {
+      "menuPath": [
+        "系统设置",
+        "平台",
+        "平台授权"
+      ],
+      "route": "/platform/platform-user/list",
+      "file": "系统设置__平台__平台授权__platform_platform-user_list.json",
+      "status": "ok",
+      "fieldCount": 4,
+      "columnCount": 8,
+      "buttonCount": 9,
+      "selectorCount": 17,
+      "fragileSelectorCount": 0,
+      "fragileRate": 0.0,
+      "structuralHash": "a01f18ad93a01a5234c1d8b9efb18d8e116ba5fe"
+    }
+  ]
+}

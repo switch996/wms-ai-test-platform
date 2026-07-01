@@ -1,0 +1,181 @@
+{
+  "runName": "wms_stage7",
+  "runId": "20260626165440",
+  "passed": true,
+  "results": [
+    {
+      "stage": 2,
+      "name": "理解 OMS/WMS 业务知识",
+      "passed": true,
+      "message": "已加载业务场景数量:2",
+      "data": {
+        "scenarioCodes": [
+          "outbound_b2c_full_flow",
+          "inbound_standard_receiving"
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 3,
+      "name": "自动选择正确测试数据",
+      "passed": true,
+      "message": "已选择测试数据:outbound_b2c_normal_001",
+      "data": {
+        "scenarioCode": "outbound_b2c_full_flow",
+        "dataSetCode": "outbound_b2c_normal_001",
+        "tags": [
+          "normal",
+          "b2c",
+          "outbound"
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 4,
+      "name": "跨 OMS/WMS 完整业务流程",
+      "passed": true,
+      "message": "dry-run流程执行完成, scenarioCode:outbound_b2c_full_flow",
+      "data": {
+        "omsOrderStatus": "SHIPPED",
+        "wmsOrderStatus": "SHIPPED",
+        "inventoryDelta": -1,
+        "scenarioCode": "outbound_b2c_full_flow",
+        "dataSetCode": "outbound_b2c_normal_001",
+        "executedSteps": [
+          {
+            "stepNo": 1,
+            "system": "OMS",
+            "action": "create_order",
+            "target": "oms_order_create",
+            "dataKey": "omsOrder",
+            "payloadKeys": [
+              "customerCode",
+              "orderType",
+              "receiverName",
+              "receiverPhone",
+              "warehouseCode"
+            ],
+            "expectedStatus": "CREATED"
+          },
+          {
+            "stepNo": 2,
+            "system": "WMS",
+            "action": "allocate_inventory",
+            "target": "wms_outbound_order",
+            "dataKey": "inventory",
+            "payloadKeys": [
+              "availableQty",
+              "boxNo",
+              "requiredQty",
+              "skuCode"
+            ],
+            "expectedStatus": "ALLOCATED"
+          },
+          {
+            "stepNo": 3,
+            "system": "WMS",
+            "action": "pick_order",
+            "target": "wms_picking_task",
+            "dataKey": "picking",
+            "payloadKeys": [
+              "picker"
+            ],
+            "expectedStatus": "PICKED"
+          },
+          {
+            "stepNo": 4,
+            "system": "WMS",
+            "action": "pack_order",
+            "target": "wms_packing_task",
+            "dataKey": "packing",
+            "payloadKeys": [
+              "packageType"
+            ],
+            "expectedStatus": "PACKED"
+          },
+          {
+            "stepNo": 5,
+            "system": "WMS",
+            "action": "ship_order",
+            "target": "wms_shipping_task",
+            "dataKey": "shipping",
+            "payloadKeys": [
+              "carrierCode"
+            ],
+            "expectedStatus": "SHIPPED"
+          }
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 5,
+      "name": "自然语言自动规划执行步骤",
+      "passed": true,
+      "message": "命中业务场景: B2C出库订单全流程",
+      "data": {
+        "task": "执行一个B2C出库订单完整流程，覆盖创建订单、分配库存、拣货、复核、发货和结果校验",
+        "scenarioCode": "outbound_b2c_full_flow",
+        "steps": [
+          {
+            "step_no": 1,
+            "system": "OMS",
+            "action": "create_order",
+            "target": "oms_order_create",
+            "data_key": "omsOrder",
+            "expected_status": "CREATED"
+          },
+          {
+            "step_no": 2,
+            "system": "WMS",
+            "action": "allocate_inventory",
+            "target": "wms_outbound_order",
+            "data_key": "inventory",
+            "expected_status": "ALLOCATED"
+          },
+          {
+            "step_no": 3,
+            "system": "WMS",
+            "action": "pick_order",
+            "target": "wms_picking_task",
+            "data_key": "picking",
+            "expected_status": "PICKED"
+          },
+          {
+            "step_no": 4,
+            "system": "WMS",
+            "action": "pack_order",
+            "target": "wms_packing_task",
+            "data_key": "packing",
+            "expected_status": "PACKED"
+          },
+          {
+            "step_no": 5,
+            "system": "WMS",
+            "action": "ship_order",
+            "target": "wms_shipping_task",
+            "data_key": "shipping",
+            "expected_status": "SHIPPED"
+          }
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 6,
+      "name": "自动校验业务结果和数据一致性",
+      "passed": true,
+      "message": "业务结果校验通过",
+      "data": {
+        "checkedKeys": [
+          "inventoryDelta",
+          "omsOrderStatus",
+          "wmsOrderStatus"
+        ]
+      },
+      "artifacts": {}
+    }
+  ]
+}

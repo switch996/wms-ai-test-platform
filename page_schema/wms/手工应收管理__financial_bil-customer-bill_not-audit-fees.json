@@ -1,0 +1,499 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:44:00+08:00",
+  "menuPath": [
+    "手工应收管理"
+  ],
+  "route": "/financial/bil-customer-bill/not-audit-fees",
+  "title": "手工应收管理",
+  "url": "http://uat.wms.clowark.com/financial/bil-customer-bill/not-audit-fees",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "开始日期",
+        "name": "el-id-7512-88",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7512-88"
+        }
+      },
+      {
+        "label": "客户代码",
+        "name": "el-id-7512-84",
+        "type": "input",
+        "placeholder": "客户代码",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7512-84"
+        }
+      },
+      {
+        "label": "单号",
+        "name": "el-id-7512-85",
+        "type": "input",
+        "placeholder": "单号",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7512-85"
+        }
+      },
+      {
+        "label": "费用类型",
+        "name": "el-id-7512-86",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7512-86"
+        }
+      },
+      {
+        "label": "创建时间",
+        "name": "el-id-7512-87",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7512-87"
+        }
+      },
+      {
+        "label": "radio-group",
+        "name": "el-id-7512-83",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-7512-65'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "草稿",
+            "value": "0"
+          },
+          {
+            "label": "已审核",
+            "value": "2"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "导出",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导出')"
+      }
+    },
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    },
+    {
+      "text": "导入",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('导入')"
+      }
+    },
+    {
+      "text": "批量上传附件",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('批量上传附件')"
+      }
+    },
+    {
+      "text": "批量下载附件",
+      "kind": "download",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('批量下载附件')"
+      }
+    },
+    {
+      "text": "批量审核",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('批量审核')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "基本信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "费用类型",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "计费金额",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "备注",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "附件",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "审核",
+        "selector": {
+          "primary": "button:has-text('审核')"
+        }
+      },
+      {
+        "text": "编辑",
+        "selector": {
+          "primary": "button:has-text('编辑')"
+        }
+      },
+      {
+        "text": "删除",
+        "selector": {
+          "primary": "button:has-text('删除')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-7512-17",
+      "el-id-7512-23",
+      "el-id-7512-50",
+      "el-id-7512-52",
+      "el-id-7512-56",
+      "el-id-7512-83",
+      "el-id-7512-84",
+      "el-id-7512-85",
+      "el-id-7512-86",
+      "el-id-7512-87",
+      "el-id-7512-88",
+      "el-id-7512-95",
+      "el-id-7512-162",
+      "el-id-7512-163",
+      "el-id-7512-164",
+      "el-id-7512-165",
+      "el-id-7512-166",
+      "el-id-7512-167",
+      "el-id-7512-168",
+      "el-id-7512-169",
+      "el-id-7512-170",
+      "el-id-7512-171",
+      "el-id-7512-172",
+      "el-id-7512-173",
+      "el-id-7512-174",
+      "el-id-7512-175",
+      "el-id-7512-176",
+      "el-id-7512-177",
+      "el-id-7512-178",
+      "el-id-7512-179",
+      "el-id-7512-180",
+      "el-id-7512-181",
+      "el-id-7512-93",
+      "el-id-7512-94",
+      "el-popper-container-7512",
+      "el-id-7512-0",
+      "el-id-7512-1",
+      "el-id-7512-2",
+      "el-id-7512-3",
+      "el-id-7512-4",
+      "el-id-7512-5",
+      "el-id-7512-6",
+      "el-id-7512-7",
+      "el-id-7512-8",
+      "el-id-7512-9",
+      "el-id-7512-10",
+      "el-id-7512-11",
+      "el-id-7512-12",
+      "el-id-7512-13",
+      "el-id-7512-14",
+      "el-id-7512-18",
+      "el-id-7512-24",
+      "el-id-7512-53",
+      "el-id-7512-57",
+      "el-id-7512-67",
+      "el-id-7512-66",
+      "el-id-7512-96",
+      "el-id-7512-97",
+      "el-id-7512-98",
+      "el-id-7512-99",
+      "el-id-7512-100",
+      "el-id-7512-101",
+      "el-id-7512-102",
+      "el-id-7512-103",
+      "el-id-7512-104",
+      "el-id-7512-105",
+      "el-id-7512-106",
+      "el-id-7512-107",
+      "el-id-7512-108",
+      "el-id-7512-109",
+      "el-id-7512-110",
+      "el-id-7512-111",
+      "el-id-7512-112",
+      "el-id-7512-113",
+      "el-id-7512-114",
+      "el-id-7512-115",
+      "el-id-7512-116",
+      "el-id-7512-117",
+      "el-id-7512-118",
+      "el-id-7512-119",
+      "el-id-7512-120",
+      "el-id-7512-121",
+      "el-id-7512-122",
+      "el-id-7512-123",
+      "el-id-7512-124",
+      "el-id-7512-125",
+      "el-id-7512-126",
+      "el-id-7512-127",
+      "el-id-7512-128",
+      "el-id-7512-129",
+      "el-id-7512-130",
+      "el-id-7512-131",
+      "el-id-7512-132",
+      "el-id-7512-133",
+      "el-id-7512-134",
+      "el-id-7512-135",
+      "el-id-7512-136",
+      "el-id-7512-137",
+      "el-id-7512-138",
+      "el-id-7512-139",
+      "el-id-7512-140",
+      "el-id-7512-141",
+      "el-id-7512-142",
+      "el-id-7512-143",
+      "el-id-7512-144",
+      "el-id-7512-145",
+      "el-id-7512-146",
+      "el-id-7512-147",
+      "el-id-7512-148",
+      "el-id-7512-149",
+      "el-id-7512-150",
+      "el-id-7512-151",
+      "el-id-7512-152",
+      "el-id-7512-153",
+      "el-id-7512-154",
+      "el-id-7512-155",
+      "el-id-7512-156",
+      "el-id-7512-157",
+      "el-id-7512-158",
+      "el-id-7512-159",
+      "el-id-7512-160",
+      "el-id-7512-161",
+      "el-id-7512-69",
+      "el-id-7512-68",
+      "el-id-7512-70",
+      "el-id-7512-71",
+      "el-id-7512-72",
+      "el-id-7512-89",
+      "el-id-7512-90",
+      "el-id-7512-91",
+      "el-id-7512-92",
+      "el-id-7512-76",
+      "el-id-7512-75",
+      "el-id-7512-77",
+      "el-id-7512-78",
+      "el-id-7512-79",
+      "el-id-7512-80",
+      "el-id-7512-81",
+      "el-id-7512-82"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/fee_type/get_cache_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 66,
+      "dataItemKeys": [
+        "code",
+        "nameEn",
+        "name",
+        "category"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/other_fee/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "status": "",
+        "customerCode": "",
+        "referCode": "",
+        "ftCode": "",
+        "timeType": 0,
+        "fromTime": "2026-05-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

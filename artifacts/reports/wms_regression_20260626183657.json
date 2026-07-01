@@ -1,0 +1,163 @@
+{
+  "runName": "wms_regression",
+  "runId": "20260626183657",
+  "passed": true,
+  "results": [
+    {
+      "stage": 4,
+      "name": "跨 OMS/WMS 完整业务流程",
+      "passed": true,
+      "message": "dry-run流程执行完成, scenarioCode:outbound_b2c_full_flow",
+      "data": {
+        "omsOrderStatus": "SHIPPED",
+        "wmsOrderStatus": "SHIPPED",
+        "inventoryDelta": -1,
+        "scenarioCode": "outbound_b2c_full_flow",
+        "dataSetCode": "outbound_b2c_normal_001",
+        "executedSteps": [
+          {
+            "stepNo": 1,
+            "system": "OMS",
+            "action": "create_order",
+            "target": "oms_order_create",
+            "dataKey": "omsOrder",
+            "payloadKeys": [
+              "customerCode",
+              "orderType",
+              "receiverName",
+              "receiverPhone",
+              "warehouseCode"
+            ],
+            "expectedStatus": "CREATED"
+          },
+          {
+            "stepNo": 2,
+            "system": "WMS",
+            "action": "allocate_inventory",
+            "target": "wms_outbound_order",
+            "dataKey": "inventory",
+            "payloadKeys": [
+              "availableQty",
+              "boxNo",
+              "requiredQty",
+              "skuCode"
+            ],
+            "expectedStatus": "ALLOCATED"
+          },
+          {
+            "stepNo": 3,
+            "system": "WMS",
+            "action": "pick_order",
+            "target": "wms_picking_task",
+            "dataKey": "picking",
+            "payloadKeys": [
+              "picker"
+            ],
+            "expectedStatus": "PICKED"
+          },
+          {
+            "stepNo": 4,
+            "system": "WMS",
+            "action": "pack_order",
+            "target": "wms_packing_task",
+            "dataKey": "packing",
+            "payloadKeys": [
+              "packageType"
+            ],
+            "expectedStatus": "PACKED"
+          },
+          {
+            "stepNo": 5,
+            "system": "WMS",
+            "action": "ship_order",
+            "target": "wms_shipping_task",
+            "dataKey": "shipping",
+            "payloadKeys": [
+              "carrierCode"
+            ],
+            "expectedStatus": "SHIPPED"
+          }
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 6,
+      "name": "自动校验业务结果和数据一致性",
+      "passed": true,
+      "message": "业务结果校验通过",
+      "data": {
+        "checkedKeys": [
+          "inventoryDelta",
+          "omsOrderStatus",
+          "wmsOrderStatus"
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 4,
+      "name": "跨 OMS/WMS 完整业务流程",
+      "passed": true,
+      "message": "dry-run流程执行完成, scenarioCode:inbound_standard_receiving",
+      "data": {
+        "receivingStatus": "PUTAWAY",
+        "inventoryDelta": 10,
+        "scenarioCode": "inbound_standard_receiving",
+        "dataSetCode": "inbound_receiving_normal_001",
+        "executedSteps": [
+          {
+            "stepNo": 1,
+            "system": "WMS",
+            "action": "create_receiving_order",
+            "target": "wms_receiving_create",
+            "dataKey": "receivingOrder",
+            "payloadKeys": [
+              "businessType",
+              "supplierCode",
+              "warehouseCode"
+            ],
+            "expectedStatus": "CREATED"
+          },
+          {
+            "stepNo": 2,
+            "system": "WMS",
+            "action": "receive_goods",
+            "target": "wms_receiving_task",
+            "dataKey": "receiving",
+            "payloadKeys": [
+              "receivedQty",
+              "skuCode"
+            ],
+            "expectedStatus": "RECEIVED"
+          },
+          {
+            "stepNo": 3,
+            "system": "WMS",
+            "action": "putaway_goods",
+            "target": "wms_putaway_task",
+            "dataKey": "putaway",
+            "payloadKeys": [
+              "locationCode"
+            ],
+            "expectedStatus": "PUTAWAY"
+          }
+        ]
+      },
+      "artifacts": {}
+    },
+    {
+      "stage": 6,
+      "name": "自动校验业务结果和数据一致性",
+      "passed": true,
+      "message": "业务结果校验通过",
+      "data": {
+        "checkedKeys": [
+          "inventoryDelta",
+          "receivingStatus"
+        ]
+      },
+      "artifacts": {}
+    }
+  ]
+}

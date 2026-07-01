@@ -1,0 +1,342 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:43:48+08:00",
+  "menuPath": [
+    "客户帐单管理"
+  ],
+  "route": "/financial/bil-customer-bill/",
+  "title": "客户帐单管理",
+  "url": "http://uat.wms.clowark.com/financial/bil-customer-bill/",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "创建时间",
+        "name": "el-id-8568-99",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8568-99"
+        }
+      },
+      {
+        "label": "状态",
+        "name": "el-id-8568-94",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8568-94"
+        }
+      },
+      {
+        "label": "核销状态",
+        "name": "el-id-8568-95",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8568-95"
+        }
+      },
+      {
+        "label": "回退标识",
+        "name": "el-id-8568-96",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8568-96"
+        }
+      },
+      {
+        "label": "客户代码",
+        "name": "el-id-8568-97",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8568-97"
+        }
+      },
+      {
+        "label": "账单号",
+        "name": "el-id-8568-98",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-8568-98"
+        }
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "创建账单",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('创建账单')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "账单信息",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "客户代码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "回退标识",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "金额",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [
+      {
+        "text": "导出",
+        "selector": {
+          "primary": "button:has-text('导出')"
+        }
+      },
+      {
+        "text": "日志",
+        "selector": {
+          "primary": "button:has-text('日志')"
+        }
+      }
+    ],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-8568-17",
+      "el-id-8568-23",
+      "el-id-8568-50",
+      "el-id-8568-52",
+      "el-id-8568-56",
+      "el-id-8568-94",
+      "el-id-8568-95",
+      "el-id-8568-96",
+      "el-id-8568-97",
+      "el-id-8568-98",
+      "el-id-8568-99",
+      "el-id-8568-104",
+      "el-id-8568-105",
+      "el-popper-container-8568",
+      "el-id-8568-0",
+      "el-id-8568-1",
+      "el-id-8568-2",
+      "el-id-8568-3",
+      "el-id-8568-4",
+      "el-id-8568-5",
+      "el-id-8568-6",
+      "el-id-8568-7",
+      "el-id-8568-8",
+      "el-id-8568-9",
+      "el-id-8568-10",
+      "el-id-8568-11",
+      "el-id-8568-12",
+      "el-id-8568-13",
+      "el-id-8568-14",
+      "el-id-8568-18",
+      "el-id-8568-24",
+      "el-id-8568-53",
+      "el-id-8568-57",
+      "el-id-8568-66",
+      "el-id-8568-65",
+      "el-id-8568-67",
+      "el-id-8568-68",
+      "el-id-8568-69",
+      "el-id-8568-70",
+      "el-id-8568-71",
+      "el-id-8568-73",
+      "el-id-8568-72",
+      "el-id-8568-74",
+      "el-id-8568-75",
+      "el-id-8568-76",
+      "el-id-8568-78",
+      "el-id-8568-77",
+      "el-id-8568-79",
+      "el-id-8568-80",
+      "el-id-8568-81",
+      "el-id-8568-100",
+      "el-id-8568-101",
+      "el-id-8568-102",
+      "el-id-8568-103",
+      "el-id-8568-85",
+      "el-id-8568-84",
+      "el-id-8568-86",
+      "el-id-8568-87",
+      "el-id-8568-88",
+      "el-id-8568-89",
+      "el-id-8568-90",
+      "el-id-8568-91"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/customer_bill/get_page_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "requestPayload": {
+        "status": "",
+        "writeoffSign": "",
+        "reviewSign": "",
+        "customerCode": "",
+        "bcbCode": "",
+        "fromTime": "2025-07-01 00:00:00",
+        "toTime": "2026-07-01 23:59:59",
+        "current": 1,
+        "size": 20
+      },
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "records",
+        "total",
+        "size",
+        "current",
+        "pages"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

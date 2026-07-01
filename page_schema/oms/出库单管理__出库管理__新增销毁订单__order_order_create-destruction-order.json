@@ -1,0 +1,358 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:51:04+08:00",
+  "menuPath": [
+    "出库单管理",
+    "出库管理",
+    "新增销毁订单"
+  ],
+  "route": "/order/order/create-destruction-order",
+  "title": "新增销毁订单",
+  "url": "http://uat.oms.clowark.com/order/order/create-destruction-order",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "发货仓库",
+        "name": "el-id-7932-38",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7932-38"
+        },
+        "options": [
+          {
+            "label": "WTS美西1号仓",
+            "value": 1
+          },
+          {
+            "label": "WTS美西2号仓",
+            "value": 2
+          }
+        ],
+        "optionsSource": {
+          "type": "network",
+          "urlSuffix": "/wms/front/warehouse/get_list",
+          "valueKey": "warehouseId",
+          "labelKey": "warehouseName"
+        }
+      },
+      {
+        "label": "物流产品",
+        "name": "el-id-7932-39",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7932-39"
+        },
+        "optionsSource": {
+          "type": "network",
+          "urlSuffix": "/wms/front/shipping_method/get_list",
+          "valueKey": "smCode",
+          "mode": "dynamic",
+          "labelTemplate": "[{smCode}]{smNameCn}",
+          "dependsOn": [
+            "发货仓库"
+          ],
+          "filters": [
+            "warehouseCodeList",
+            "warehouseIdList",
+            "logisticsBusinessType",
+            "orderBusinessType"
+          ]
+        }
+      },
+      {
+        "label": "订单参考号",
+        "name": "el-id-7932-40",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7932-40"
+        }
+      },
+      {
+        "label": "SKU",
+        "name": "el-id-7932-41",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7932-41"
+        }
+      },
+      {
+        "label": "商品数量",
+        "name": "el-id-7932-42",
+        "type": "input",
+        "placeholder": "> 0",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7932-42"
+        }
+      },
+      {
+        "label": "订单备注",
+        "name": "el-id-7932-43",
+        "type": "textarea",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-7932-43"
+        }
+      },
+      {
+        "label": "上传文件",
+        "name": "file",
+        "type": "upload",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[type='file'][name='file']"
+        }
+      },
+      {
+        "label": "出库类型",
+        "name": "出库类型",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "良品出库",
+            "value": "良品出库"
+          },
+          {
+            "label": "不良品出库",
+            "value": "不良品出库"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "取消",
+      "kind": "default",
+      "danger": true,
+      "selector": {
+        "primary": "button:has-text('取消')"
+      }
+    },
+    {
+      "text": "保存",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('保存')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "SKU",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "商品名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "库存可售数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "库存不良品数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-7932-0",
+      "el-id-7932-7",
+      "el-id-7932-9",
+      "el-id-7932-13",
+      "el-id-7932-20",
+      "el-id-7932-38",
+      "el-id-7932-23",
+      "el-id-7932-39",
+      "el-id-7932-26",
+      "el-id-7932-40",
+      "el-id-7932-27",
+      "el-id-7932-28",
+      "el-id-7932-41",
+      "el-id-7932-31",
+      "el-id-7932-42",
+      "el-id-7932-34",
+      "el-id-7932-43",
+      "el-id-7932-35",
+      "el-popper-container-7932",
+      "el-id-7932-1",
+      "el-id-7932-10",
+      "el-id-7932-14",
+      "el-id-7932-22",
+      "el-id-7932-21",
+      "el-id-7932-44",
+      "el-id-7932-45",
+      "el-id-7932-25",
+      "el-id-7932-24",
+      "el-id-7932-30",
+      "el-id-7932-29"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 2,
+      "dataItemKeys": [
+        "warehouseId",
+        "warehouseCode",
+        "warehouseType",
+        "warehouseName",
+        "countryCode"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/shipping_method/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 2,
+      "dataItemKeys": [
+        "smId",
+        "smCode",
+        "smNameCn",
+        "smName",
+        "warehouseCodeList",
+        "warehouseIdList",
+        "logisticsBusinessType",
+        "orderBusinessType"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

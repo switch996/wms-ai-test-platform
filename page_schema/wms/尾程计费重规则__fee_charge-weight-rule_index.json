@@ -1,0 +1,345 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:45:01+08:00",
+  "menuPath": [
+    "尾程计费重规则"
+  ],
+  "route": "/fee/charge-weight-rule/index",
+  "title": "尾程计费重规则",
+  "url": "http://uat.wms.clowark.com/fee/charge-weight-rule/index",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "开始日期",
+        "name": "el-id-1573-85",
+        "type": "date_range",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1573-85"
+        }
+      },
+      {
+        "label": "物流产品：",
+        "name": "el-id-1573-83",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1573-83"
+        }
+      },
+      {
+        "label": "创建时间",
+        "name": "el-id-1573-84",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-1573-84"
+        }
+      },
+      {
+        "label": "状态：",
+        "name": "状态：",
+        "type": "button_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": ".el-button-group",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "全部",
+            "value": "全部"
+          },
+          {
+            "label": "停用",
+            "value": "停用"
+          },
+          {
+            "label": "启用",
+            "value": "启用"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "添加",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('添加')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "NO.",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "物流产品",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "状态",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "计量单位",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "创建人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "创建时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "更新人",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "更新时间",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": true,
+      "selector": ".el-pagination",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-1573-17",
+      "el-id-1573-23",
+      "el-id-1573-50",
+      "el-id-1573-52",
+      "el-id-1573-56",
+      "el-id-1573-65",
+      "el-id-1573-66",
+      "el-id-1573-83",
+      "el-id-1573-84",
+      "el-id-1573-85",
+      "el-id-1573-75",
+      "el-id-1573-90",
+      "el-id-1573-91",
+      "el-popper-container-1573",
+      "el-id-1573-0",
+      "el-id-1573-1",
+      "el-id-1573-2",
+      "el-id-1573-3",
+      "el-id-1573-4",
+      "el-id-1573-5",
+      "el-id-1573-6",
+      "el-id-1573-7",
+      "el-id-1573-8",
+      "el-id-1573-9",
+      "el-id-1573-10",
+      "el-id-1573-11",
+      "el-id-1573-12",
+      "el-id-1573-13",
+      "el-id-1573-14",
+      "el-id-1573-18",
+      "el-id-1573-24",
+      "el-id-1573-53",
+      "el-id-1573-57",
+      "el-id-1573-68",
+      "el-id-1573-82",
+      "el-id-1573-67",
+      "el-id-1573-92",
+      "el-id-1573-93",
+      "el-id-1573-94",
+      "el-id-1573-95",
+      "el-id-1573-96",
+      "el-id-1573-97",
+      "el-id-1573-98",
+      "el-id-1573-99",
+      "el-id-1573-100",
+      "el-id-1573-101",
+      "el-id-1573-102",
+      "el-id-1573-103",
+      "el-id-1573-104",
+      "el-id-1573-105",
+      "el-id-1573-106",
+      "el-id-1573-107",
+      "el-id-1573-108",
+      "el-id-1573-109",
+      "el-id-1573-110",
+      "el-id-1573-111",
+      "el-id-1573-112",
+      "el-id-1573-113",
+      "el-id-1573-114",
+      "el-id-1573-115",
+      "el-id-1573-116",
+      "el-id-1573-117",
+      "el-id-1573-118",
+      "el-id-1573-119",
+      "el-id-1573-120",
+      "el-id-1573-121",
+      "el-id-1573-122",
+      "el-id-1573-123",
+      "el-id-1573-124",
+      "el-id-1573-125",
+      "el-id-1573-126",
+      "el-id-1573-127",
+      "el-id-1573-128",
+      "el-id-1573-129",
+      "el-id-1573-130",
+      "el-id-1573-71",
+      "el-id-1573-70",
+      "el-id-1573-72",
+      "el-id-1573-73",
+      "el-id-1573-74",
+      "el-id-1573-86",
+      "el-id-1573-87",
+      "el-id-1573-88",
+      "el-id-1573-89",
+      "el-id-1573-77",
+      "el-id-1573-76",
+      "el-id-1573-78",
+      "el-id-1573-79",
+      "el-id-1573-80",
+      "el-id-1573-81"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/shipping_method/get_cache_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 38,
+      "dataItemKeys": [
+        "smId",
+        "smCode",
+        "smNameCn",
+        "smName",
+        "warehouseCodeList",
+        "warehouseIdList",
+        "logisticsBusinessType",
+        "orderBusinessType"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

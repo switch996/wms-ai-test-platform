@@ -1,0 +1,211 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:46:35+08:00",
+  "menuPath": [
+    "FBA二次分拣"
+  ],
+  "route": "/shipment/orders-pack/multiple-sorting",
+  "title": "FBA二次分拣",
+  "url": "http://uat.wms.clowark.com/shipment/orders-pack/multiple-sorting",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "拣货单号",
+        "name": "el-id-6424-72",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6424-72"
+        }
+      },
+      {
+        "label": "箱编码",
+        "name": "el-id-6424-73",
+        "type": "input",
+        "placeholder": "请输入",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6424-73"
+        }
+      },
+      {
+        "label": "radio-group",
+        "name": "el-id-6424-71",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-6424-65'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "BC",
+            "value": "BC"
+          },
+          {
+            "label": "光速云",
+            "value": "光速云"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "篮子号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "订单号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "已配数量 / 总数量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-6424-17",
+      "el-id-6424-23",
+      "el-id-6424-50",
+      "el-id-6424-52",
+      "el-id-6424-56",
+      "el-id-6424-71",
+      "el-id-6424-66",
+      "el-id-6424-72",
+      "el-id-6424-67",
+      "el-id-6424-73",
+      "el-id-6424-74",
+      "el-popper-container-6424",
+      "el-id-6424-0",
+      "el-id-6424-1",
+      "el-id-6424-2",
+      "el-id-6424-3",
+      "el-id-6424-4",
+      "el-id-6424-5",
+      "el-id-6424-6",
+      "el-id-6424-7",
+      "el-id-6424-8",
+      "el-id-6424-9",
+      "el-id-6424-10",
+      "el-id-6424-11",
+      "el-id-6424-12",
+      "el-id-6424-13",
+      "el-id-6424-14",
+      "el-id-6424-18",
+      "el-id-6424-24",
+      "el-id-6424-53",
+      "el-id-6424-57"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

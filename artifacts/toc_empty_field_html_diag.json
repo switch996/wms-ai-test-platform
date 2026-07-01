@@ -1,0 +1,54 @@
+{
+  "empties": [
+    {
+      "label": "",
+      "name": "el-id-9785-90",
+      "type": "input",
+      "placeholder": "",
+      "required": false,
+      "selector": {
+        "primary": "#el-id-9785-90"
+      }
+    },
+    {
+      "label": "",
+      "name": "el-id-9785-91",
+      "type": "input",
+      "placeholder": "",
+      "required": false,
+      "selector": {
+        "primary": "#el-id-9785-91"
+      }
+    }
+  ],
+  "snippets": [
+    {
+      "field": {
+        "label": "",
+        "name": "el-id-9785-90",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9785-90"
+        }
+      },
+      "foundId": "el-id-9785-90",
+      "snippet": "!--v-if--></div><div class=\"el-select__selected-item el-select__placeholder\"><span>可售</span></div></div><div class=\"el-select__suffix\"><i class=\"el-icon el-select__caret el-select__icon\"><i class=\"el-icon hf_select_arrow_icon\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 1024 1024\" class=\"iconify iconify--ant-design\"><path fill=\"currentColor\" d=\"M840.4 300H183.6c-19.7 0-30.7 20.8-18.5 35l328.4 380.8c9.4 10.9 27.5 10.9 37 0L858.9 335c12.2-14.2 1.2-35-18.5-35\"></path></svg></i></i><!--v-if--><!--v-if--></div></div></div></div><div class=\"hf_number_range_main\"><div class=\"el-input-number is-without-controls is-center hf_number_range_input hf_number_range_start\"><!--v-if--><!--v-if--><div class=\"el-input\"><!-- input --><!-- prepend slot --><!--v-if--><div class=\"el-input__wrapper\" tabindex=\"-1\"><!-- prefix slot --><!--v-if--><input class=\"el-input__inner\" step=\"1\" max=\"9007199254740991\" min=\"-9007199254740991\" type=\"number\" autocomplete=\"off\" tabindex=\"0\" role=\"spinbutton\" aria-valuemax=\"9007199254740991\" aria-valuemin=\"-9007199254740991\" aria-valuenow=\"\" aria-disabled=\"false\" id=\"el-id-9785-90\"><!-- suffix slot --><!--v-if--></div><!-- append slot --><!--v-if--></div></div><div class=\"flex_center\"><i class=\"el-icon arrow_icon\" style=\"font-size: 18px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" class=\"iconify iconify--mdi\"><path fill=\"currentColor\" d=\"M4 15V9h8V4.16L19.84 12L12 19.84V15z\"></path></svg></i></div><div class=\"el-input-number is-without-controls is-center hf_number_range_input hf_number_range_end\"><!--v-if--><!--v-if--><div class=\"el-input\"><!-- input --><!-- prepend slot --><!--v-if--><div class=\"el-input__wrapper\" tabindex=\"-1\"><!-- prefix slot --><!--v-if--><input class=\"el-input__inner\" step=\"1\" max=\"9007199254740991\" min=\"-9007199254740991\" type=\"number\" autocomplete=\"off\" tabindex=\"0\" role=\"spinbutton\" aria-valuemax=\"9007199254740991\" aria-valuemin=\"-9007199254740991\" aria-valuenow=\"\" aria-disabled=\"false\" id=\"el-id-9785-91\"><!-- suffix slot --><!--v-if--></div><!-- append slot --><!--v-if--></div></div></div></div></div><div style=\"width: 100%;\"><div class=\"common_form_in_item common_form_item_simple common_form_item common_form_in_item common_form_item_simple\"><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">查询</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--info\"><!--v-if--><span class=\"\">重置</span></button></div></div></form><div class=\"page_table_operation flex_row\" style=\"justify-content: space-between;\"><div><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">导出</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!-"
+    },
+    {
+      "field": {
+        "label": "",
+        "name": "el-id-9785-91",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-9785-91"
+        }
+      },
+      "foundId": "el-id-9785-91",
+      "snippet": "ax=\"9007199254740991\" min=\"-9007199254740991\" type=\"number\" autocomplete=\"off\" tabindex=\"0\" role=\"spinbutton\" aria-valuemax=\"9007199254740991\" aria-valuemin=\"-9007199254740991\" aria-valuenow=\"\" aria-disabled=\"false\" id=\"el-id-9785-90\"><!-- suffix slot --><!--v-if--></div><!-- append slot --><!--v-if--></div></div><div class=\"flex_center\"><i class=\"el-icon arrow_icon\" style=\"font-size: 18px;\"><svg xmlns=\"http://www.w3.org/2000/svg\" xmlns:xlink=\"http://www.w3.org/1999/xlink\" aria-hidden=\"true\" role=\"img\" width=\"1em\" height=\"1em\" viewBox=\"0 0 24 24\" class=\"iconify iconify--mdi\"><path fill=\"currentColor\" d=\"M4 15V9h8V4.16L19.84 12L12 19.84V15z\"></path></svg></i></div><div class=\"el-input-number is-without-controls is-center hf_number_range_input hf_number_range_end\"><!--v-if--><!--v-if--><div class=\"el-input\"><!-- input --><!-- prepend slot --><!--v-if--><div class=\"el-input__wrapper\" tabindex=\"-1\"><!-- prefix slot --><!--v-if--><input class=\"el-input__inner\" step=\"1\" max=\"9007199254740991\" min=\"-9007199254740991\" type=\"number\" autocomplete=\"off\" tabindex=\"0\" role=\"spinbutton\" aria-valuemax=\"9007199254740991\" aria-valuemin=\"-9007199254740991\" aria-valuenow=\"\" aria-disabled=\"false\" id=\"el-id-9785-91\"><!-- suffix slot --><!--v-if--></div><!-- append slot --><!--v-if--></div></div></div></div></div><div style=\"width: 100%;\"><div class=\"common_form_in_item common_form_item_simple common_form_item common_form_in_item common_form_item_simple\"><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">查询</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--info\"><!--v-if--><span class=\"\">重置</span></button></div></div></form><div class=\"page_table_operation flex_row\" style=\"justify-content: space-between;\"><div><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">导出</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">导入库存</span></button></div><div class=\"flex_row_center\"><!----><!----><!----></div></div><div element-loading-text=\"加载中\" element-loading-spinner=\"\n        &lt;path class=&quot;path&quot; d=&quot;\n          M 30 15\n          L 28 17\n          M 25.61 25.61\n          A 15 15, 0, 0, 1, 15 30\n          A 15 15, 0, 1, 1, 27.99 7.5\n          L 15 15\n        &quot; style=&quot;stroke-width: 4px; fill: rgba(0, 0, 0, 0)&quot;/&gt;\n      \" element-loading-svg-view-box=\"-10, -10, 50, 50\" class=\"common_table_out_container page_common_table\"><div class=\"common_table_in_container\"><div class=\"el-table--fit el-table--striped el-table--border el-table--scrollable-x el-table--scrollable-y el-table--enable-row-transition el-table el-table--layout-fixed common_table_normal is-scrolling-left\" data-prefix=\"el\" style=\"height: 100%;\"><div class=\"el-table__inner-wrapper\"><div class=\"hidden-columns\"><div></div><div></div><div></div><div></div><div></div><div></div><div"
+    }
+  ]
+}

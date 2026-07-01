@@ -1,0 +1,324 @@
+{
+  "schemaVersion": "1.0",
+  "system": "OMS",
+  "capturedAt": "2026-07-01T10:50:30+08:00",
+  "menuPath": [
+    "仓配管理",
+    "入库管理",
+    "新增入库单"
+  ],
+  "route": "/receiving/receiving/create",
+  "title": "新增入库单",
+  "url": "http://uat.oms.clowark.com/receiving/receiving/create",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "目的仓库",
+        "name": "el-id-2507-51",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-51"
+        }
+      },
+      {
+        "label": "参考号",
+        "name": "el-id-2507-52",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-52"
+        }
+      },
+      {
+        "label": "跟踪号",
+        "name": "el-id-2507-53",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-53"
+        }
+      },
+      {
+        "label": "平台参考号",
+        "name": "el-id-2507-54",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-54"
+        }
+      },
+      {
+        "label": "预计到仓时间",
+        "name": "el-id-2507-55",
+        "type": "date",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-55"
+        }
+      },
+      {
+        "label": "到仓方式",
+        "name": "el-id-2507-56",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-56"
+        }
+      },
+      {
+        "label": "托数量",
+        "name": "el-id-2507-57",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-57"
+        }
+      },
+      {
+        "label": "备注",
+        "name": "el-id-2507-58",
+        "type": "textarea",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-2507-58"
+        }
+      },
+      {
+        "label": "上传文件",
+        "name": "file",
+        "type": "upload",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[type='file'][name='file']"
+        }
+      },
+      {
+        "label": "业务类型",
+        "name": "el-id-2507-50",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-2507-19'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "TOC",
+            "value": "toc"
+          },
+          {
+            "label": "TOB",
+            "value": "tob"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "取消",
+      "kind": "default",
+      "danger": true,
+      "selector": {
+        "primary": "button:has-text('取消')"
+      }
+    },
+    {
+      "text": "提交",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('提交')"
+      }
+    },
+    {
+      "text": "保存为草稿",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('保存为草稿')"
+      }
+    }
+  ],
+  "table": {
+    "selector": ".el-table",
+    "columns": [
+      {
+        "title": "序号",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "箱数",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "SKU",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "商品名称",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "SKU/单箱数量批量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "自定义箱编码",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "单箱尺寸",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "单箱重量",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "操作",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "0-0",
+      "0-1",
+      "1-0",
+      "1-1",
+      "1-2",
+      "2-0",
+      "2-1",
+      "3-0",
+      "4-0",
+      "5-0",
+      "5-1",
+      "el-id-2507-0",
+      "el-id-2507-7",
+      "el-id-2507-9",
+      "el-id-2507-13",
+      "el-id-2507-18",
+      "el-id-2507-50",
+      "el-id-2507-20",
+      "el-id-2507-51",
+      "el-id-2507-23",
+      "el-id-2507-52",
+      "el-id-2507-24",
+      "el-id-2507-53",
+      "el-id-2507-25",
+      "el-id-2507-54",
+      "el-id-2507-26",
+      "el-id-2507-55",
+      "el-id-2507-28",
+      "el-id-2507-56",
+      "el-id-2507-40",
+      "el-id-2507-57",
+      "el-id-2507-41",
+      "el-id-2507-58",
+      "el-popper-container-2507",
+      "el-id-2507-1",
+      "el-id-2507-10",
+      "el-id-2507-14",
+      "el-id-2507-22",
+      "el-id-2507-21",
+      "el-id-2507-27",
+      "el-id-2507-30",
+      "el-id-2507-29",
+      "el-id-2507-31",
+      "el-id-2507-32",
+      "el-id-2507-33",
+      "el-id-2507-34",
+      "el-id-2507-35",
+      "el-id-2507-36",
+      "el-id-2507-37",
+      "el-id-2507-38",
+      "el-id-2507-39",
+      "el-id-2507-59",
+      "el-id-2507-60",
+      "message_1",
+      "message_2"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.oms.clowark.com/oms/user_menu/get_nav_menu",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code",
+        "data"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "dataLen": 6,
+      "dataItemKeys": [
+        "name",
+        "nameEn",
+        "path",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/warehouse/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    },
+    {
+      "url": "http://uat.oms.clowark.com/wms/front/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "msg",
+        "code"
+      ],
+      "code": "500",
+      "msg": "资源服务未找到"
+    }
+  ]
+}

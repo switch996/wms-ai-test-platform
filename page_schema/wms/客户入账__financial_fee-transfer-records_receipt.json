@@ -1,0 +1,541 @@
+{
+  "schemaVersion": "1.0",
+  "system": "WMS",
+  "capturedAt": "2026-07-01T10:43:44+08:00",
+  "menuPath": [
+    "客户入账"
+  ],
+  "route": "/financial/fee-transfer-records/receipt",
+  "title": "客户入账",
+  "url": "http://uat.wms.clowark.com/financial/fee-transfer-records/receipt",
+  "searchForm": {
+    "fields": [
+      {
+        "label": "结算对象",
+        "name": "el-id-6560-93",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-93"
+        }
+      },
+      {
+        "label": "费用类型",
+        "name": "el-id-6560-100",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-100"
+        }
+      },
+      {
+        "label": "金额",
+        "name": "el-id-6560-101",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-101"
+        }
+      },
+      {
+        "label": "币别",
+        "name": "el-id-6560-102",
+        "type": "select",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-102"
+        }
+      },
+      {
+        "label": "付款时间",
+        "name": "el-id-6560-103",
+        "type": "date",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-103"
+        }
+      },
+      {
+        "label": "实际付款人",
+        "name": "el-id-6560-106",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-106"
+        }
+      },
+      {
+        "label": "业务单号",
+        "name": "el-id-6560-107",
+        "type": "input",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-107"
+        }
+      },
+      {
+        "label": "备注(客户可见)",
+        "name": "el-id-6560-108",
+        "type": "textarea",
+        "placeholder": "此备注客户可见",
+        "required": false,
+        "selector": {
+          "primary": "#el-id-6560-108"
+        }
+      },
+      {
+        "label": "上传文件",
+        "name": "file",
+        "type": "upload",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[type='file'][name='file']"
+        }
+      },
+      {
+        "label": "结算对象类型",
+        "name": "el-id-6560-92",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-6560-66'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "客户",
+            "value": "cm"
+          }
+        ]
+      },
+      {
+        "label": "支付方式：",
+        "name": "el-id-6560-94",
+        "type": "radio_group",
+        "placeholder": "",
+        "required": false,
+        "selector": {
+          "primary": "input[name='el-id-6560-71'][type='radio']",
+          "fragile": true
+        },
+        "options": [
+          {
+            "label": "现金",
+            "value": "CASH"
+          },
+          {
+            "label": "银行转帐",
+            "value": "BANK"
+          }
+        ]
+      }
+    ]
+  },
+  "toolbar": [
+    {
+      "text": "取消",
+      "kind": "default",
+      "danger": true,
+      "selector": {
+        "primary": "button:has-text('取消')"
+      }
+    },
+    {
+      "text": "提交",
+      "kind": "primary",
+      "danger": false,
+      "selector": {
+        "primary": "button:has-text('提交')"
+      }
+    }
+  ],
+  "table": {
+    "selector": "table",
+    "columns": [
+      {
+        "title": "日",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "一",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "二",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "三",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "四",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "五",
+        "dataIndex": "",
+        "sortable": false
+      },
+      {
+        "title": "六",
+        "dataIndex": "",
+        "sortable": false
+      }
+    ],
+    "rowActions": [],
+    "pagination": {
+      "exists": false,
+      "selector": "",
+      "sizes": []
+    }
+  },
+  "tabs": [],
+  "modals": [],
+  "rawAnchors": {
+    "uniqueIds": [
+      "app",
+      "app_container",
+      "el-id-6560-17",
+      "el-id-6560-23",
+      "el-id-6560-50",
+      "el-id-6560-52",
+      "el-id-6560-56",
+      "el-id-6560-65",
+      "el-id-6560-92",
+      "el-id-6560-67",
+      "el-id-6560-93",
+      "el-id-6560-70",
+      "el-id-6560-94",
+      "el-id-6560-72",
+      "el-id-6560-95",
+      "el-id-6560-75",
+      "el-id-6560-96",
+      "el-id-6560-76",
+      "el-id-6560-97",
+      "el-id-6560-77",
+      "el-id-6560-98",
+      "el-id-6560-78",
+      "el-id-6560-99",
+      "el-id-6560-79",
+      "el-id-6560-100",
+      "el-id-6560-82",
+      "el-id-6560-101",
+      "el-id-6560-83",
+      "el-id-6560-102",
+      "el-id-6560-86",
+      "el-id-6560-103",
+      "el-id-6560-88",
+      "el-id-6560-106",
+      "el-id-6560-89",
+      "el-id-6560-107",
+      "el-id-6560-90",
+      "el-id-6560-108",
+      "el-popper-container-6560",
+      "el-id-6560-0",
+      "el-id-6560-1",
+      "el-id-6560-2",
+      "el-id-6560-3",
+      "el-id-6560-4",
+      "el-id-6560-5",
+      "el-id-6560-6",
+      "el-id-6560-7",
+      "el-id-6560-8",
+      "el-id-6560-9",
+      "el-id-6560-10",
+      "el-id-6560-11",
+      "el-id-6560-12",
+      "el-id-6560-13",
+      "el-id-6560-14",
+      "el-id-6560-18",
+      "el-id-6560-24",
+      "el-id-6560-53",
+      "el-id-6560-57",
+      "el-id-6560-69",
+      "el-id-6560-113",
+      "el-id-6560-68",
+      "el-id-6560-109",
+      "el-id-6560-110",
+      "el-id-6560-111",
+      "el-id-6560-112",
+      "el-id-6560-74",
+      "el-id-6560-121",
+      "el-id-6560-73",
+      "el-id-6560-114",
+      "el-id-6560-115",
+      "el-id-6560-116",
+      "el-id-6560-117",
+      "el-id-6560-118",
+      "el-id-6560-119",
+      "el-id-6560-120",
+      "el-id-6560-81",
+      "el-id-6560-188",
+      "el-id-6560-80",
+      "el-id-6560-122",
+      "el-id-6560-123",
+      "el-id-6560-124",
+      "el-id-6560-125",
+      "el-id-6560-126",
+      "el-id-6560-127",
+      "el-id-6560-128",
+      "el-id-6560-129",
+      "el-id-6560-130",
+      "el-id-6560-131",
+      "el-id-6560-132",
+      "el-id-6560-133",
+      "el-id-6560-134",
+      "el-id-6560-135",
+      "el-id-6560-136",
+      "el-id-6560-137",
+      "el-id-6560-138",
+      "el-id-6560-139",
+      "el-id-6560-140",
+      "el-id-6560-141",
+      "el-id-6560-142",
+      "el-id-6560-143",
+      "el-id-6560-144",
+      "el-id-6560-145",
+      "el-id-6560-146",
+      "el-id-6560-147",
+      "el-id-6560-148",
+      "el-id-6560-149",
+      "el-id-6560-150",
+      "el-id-6560-151",
+      "el-id-6560-152",
+      "el-id-6560-153",
+      "el-id-6560-154",
+      "el-id-6560-155",
+      "el-id-6560-156",
+      "el-id-6560-157",
+      "el-id-6560-158",
+      "el-id-6560-159",
+      "el-id-6560-160",
+      "el-id-6560-161",
+      "el-id-6560-162",
+      "el-id-6560-163",
+      "el-id-6560-164",
+      "el-id-6560-165",
+      "el-id-6560-166",
+      "el-id-6560-167",
+      "el-id-6560-168",
+      "el-id-6560-169",
+      "el-id-6560-170",
+      "el-id-6560-171",
+      "el-id-6560-172",
+      "el-id-6560-173",
+      "el-id-6560-174",
+      "el-id-6560-175",
+      "el-id-6560-176",
+      "el-id-6560-177",
+      "el-id-6560-178",
+      "el-id-6560-179",
+      "el-id-6560-180",
+      "el-id-6560-181",
+      "el-id-6560-182",
+      "el-id-6560-183",
+      "el-id-6560-184",
+      "el-id-6560-185",
+      "el-id-6560-186",
+      "el-id-6560-187",
+      "el-id-6560-85",
+      "el-id-6560-195",
+      "el-id-6560-84",
+      "el-id-6560-189",
+      "el-id-6560-190",
+      "el-id-6560-191",
+      "el-id-6560-192",
+      "el-id-6560-193",
+      "el-id-6560-194",
+      "el-id-6560-87",
+      "el-id-6560-104",
+      "el-id-6560-105"
+    ],
+    "dataTestIds": []
+  },
+  "warnings": [],
+  "networkEvidence": [
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_right/get_permission_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 19,
+      "dataItemKeys": [
+        "umId",
+        "usId",
+        "usCode",
+        "parentId",
+        "name",
+        "nameEn",
+        "path",
+        "icon",
+        "iconString",
+        "children"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/customer/get_lite_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 4,
+      "dataItemKeys": [
+        "customerId",
+        "customerCode",
+        "customerCurrency"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/bank_account/get_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 7,
+      "dataItemKeys": [
+        "baId",
+        "baShortcode",
+        "baBankname"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/fee_type/get_cache_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 66,
+      "dataItemKeys": [
+        "code",
+        "nameEn",
+        "name",
+        "category"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/currency/get_cache_list",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataLen": 6,
+      "dataItemKeys": [
+        "currencyCode",
+        "currencyName",
+        "currencyNameEn"
+      ]
+    },
+    {
+      "url": "http://uat.wms.clowark.com/wms/manage/config/get_config",
+      "method": "POST",
+      "status": 200,
+      "resourceType": "xhr",
+      "contentType": "application/json",
+      "topKeys": [
+        "data",
+        "code",
+        "msg",
+        "success"
+      ],
+      "code": "200",
+      "msg": "操作成功",
+      "success": true,
+      "dataKeys": [
+        "productBackgroundVerify",
+        "openTransferReceiving",
+        "receivingBackgroundVerify",
+        "showReceivingDraftStatus",
+        "openCustomerBindWarehouseAndShippingMethod",
+        "standardOrderShowFbaWarehouse",
+        "pickingUseContainer",
+        "createReceivingWarehouseReceiveTip",
+        "createReceivingPalletTip",
+        "createReceivingImportProductSplitBox",
+        "openThirdWarehouse",
+        "orderAddress1LimitLength",
+        "orderAddress2LimitLength",
+        "freightCalculateFeeForceUseCustomerPrice",
+        "stocktakingUsingConcealedInventory",
+        "omsSystemDomain"
+      ]
+    }
+  ]
+}

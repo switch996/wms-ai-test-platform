@@ -1,0 +1,16 @@
+{
+  "url": "http://uat.wms.clowark.com/wms/manage/user_menu/get_nav_menu_two_levels",
+  "headers": {
+    "accept": "application/json, text/plain, */*",
+    "accept-encoding": "gzip, deflate",
+    "accept-language": "zh-cn",
+    "authorization": "Bearer eyJhbGciOiJIUzUxMiJ9.eyJ1c2VyX2NvZGUiOiJ3bXMyMDI2IiwidXNlcl9pZCI6MSwidXNlcl9uYW1lIjoi566h55CG5ZGYIiwidXNlcl9zb3VyY2UiOiJXTVMiLCJzeXN0ZW1fcm9sZV90eXBlIjoiMSIsInVzZXJfa2V5IjoiMTMyNTkwZmMtMmY3MC00ODk3LTg4MTYtMTY3MWVkYTVmNzA3IiwiaWF0IjoxNzgyNzk0NjAyLCJleHAiOjE3ODI4Mzc4MDJ9.9cR8k7flw-smljMRxrSiI6GRe4amQ4BXG-RnXvl5U5xUnpabN7OajzxVxJHMHvfh_b6qVaJN2cSh6fQ02r_Svw",
+    "connection": "keep-alive",
+    "content-length": "0",
+    "host": "uat.wms.clowark.com",
+    "origin": "http://uat.wms.clowark.com",
+    "referer": "http://uat.wms.clowark.com/home",
+    "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/148.0.7778.96 Safari/537.36"
+  },
+  "method": "POST"
+}
